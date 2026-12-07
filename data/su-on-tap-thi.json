@@ -1,0 +1,904 @@
+{
+ "id": "su-on-tap-thi",
+ "subject": "Lịch sử",
+ "name": "ÔN TẬP THI",
+ "chapters": [
+  {
+   "name": "HỌC KÌ 1",
+   "lessons": [
+    {
+     "id": "on-tap-thi",
+     "name": "ÔN TẬP THI",
+     "qs": [
+      {
+       "t": "mc",
+       "s": "Một trong những nguyên tắc hoạt động của tổ chức Liên hợp quốc là",
+       "o": [
+        "không can thiệp vào công việc nội bộ của các quốc gia.",
+        "thúc đẩy quan hệ hữu nghị hợp tác giữa tất cả các nước.",
+        "giải quyết các vụ tranh chấp và xung đột khu vực bằng biện pháp hoà bình.",
+        "giúp đỡ các dân tộc về kinh tế, văn hoá, giáo dục, y tế, nhân đạo."
+       ],
+       "a": 0,
+       "e": "Hiến chương Liên hợp quốc quy định không can thiệp vào công việc thuộc thẩm quyền nội bộ của các quốc gia.",
+       "n": 1
+      },
+      {
+       "t": "mc",
+       "s": "Việt Nam vận dụng nguyên tắc “Giải quyết tranh chấp quốc tế bằng biện pháp hoà bình” của Liên hợp quốc để giải quyết vấn đề nào hiện nay?",
+       "lv": 1,
+       "o": [
+        "Thực hiện công nghiệp hoá và hiện đại hoá đất nước.",
+        "Phát triển nền kinh tế thị trường theo định hướng xã hội chủ nghĩa.",
+        "Bảo vệ chủ quyền biên giới, biển, đảo và toàn vẹn lãnh thổ.",
+        "Nâng cao vị thế của Việt Nam trên trường quốc tế."
+       ],
+       "a": 2,
+       "e": "Việt Nam dùng nguyên tắc hòa bình để bảo vệ chủ quyền biên giới, biển, đảo và toàn vẹn lãnh thổ.",
+       "n": 2
+      },
+      {
+       "t": "mc",
+       "s": "Mục tiêu cơ bản của cuộc Chiến tranh lạnh do Mỹ phát động (1947) là nhằm",
+       "lv": 1,
+       "o": [
+        "khổng chế các nước tư bản đồng minh.",
+        "đàn áp phong trào giải phóng dân tộc.",
+        "phá hoại phong trào cộng sản quốc tế.",
+        "chống lại Liên Xô và các nước Đông Âu."
+       ],
+       "a": 3,
+       "e": "Học thuyết Tru-man (1947) nhằm chống Liên Xô và các nước Đông Âu.",
+       "n": 3
+      },
+      {
+       "t": "mc",
+       "s": "Từ năm 1947 đến năm 1989, trên thế giới đã diễn ra",
+       "o": [
+        "cuộc Chiến tranh lạnh.",
+        "cuộc đấu tranh thống nhất I-ta-li-a.",
+        "cuộc Cách mạng tư sản Pháp.",
+        "cuộc Chiến tranh thế giới thứ hai."
+       ],
+       "a": 0,
+       "e": "Chiến tranh lạnh diễn ra từ năm 1947 đến năm 1989.",
+       "n": 4
+      },
+      {
+       "t": "mc",
+       "s": "Nội dung nào sau đây không phải là biểu hiện xu thế chính của thế giới sau Chiến tranh lạnh?",
+       "lv": 1,
+       "o": [
+        "Sự phát triển của quan hệ thương mại quốc tế.",
+        "Sự ra đời của các tổ chức liên kết kinh tế.",
+        "Sự phát triển của các công ty xuyên quốc gia.",
+        "Sự hình thành các liên minh quân sự."
+       ],
+       "a": 3,
+       "e": "Xu thế chính sau Chiến tranh lạnh là hợp tác, phát triển kinh tế; liên minh quân sự không phải xu thế này.",
+       "n": 5
+      },
+      {
+       "t": "mc",
+       "s": "Xu thế đối thoại trong quan hệ quốc tế sau Chiến tranh lạnh là",
+       "o": [
+        "tăng cường sức mạnh kinh tế, quân sự.",
+        "giải quyết bất đồng bằng thương lượng hòa bình.",
+        "đối đầu, cạnh tranh căng thẳng.",
+        "giải quyết tranh chấp bằng vũ lực."
+       ],
+       "a": 1,
+       "e": "Sau Chiến tranh lạnh, xu thế đối thoại là giải quyết bất đồng bằng thương lượng hòa bình.",
+       "n": 6
+      },
+      {
+       "t": "mc",
+       "s": "Một trong những xu thế phát triển chính của thế giới sau cuộc Chiến tranh lạnh là",
+       "lv": 1,
+       "o": [
+        "đối đầu giữa Liên Xô và Mỹ.",
+        "chấm dứt ngay mọi xung đột giữa các nước.",
+        "hạn chế liên kết về kinh tế giữa tất cả các nước.",
+        "đa cực trong quan hệ quốc tế."
+       ],
+       "a": 3,
+       "e": "Sau Chiến tranh lạnh, thế giới phát triển theo xu thế đa cực trong quan hệ quốc tế.",
+       "n": 7
+      },
+      {
+       "t": "mc",
+       "s": "Trật tự thế giới mới theo xu thế đa cực được hình thành trong bối cảnh nào sau đây?",
+       "lv": 1,
+       "o": [
+        "Chủ nghĩa xã hội ở Đông Âu và Liên Xô không ngừng mở rộng.",
+        "Mỹ vươn lên trở thành trung tâm kinh tế - tài chính duy nhất của thế giới tư bản.",
+        "Trật tự thế giới hai cực I-an-ta bị sụp đổ.",
+        "Thế giới phân chia theo cục diện hai cực - hai phe đối đầu nhau."
+       ],
+       "a": 2,
+       "e": "Trật tự hai cực I-an-ta sụp đổ là điều kiện hình thành trật tự thế giới đa cực.",
+       "n": 8
+      },
+      {
+       "t": "mc",
+       "s": "Năm nước gia nhập ASEAN từ năm 1984 đến năm 1999 là",
+       "o": [
+        "Việt Nam, In-đô-nê-xi-a, Lào, Mi-an-ma, Cam-pu-chia.",
+        "Bru-nây, Việt Nam, Lào, Mi-an-ma, Cam-pu-chia.",
+        "Bru-nây, Phi-lip-pin, Việt Nam, Lào, Cam-pu-chia.",
+        "Phi-lip-pin, Việt Nam, Lào, Cam-pu-chia, Mi-an-ma."
+       ],
+       "a": 1,
+       "e": "Brunây gia nhập năm 1984, Việt Nam năm 1995, Lào và Mi-an-ma năm 1997, Cam-pu-chia năm 1999.",
+       "n": 9
+      },
+      {
+       "t": "mc",
+       "s": "Sự kiện nào sau đây đánh dấu bước ngoặt của ASEAN trong giai đoạn 1967 -1976?",
+       "o": [
+        "Hiệp ước Ba-li được kí kết.",
+        "Hiến chương ASEAN được thông qua.",
+        "Ban Thư kí ASEAN được thành lập.",
+        "Cộng đồng ASEAN được xây dựng."
+       ],
+       "a": 0,
+       "e": "Hiệp ước Ba-li (1976) là bước ngoặt đánh dấu ASEAN chuyển sang hợp tác toàn diện hơn.",
+       "n": 10
+      },
+      {
+       "t": "mc",
+       "s": "Hiệp hội các quốc gia Đông Nam Á ra đời trong bối cảnh nào sau đây?",
+       "lv": 1,
+       "o": [
+        "Cuộc Chiến tranh lạnh đang ảnh hưởng đến nhiều nước.",
+        "Cuộc chiến tranh xâm lược Việt Nam của Mỹ đã kết thúc.",
+        "Trật tự thế giới hai cực I-an-ta đã sụp đổ hoàn toàn.",
+        "Trật tự thế giới đa cực, nhiều trung tâm đã được thiết lập."
+       ],
+       "a": 0,
+       "e": "ASEAN ra đời năm 1967, trong bối cảnh Chiến tranh lạnh đang ảnh hưởng đến nhiều nước.",
+       "n": 11
+      },
+      {
+       "t": "mc",
+       "s": "Hiệp hội các quốc gia Đông Nam Á được thành lập (1967) có mục đích nào sau đây?",
+       "o": [
+        "Tăng cường liên minh quân sự.",
+        "Xây dựng thể chế chính trị chung.",
+        "Xây dựng một nền văn hóa chung.",
+        "Thúc đẩy sự tăng trưởng kinh tế."
+       ],
+       "a": 3,
+       "e": "Mục đích của ASEAN năm 1967 là thúc đẩy tăng trưởng kinh tế, tiến bộ xã hội và phát triển văn hóa khu vực.",
+       "n": 12
+      },
+      {
+       "t": "mc",
+       "s": "Ý tưởng xây dựng Cộng đồng ASEAN (1997) được thể hiện qua văn kiện nào sau đây?",
+       "o": [
+        "Tuyên bố Ba-li năm 1976.",
+        "Tầm nhìn ASEAN sau năm 2025.",
+        "Tuyên bố về khu vực hoà bình, tự do và trung lập (1971).",
+        "Tầm nhìn ASEAN 2020."
+       ],
+       "a": 3,
+       "e": "Ý tưởng xây dựng Cộng đồng ASEAN được thể hiện trong Tầm nhìn ASEAN 2020.",
+       "n": 13
+      },
+      {
+       "t": "mc",
+       "s": "Cộng đồng ASEAN được thành lập (2015) dựa trên một trong những trụ cột nào sau đây?",
+       "o": [
+        "Cộng đồng Quân sự ASEAN.",
+        "Cộng đồng Kinh tế ASEAN.",
+        "Cộng đồng Khoa học ASEAN.",
+        "Cộng đồng Tư tưởng ASEAN."
+       ],
+       "a": 1,
+       "e": "Cộng đồng ASEAN năm 2015 có ba trụ cột: Chính trị - An ninh, Kinh tế và Văn hóa - Xã hội.",
+       "n": 14
+      },
+      {
+       "t": "mc",
+       "s": "Nội dung nào sau đây là thách thức của Cộng đồng ASEAN sau năm 2015?",
+       "lv": 1,
+       "o": [
+        "Tình trạng ô nhiễm môi trường gia tăng,",
+        "Một số nước chưa giành được độc lập.",
+        "Chưa có sự hợp tác nội khối.",
+        "Sự tương đồng về văn hóa."
+       ],
+       "a": 0,
+       "e": "Ô nhiễm môi trường gia tăng là một thách thức của Cộng đồng ASEAN sau năm 2015.",
+       "n": 15
+      },
+      {
+       "t": "mc",
+       "s": "Tầm nhìn Cộng đồng ASEAN 2025 là văn kiện phản ánh nội dung gì sau đây?",
+       "lv": 1,
+       "o": [
+        "Kế hoạch xây dựng Cộng đồng ASEAN.",
+        "Triển khai cụ thể hoá các nội dung của Cộng đồng ASEAN.",
+        "Triển vọng và thách thức của Cộng đồng ASEAN.",
+        "Thúc đẩy hợp tác, gắn kết trong Cộng đồng ASEAN."
+       ],
+       "a": 3,
+       "e": "Tầm nhìn ASEAN 2025 đề ra việc thúc đẩy hợp tác và gắn kết trong Cộng đồng ASEAN.",
+       "n": 16
+      },
+      {
+       "t": "mc",
+       "s": "Một trong những điều kiện chủ quan thuận lợi cho sự bùng nổ và thắng lợi của Cách mạng tháng Tám năm 1945 là",
+       "lv": 1,
+       "o": [
+        "lực lượng cách mạng được xây dựng và rèn luyện qua thực tiễn.",
+        "Chiến tranh thế giới thứ hai đã hoàn toàn kết thúc ở châu Âu.",
+        "Nhật hoàng tuyên bố đầu hàng Đồng minh không điều kiện.",
+        "Chính phủ Trần Trọng Kim hoang mang, dao động."
+       ],
+       "a": 0,
+       "e": "Lực lượng cách mạng được xây dựng và rèn luyện qua thực tiễn là điều kiện chủ quan.",
+       "n": 17
+      },
+      {
+       "t": "mc",
+       "s": "Một trong những bối cảnh thế giới tạo điều kiện thuận lợi cho sự bùng nổ và thắng lợi của Cách mạng tháng Tám năm 1945 là",
+       "o": [
+        "Chiến tranh thế giới thứ hai đang diễn ra quyết liệt.",
+        "Nhật hoàng tuyên bố đầu hàng Đồng minh không điều kiện.",
+        "quân Đồng minh nhanh chóng tiêu diệt phát xít Đức ở châu Á.",
+        "Chiến tranh lạnh bao trùm tất cả các quốc gia trên thế giới."
+       ],
+       "a": 1,
+       "e": "Nhật hoàng tuyên bố đầu hàng Đồng minh không điều kiện, tạo thời cơ cho tổng khởi nghĩa.",
+       "n": 18
+      },
+      {
+       "t": "mc",
+       "s": "Một trong những nguyên nhân khách quan dẫn đến thắng lợi của Cách mạng tháng Tám năm 1945 là",
+       "lv": 1,
+       "o": [
+        "sự chi viện sức người, sức của của nhân dân Lào và Cam-pu-chia.",
+        "sự đồng tình, ủng hộ của các quốc gia trong Phong trào không liên kết.",
+        "sự đồng tình, ủng hộ của phong trào giải phóng dân tộc trên thế giới.",
+        "thắng lợi của Liên Xô và quân Đồng minh trong cuộc chiến tranh chống chủ nghĩa phát xít."
+       ],
+       "a": 3,
+       "e": "Thắng lợi của Liên Xô và quân Đồng minh trong chống chủ nghĩa phát xít là nguyên nhân khách quan.",
+       "n": 19
+      },
+      {
+       "t": "mc",
+       "s": "Thắng lợi của Cách mạng tháng Tám năm 1945 có ý nghĩa nào sau đây đối với Việt Nam?",
+       "lv": 1,
+       "o": [
+        "Hoàn thành cuộc cách mạng dân tộc dân chủ nhân dân.",
+        "Chấm dứt vĩnh viễn chế độ quân chủ.",
+        "Chọc thủng khâu yếu nhất trong hệ thống thuộc địa.",
+        "Mở ra kỉ nguyên xây dựng chủ nghĩa xã hội trên cả nước."
+       ],
+       "a": 1,
+       "e": "Cách mạng tháng Tám chấm dứt vĩnh viễn chế độ quân chủ ở Việt Nam.",
+       "n": 20
+      },
+      {
+       "t": "mc",
+       "s": "Văn bản nào sau đây khẳng định với toàn thể nhân dân Việt Nam và thế giới về sự ra đời của nước Việt Nam Dân chủ Cộng hòa (1945)?",
+       "o": [
+        "Bản Tuyên ngôn Độc lập.",
+        "Lời kêu gọi toàn quốc kháng chiến.",
+        "Tác phẩm Bình Ngô đại cáo.",
+        "Tác phẩm Kháng chiến nhất định thắng lợi."
+       ],
+       "a": 0,
+       "e": "Bản Tuyên ngôn Độc lập (2-9-1945) khẳng định với toàn dân và thế giới sự ra đời của nước Việt Nam Dân chủ Cộng hòa.",
+       "n": 21
+      },
+      {
+       "t": "mc",
+       "s": "Nội dung nào sau đây là nguyên nhân chủ quan dẫn đến thắng lợi của Cách mạng tháng Tám năm 1945 ở Việt Nam?",
+       "lv": 1,
+       "o": [
+        "Có sự kết hợp giữa tổng tiến công và nổi dậy của quần chúng.",
+        "Phát xít Nhật tuyên bố đầu hàng Đồng minh vô điều kiện.",
+        "Đảng có sự chuẩn bị chu đáo về đường lối và lực lượng.",
+        "Có sự ủng hộ to lớn của các nước xã hội chủ nghĩa."
+       ],
+       "a": 2,
+       "e": "Đảng chuẩn bị chu đáo về đường lối và lực lượng là nguyên nhân chủ quan.",
+       "n": 22
+      },
+      {
+       "t": "mc",
+       "s": "Hội nghị Ban Chấp hành Trung ương Đảng Cộng sản Đông Dương (5 - 1941) chủ trương thành lập tổ chức nào sau đây để xây dựng và phát huy khối đại đoàn kết toàn dân tộc Việt Nam?",
+       "o": [
+        "Hội Chấn Hoa Hưng Á.",
+        "Mặt trận Liên Việt.",
+        "Hội Liên hiệp thuộc địa.",
+        "Mặt trận Việt Minh."
+       ],
+       "a": 3,
+       "e": "Hội nghị Trung ương tháng 5-1941 chủ trương thành lập Mặt trận Việt Minh.",
+       "n": 23
+      },
+      {
+       "t": "mc",
+       "s": "Thắng lợi của Cách mạng tháng Tám (1945) ở Việt Nam đã dẫn đến sự ra đời của",
+       "o": [
+        "nước Việt Nam Dân chủ Cộng hòa.",
+        "Đội Việt Nam Tuyên truyền Giải phóng quân.",
+        "tổ chức Việt Nam Quang phục Hội.",
+        "Hội Việt Nam Cách mạng Thanh niên."
+       ],
+       "a": 0,
+       "e": "Thắng lợi của Cách mạng tháng Tám dẫn đến sự ra đời của nước Việt Nam Dân chủ Cộng hòa.",
+       "n": 24
+      },
+      {
+       "t": "mc",
+       "s": "Một trong những bối cảnh trong nước tạo điều thuận lợi cho cuộc kháng chiến chống thực dân Pháp (1945 - 1954) của nhân dân Việt Nam là",
+       "lv": 1,
+       "o": [
+        "ngay từ ngày đầu đã nhận được sự giúp đỡ của Trung Quốc và Liên Xô.",
+        "đã hoàn thành cuộc cách mạng dân tộc dân chủ nhân dân trong phạm vi cả nước.",
+        "chính quyền cách mạng mới được củng cố vững chắc và hoàn thiện.",
+        "Việt Nam được độc lập, tự do, người dân trở thành người làm chủ đất nước."
+       ],
+       "a": 3,
+       "e": "Việt Nam được độc lập, tự do và nhân dân làm chủ đất nước là thuận lợi trong nước cho kháng chiến.",
+       "n": 25
+      },
+      {
+       "t": "mc",
+       "s": "Vừa mới ra đời, nước Việt Nam Dân chủ Cộng hoà phải đối mặt với khó khăn nào sau đây?",
+       "lv": 1,
+       "o": [
+        "Bị các nước đế quốc liên kết với các thế lực thù địch chống phá, xâm lược.",
+        "Bị chủ nghĩa thực dân cũ đặt ách cai trị và áp đặt chính sách đàn áp dã man.",
+        "Không nhận được sự giúp đỡ của các nước trong suốt cuộc kháng chiến.",
+        "Sự quay trở lại xâm lược của chủ nghĩa quân phiệt Nhật và thực dân Anh."
+       ],
+       "a": 0,
+       "e": "Các nước đế quốc liên kết với thế lực thù địch chống phá là khó khăn của nước Việt Nam Dân chủ Cộng hòa khi mới ra đời.",
+       "n": 26
+      },
+      {
+       "t": "mc",
+       "s": "Thắng lợi quân sự tiêu biểu nào sau đây làm phá sản hoàn toàn kế hoạch “đánh nhanh, thắng nhanh” của thực dân Pháp?",
+       "lv": 1,
+       "o": [
+        "Cuộc chiến đấu ở các đô thị phía bắc vĩ tuyến 16.",
+        "Chiến dịch Việt Bắc thu - đông năm 1947.",
+        "Chiến dịch Biên giới thu - đông năm 1950.",
+        "Chiến dịch Điện Biên Phủ năm 1954."
+       ],
+       "a": 1,
+       "e": "Chiến dịch Việt Bắc thu - đông năm 1947 làm phá sản bước đầu kế hoạch \"đánh nhanh, thắng nhanh\" của Pháp.",
+       "n": 27
+      },
+      {
+       "t": "mc",
+       "s": "Một trong những ý nghĩa quan trọng của chiến thắng Biên giới thu - đông năm 1950 là",
+       "lv": 1,
+       "o": [
+        "tạo điều kiện để cơ quan của Đảng, Chính phủ rút lui an toàn khỏi thành phố.",
+        "làm phá sản bước đầu kế hoạch “đánh nhanh, thắng nhanh” của thực dân Pháp.",
+        "lực lượng kháng chiến giành được thế chủ động trên chiến trường chính Bắc Bộ.",
+        "thể hiện nghệ thuật quân sự sáng tạo của quân đội: chủ động phản công giành thắng lợi."
+       ],
+       "a": 2,
+       "e": "Chiến thắng Biên giới 1950 giúp ta giành thế chủ động trên chiến trường chính Bắc Bộ.",
+       "n": 28
+      },
+      {
+       "t": "mc",
+       "s": "Từ năm 1945 đến năm 1969, Hồ Chí Minh có một trong những đóng góp nào sau đây đối với cách mạng Việt Nam?",
+       "lv": 1,
+       "o": [
+        "Lãnh đạo nhân dân hoàn thành cuộc cách mạng dân tộc dân chủ nhân dân.",
+        "Thay đổi đường lối chiến lược cách mạng khi đất nước đang có chiến tranh.",
+        "Bổ sung và hoàn chỉnh nội dung đường lối chiến lược của cách mạng Việt Nam.",
+        "Dựa đấu tranh ngoại giao thành một mặt trận từ đầu cuộc kháng chiến chống xâm lược."
+       ],
+       "a": 2,
+       "e": "Hồ Chí Minh đã bổ sung và hoàn chỉnh đường lối chiến lược của cách mạng Việt Nam.",
+       "n": 29
+      },
+      {
+       "t": "mc",
+       "s": "Nội dung nào sau đây là nguyên nhân chủ quan dẫn đến thắng lợi của Cách mạng tháng Tám năm 1945 ở Việt Nam?",
+       "lv": 1,
+       "o": [
+        "Có sự ủng hộ to lớn của các nước xã hội chủ nghĩa.",
+        "Phát xít Đức chưa kịp tiến quân vào Đông Dương.",
+        "Lực lượng cách mạng được xây dựng và rèn luyện.",
+        "Phát xít Nhật tuyên bố đầu hàng quân Đồng minh."
+       ],
+       "a": 2,
+       "e": "Lực lượng cách mạng được xây dựng và rèn luyện là nguyên nhân chủ quan.",
+       "n": 30
+      },
+      {
+       "t": "mc",
+       "s": "Đối với quốc tế, thắng lợi của cuộc kháng chiến chống thực dân Pháp (1945 – 1954) của nhân dân Việt Nam có ý nghĩa lịch sử nào sau đây?",
+       "lv": 1,
+       "o": [
+        "Mở ra kỉ nguyên hòa bình, thống nhất, đi lên chủ nghĩa xã hội.",
+        "Cổ vũ phong trào giải phóng dân tộc ở các nước thuộc địa.",
+        "Đánh dấu sự sụp đổ của chế độ phong kiến Việt Nam.",
+        "Hoàn thành cuộc cách mạng giải phóng dân tộc trong cả nước."
+       ],
+       "a": 1,
+       "e": "Thắng lợi của kháng chiến chống Pháp cổ vũ phong trào giải phóng dân tộc ở các nước thuộc địa.",
+       "n": 31
+      },
+      {
+       "t": "mc",
+       "s": "Tổ chức nào sau đây được thành lập để củng cố sức mạnh khối đại đoàn kết toàn dân tộc Việt Nam vào năm 1951?",
+       "o": [
+        "Hội Chấn Hoa Hưng Á.",
+        "Hội Liên hiệp thuộc địa.",
+        "Mặt trận Liên Việt.",
+        "Việt Nam Quang phục Hội."
+       ],
+       "a": 2,
+       "e": "Mặt trận Liên Việt được thành lập năm 1951 để củng cố khối đại đoàn kết toàn dân tộc.",
+       "n": 32
+      },
+      {
+       "t": "mc",
+       "s": "Bối cảnh lịch sử nào sau đây ở trong nước là nguyên nhân dẫn đến bùng nổ cuộc kháng chiến chống Mỹ, cứu nước (1954 - 1975)?",
+       "lv": 1,
+       "o": [
+        "Việt Nam đã hoàn thành cuộc cách mạng dân tộc dân chủ trong cả nước.",
+        "Miền Bắc giải phóng, tạo điều kiện thực hiện nhiệm vụ cách mạng cả nước.",
+        "Miền Nam dưới ách thống trị của Mỹ và chính quyền Ngô Đình Diệm.",
+        "Phong trào giải phóng dân tộc phát triển mạnh ở Á, Phi và Mỹ La-tinh."
+       ],
+       "a": 2,
+       "e": "Miền Nam dưới ách thống trị của Mỹ và chính quyền Ngô Đình Diệm là nguyên nhân bùng nổ kháng chiến chống Mỹ.",
+       "n": 33
+      },
+      {
+       "t": "mc",
+       "s": "Một trong những thành tựu tiêu biểu của miền Bắc những năm 1954 - 1957 là",
+       "o": [
+        "hoàn thành cải cách ruộng đất.",
+        "thực hiện cải tạo quan hệ sản xuất.",
+        "bước đầu phát triển kinh tế - xã hội.",
+        "xoá bỏ chế độ người bóc lột người."
+       ],
+       "a": 0,
+       "e": "Miền Bắc hoàn thành cải cách ruộng đất trong giai đoạn 1954 - 1957.",
+       "n": 34
+      },
+      {
+       "t": "mc",
+       "s": "Điểm khác biệt của cuộc kháng chiến chống Mỹ, cứu nước giai đoạn 1965 - 1968 so với giai đoạn 1961 - 1965 là",
+       "lv": 1,
+       "o": [
+        "Mỹ thực hiện chiến lược chiến tranh mới.",
+        "cả nước trực tiếp tiến hành cuộc kháng chiến.",
+        "Mỹ thực hiện “dùng người Việt trị người Việt”.",
+        "chính quyền Sài Gòn tăng cường càn quét lực lượng cách mạng."
+       ],
+       "a": 1,
+       "e": "Giai đoạn 1965 - 1968, cả nước trực tiếp tiến hành kháng chiến, khác với giai đoạn 1961 - 1965.",
+       "n": 35
+      },
+      {
+       "t": "mc",
+       "s": "Chiến dịch quân sự lớn nhất của quân dân miền Nam trong chiến đấu chống chiến lược Chiến tranh cục bộ của Mỹ (1965 - 1968) là",
+       "o": [
+        "thắng lợi trong trận Ấp Bắc, Bình Giã, Ba Gia, Đồng Xoài.",
+        "phong trào biểu tình đòi Mỹ rút quân về nước diễn ra mạnh mẽ.",
+        "cuộc Tổng tiến công và nổi dậy Xuân 1968 trên toàn miền Nam.",
+        "quân đội Mỹ mở hàng loạt cuộc hành quân “tìm diệt”, “bình định”."
+       ],
+       "a": 2,
+       "e": "Tổng tiến công và nổi dậy Xuân Mậu Thân 1968 là chiến dịch quân sự lớn nhất của quân dân miền Nam.",
+       "n": 36
+      },
+      {
+       "t": "mc",
+       "s": "Trong giai đoạn 1965 - 1968, chiến thắng quân sự nào sau đây đã làm phá sản hoàn toàn chiến lược Chiến tranh cục bộ của Mỹ?",
+       "lv": 1,
+       "o": [
+        "Chiến thắng Núi Thành.",
+        "Chiến thắng Vạn Tường.",
+        "Chiến thắng hai mùa khô.",
+        "Chiến thắng của cuộc Tổng tiến công và nổi dậy Xuân 1968."
+       ],
+       "a": 3,
+       "e": "Tổng tiến công và nổi dậy Xuân 1968 đã làm phá sản chiến lược Chiến tranh cục bộ của Mỹ.",
+       "n": 37
+      },
+      {
+       "t": "mc",
+       "s": "Điểm mới của cách mạng miền Bắc giai đoạn 1965 - 1968 là gì?",
+       "lv": 1,
+       "o": [
+        "Là tiền tuyến tại chỗ, đóng vai trò quyết định cơ bản.",
+        "Là tiền tuyến lớn, đồng thời là hậu phương tại chỗ.",
+        "Là hậu phương tại chỗ, đóng vai trò quyết định trực tiếp.",
+        "Trực tiếp chiến đấu chống chiến tranh phá hoại lần thứ nhất của Mỹ."
+       ],
+       "a": 3,
+       "e": "Miền Bắc giai đoạn 1965 - 1968 trực tiếp chiến đấu chống chiến tranh phá hoại lần thứ nhất của Mỹ.",
+       "n": 38
+      },
+      {
+       "t": "mc",
+       "s": "Trong giai đoạn 1954–1960, nhân dân miền Bắc Việt Nam thực hiện một trong những nhiệm vụ nào sau đây?",
+       "o": [
+        "Khôi phục kinh tế.",
+        "Khôi nghĩa từng phần.",
+        "Chống chiến lược Chiến tranh cục bộ.",
+        "Chống chiến lược Chiến tranh đặc biệt."
+       ],
+       "a": 0,
+       "e": "Giai đoạn 1954 - 1960, miền Bắc tập trung khôi phục kinh tế.",
+       "n": 39
+      },
+      {
+       "t": "mc",
+       "s": "Thắng lợi của chiến dịch nào sau đây là mốc đánh dấu kết thúc cuộc kháng chiến chống Mỹ, cứu nước của nhân dân Việt Nam?",
+       "o": [
+        "Chiến dịch Hồ Chí Minh.",
+        "Chiến dịch Tây Nguyên.",
+        "Chiến dịch Huế - Đà Nẵng.",
+        "Chiến dịch Đường 14 - Phước Long."
+       ],
+       "a": 0,
+       "e": "Chiến dịch Hồ Chí Minh (1975) là mốc kết thúc kháng chiến chống Mỹ, cứu nước.",
+       "n": 40
+      },
+      {
+       "t": "mc",
+       "s": "Một trong những bối cảnh trong nước của các cuộc đấu tranh bảo vệ Tổ quốc từ sau tháng 4-1975 là",
+       "lv": 1,
+       "o": [
+        "tiếp tục diễn ra xu thế hoà hoãn Đông - Tây.",
+        "đất nước tiếp tục bị chia cắt bởi thế lực bên ngoài.",
+        "quan hệ giữa các nước lớn ẩn chứa nhiều phức tạp.",
+        "tình hình kinh tế - xã hội gặp nhiều khó khăn."
+       ],
+       "a": 3,
+       "e": "Sau tháng 4-1975, đất nước gặp nhiều khó khăn về kinh tế - xã hội.",
+       "n": 41
+      },
+      {
+       "t": "mc",
+       "s": "Ngày 22-12-1978 đã diễn ra sự kiện nào sau đây ở biên giới Tây Nam của Việt Nam?",
+       "lv": 1,
+       "o": [
+        "Pôn Pốt huy động 19 sư đoàn bộ binh tiến sâu vào lãnh thổ Việt Nam.",
+        "Tập đoàn Pôn Pốt - lêng Xa-ri - Khiêu Xăm-phon lên nắm quyền ở Cam-pu-chia.",
+        "Tập đoàn Pôn Pốt cho quân đánh chiếm đảo Phú Quốc và chiếm đảo Thổ Chu.",
+        "Quân tình nguyện Việt Nam cùng quân dân Cam-pu-chia lật đổ chế độ Khơ-me Đỏ."
+       ],
+       "a": 0,
+       "e": "Ngày 22-12-1978, Pôn Pốt huy động 19 sư đoàn bộ binh tiến sâu vào lãnh thổ Việt Nam.",
+       "n": 42
+      },
+      {
+       "t": "mc",
+       "s": "Nội dung nào sau đây không phản ánh đúng kết quả cuộc đấu tranh bảo vệ biên giới Tây Nam của quân dân Việt Nam (1975 - 1979)?",
+       "lv": 1,
+       "o": [
+        "Quân Pôn Pốt xâm phạm lãnh thổ Việt Nam.",
+        "Đập tan hành động xâm lược Việt Nam của quân Pôn Pốt.",
+        "Bảo vệ vững chắc chủ quyền lãnh thổ của quốc gia.",
+        "Tạo điều kiện cho cách mạng Cam-pu-chia giành thắng lợi."
+       ],
+       "a": 0,
+       "e": "Quân Pôn Pốt xâm phạm lãnh thổ là hành động xâm lược, không phải kết quả của cuộc đấu tranh bảo vệ biên giới.",
+       "n": 43
+      },
+      {
+       "t": "mc",
+       "s": "Sự kiện nào sau đây là căn cứ pháp lí quốc tế để Việt Nam đấu tranh bảo vệ chủ quyền quốc gia ở Biển Đông?",
+       "lv": 1,
+       "o": [
+        "Năm 2007, thành lập xã đảo Song Tử Tây và Sinh Tồn thuộc huyện đảo Trường Sa.",
+        "Năm 1982, Việt Nam thành lập huyện Trường Sa thuộc tỉnh Quảng Nam - Đà Nẵng.",
+        "Năm 1977, Việt Nam ra Tuyên bố về lãnh hải, vùng tiếp giáp, vùng đặc quyền kinh tế.",
+        "Năm 1994, Việt Nam phê chuẩn Công ước của Liên hợp quốc về Luật Biển năm 1982."
+       ],
+       "a": 3,
+       "e": "Năm 1994, Việt Nam phê chuẩn Công ước Luật Biển 1982 là căn cứ pháp lí quốc tế.",
+       "n": 44
+      },
+      {
+       "t": "mc",
+       "s": "Sự kiện nào sau đây thể hiện tinh thần chiến đấu anh dũng hi sinh của 64 cán bộ, chiến sĩ để bảo vệ chủ quyền biển, đảo của Việt Nam?",
+       "lv": 1,
+       "o": [
+        "Cuộc chiến tại quần đảo Hoàng Sa (4-1974).",
+        "Quân Giải phóng đã giải phóng quần đảo Trường Sa (4-1975).",
+        "Cuộc chiến đấu tại đảo Gạc Ma, Trường Sa (3-1988).",
+        "Cuộc chiến đấu tại đảo Song Tử Tây, Trường Sa (đầu năm 1975)."
+       ],
+       "a": 2,
+       "e": "Cuộc chiến đấu tại đảo Gạc Ma (3-1988) có 64 cán bộ, chiến sĩ hi sinh bảo vệ chủ quyền biển đảo.",
+       "n": 45
+      },
+      {
+       "t": "mc",
+       "s": "Trong việc thực thi chủ quyền trên Biển Đông, năm 1982, Chính phủ Việt Nam quyết định",
+       "lv": 1,
+       "o": [
+        "gia nhập Cộng đồng ASEAN.",
+        "gia nhập tổ chức Liên hợp quốc.",
+        "thành lập huyện đảo Trường Sa.",
+        "mở chiến dịch Đường 14 - Phước Long."
+       ],
+       "a": 2,
+       "e": "Năm 1982, Chính phủ Việt Nam thành lập huyện đảo Trường Sa.",
+       "n": 46
+      },
+      {
+       "t": "mc",
+       "s": "Trong việc thực thi chủ quyền trên Biển Đông, năm 2007, Chính phủ Việt Nam quyết định thành lập",
+       "o": [
+        "Mặt trận Việt Minh.",
+        "thị trấn Trường Sa.",
+        "chiến khu Việt Bắc.",
+        "Mặt trận Liên Việt."
+       ],
+       "a": 1,
+       "e": "Năm 2007, Chính phủ Việt Nam thành lập thị trấn Trường Sa thuộc huyện đảo Trường Sa.",
+       "n": 47
+      },
+      {
+       "t": "mc",
+       "s": "Cuộc kháng chiến chống Mỹ, cứu nước (1954 - 1975) của nhân dân Việt Nam đã để lại bài học kinh nghiệm nào sau đây cho công cuộc xây dựng và bảo vệ Tổ quốc Việt Nam hiện nay?",
+       "lv": 2,
+       "o": [
+        "Cần thống nhất về tổ chức của các mặt trận nhân dân thế giới ủng hộ Việt Nam.",
+        "Tăng cường vai trò lãnh đạo của Đảng Cộng sản Việt Nam trong kỉ nguyên mới.",
+        "Duy trì, phát triển mối quan hệ liên minh phòng thủ với các nước Đông Dương.",
+        "Kết hợp hài hòa, thường xuyên giữa đấu tranh chính trị với đấu tranh quân sự."
+       ],
+       "a": 1,
+       "e": "Bài học về vai trò lãnh đạo của Đảng được vận dụng cho công cuộc xây dựng và bảo vệ Tổ quốc hiện nay.",
+       "n": 48
+      },
+      {
+       "t": "tf",
+       "s": "“Suốt dọc đường đi bộ về Hà Nội, [Võ Nguyên] Giáp và binh sĩ của ông đón nhận một sự ủng hộ rầm rộ của dân chúng địa phương. Những lá cờ đỏ sao vàng bay trên mọi làng ông đi qua. Khi đến Gia Lâm, gần Hà Nội, những tiền đồn của quân Nhật đã chặn đường. Sau một hồi tranh cãi, quân Nhật đã để cho họ đi qua, ... Tinh thần dân chúng đã thay đổi khi họ biết Việt Minh đã giành chính quyền ở Hà Nội, ... Các tội phạm đã biến mất. Ngay đến những vụ trộm và cướp giật cũng giảm hẳn\".<br>(Xe-xi Cơ-rây, “Những người Mỹ ở Hà Nội năm 1945”, in trong: Một số sự kiện lịch sử 200 năm quan hệ Việt - Mỹ 1820 - 2020, NXB Hồng Đức - Tạp chí Xưa và Nay, Hà Nội, 2020, tr.98)",
+       "ins": "Đọc đoạn tư liệu dưới đây, chọn đúng hoặc sai ở mỗi ý a, b, c, d.",
+       "lv": 1,
+       "st": [
+        [
+         "Đoạn tư liệu phản ánh sự kiện Võ Nguyên Giáp cùng Giải phóng quân tiến về Hà Nội trong Cách mạng tháng Tám.",
+         1,
+         "Tư liệu kể về Võ Nguyên Giáp và binh sĩ đi bộ về Hà Nội trong Cách mạng tháng Tám."
+        ],
+        [
+         "Đoạn tư liệu thể hiện sự ủng hộ to lớn của nhân dân đối với quân đội Việt Minh trong khởi nghĩa giành chính quyền ở Hà Nội.",
+         1,
+         "Dân chúng ủng hộ rầm rộ, cờ đỏ sao vàng bay trên khắp các làng."
+        ],
+        [
+         "Đoạn tư liệu khẳng định Cách mạng tháng Tám thành công ở Hà Nội đã xoá bỏ vĩnh viễn các tệ nạn xã hội.",
+         0,
+         "Tư liệu chỉ nói về sự ủng hộ của dân chúng, không đề cập việc xoá bỏ tệ nạn xã hội."
+        ],
+        [
+         "Đoạn tư liệu phản ánh thái độ ngoan cố, chống đối và quyết tâm duy trì chế độ thống trị của quân phiệt Nhật Bản.",
+         0,
+         "Tư liệu nói về khí thế cách mạng của dân chúng, không nói về thái độ cố chấp của quân Nhật."
+        ]
+       ],
+       "n": 49
+      },
+      {
+       "t": "tf",
+       "s": "“Bảo Đại đọc xong [Chiếu thoái vị] thì trên kì đài cờ vàng của nhà vua từ từ hạ xuống và lá cờ nền đỏ thắm tươi long lanh năm cánh sao vàng được kéo lên giữa những tiếng vỗ tay những tiếng hoan hô như sấm... rồi ông Trần Huy Liệu đọc bản tuyên bổ của Đoàn đại biểu Chính phủ, nêu rõ thắng lợi của Cách mạng tháng Tám là kết quả của hàng mấy chục năm tranh đấu anh dũng, kiên cường, bền bỉ của nhân dân cả nước, tuyên bố chấm dứt vĩnh viễn chế độ quân chủ, ...”.<br>(Phạm Khắc Hoè, Từ triều đình Huế đến chiến khu Việt Bắc, NXB Thuận Hóa, Huế, 1987, tr.86)",
+       "ins": "Đọc đoạn tư liệu dưới đây, chọn đúng hoặc sai ở mỗi ý a, b, c, d.",
+       "lv": 1,
+       "st": [
+        [
+         "Vua Bảo Đại thoái vị là mốc đánh dấu sự toàn thắng của Cách mạng tháng Tám năm 1945.",
+         0,
+         "Thoái vị của Bảo Đại chấm dứt chế độ quân chủ, nhưng không phải là mốc toàn thắng của cách mạng."
+        ],
+        [
+         "Đoạn tư liệu chứng tỏ cuộc cách mạng dân tộc dân chủ nhân dân đã hoàn thành trong phạm vi cả nước.",
+         0,
+         "Cách mạng dân tộc dân chủ nhân dân năm 1945 chưa hoàn thành trong cả nước."
+        ],
+        [
+         "Nội dung đoạn tư liệu phản ánh sự kiện vua Bảo Đại thoái vị ngày 30-8-1945 tại Huế.",
+         1,
+         "Bảo Đại thoái vị ngày 30-8-1945 tại Huế."
+        ],
+        [
+         "Đoạn tư liệu khẳng định chế độ quân chủ ở Việt Nam hoàn toàn sụp đổ.",
+         1,
+         "Việc vua thoái vị chấm dứt chế độ quân chủ ở Việt Nam."
+        ]
+       ],
+       "n": 50
+      },
+      {
+       "t": "tf",
+       "s": "Chúng ta muốn hòa bình, chúng ta phải nhân nhượng. Nhưng chúng ta càng nhân nhượng, thực dân Pháp càng lấn tới, vì chúng quyết tâm cướp nước ta lần nữa!<br>Không! Chúng ta thà hi sinh tất cả, chứ nhất định không chịu mất nước, nhất định không chịu làm nô lệ”.<br>(Hồ Chí Minh, Lời kêu gọi toàn quốc kháng chiến (19-12-1946), trích trong: Hồ Chí Minh, Toàn tập,<br>Tập 4, NXB Chính trị quốc gia Sự thật, Hà Nội, 2011, tr.534)",
+       "ins": "Đọc đoạn tư liệu dưới đây, chọn đúng hoặc sai ở mỗi ý a, b, c, d.",
+       "lv": 1,
+       "st": [
+        [
+         "Chủ tịch Hồ Chí Minh kêu gọi toàn dân đứng lên kháng chiến chống thực dân Pháp xâm lược để bảo vệ nền độc lập dân tộc.",
+         1,
+         "Lời kêu gọi toàn quốc kháng chiến (19-12-1946) kêu gọi toàn dân đứng lên chống thực dân Pháp."
+        ],
+        [
+         "Đoạn tư liệu thể hiện khát vọng hoà bình và sự nhân nhượng đến giới hạn cuối cùng của Việt Nam đối với thực dân Pháp.",
+         1,
+         "Đoạn tư liệu thể hiện mong muốn hòa bình và sự nhân nhượng đến giới hạn cuối cùng."
+        ],
+        [
+         "Đoạn tư liệu phản ánh nguyên nhân cơ bản dẫn đến bùng nổ cuộc kháng chiến toàn quốc chống thực dân Pháp xâm lược (19-12-1946).",
+         1,
+         "Thực dân Pháp quyết cướp nước lần nữa là nguyên nhân cơ bản dẫn đến kháng chiến toàn quốc."
+        ],
+        [
+         "Đoạn tư liệu là văn bản quan trọng duy nhất xác định đường lối kháng chiến toàn quốc chống thực dân Pháp xâm lược.",
+         0,
+         "Lời kêu gọi là văn bản quan trọng nhưng không phải duy nhất xác định đường lối kháng chiến."
+        ]
+       ],
+       "n": 51
+      },
+      {
+       "t": "tf",
+       "s": "“Các đảng viên Cộng sản (Pháp) ngay từ lúc này đã tích cực bênh vực Việt Minh. Cuộc chiến tranh xâm lược của Pháp đối với họ là một “cuộc chiến tranh bẩn thỉu\". Còn đối với những người khác, đây là một “cuộc chiến tranh nhục nhã”, “cuộc chiến tranh không dám xưng tên”<br>(Hen-ri Na-va, Đông Dương hấp hối, NXB Công an nhân dân, Hà Nội, 2004, tr.15)",
+       "ins": "Đọc đoạn tư liệu dưới đây, chọn đúng hoặc sai ở mỗi ý a, b, c, d.",
+       "lv": 1,
+       "st": [
+        [
+         "Đoạn tư liệu phản ánh nguyên nhân thất bại của Pháp trong cuộc chiến tranh ở Việt Nam.",
+         1,
+         "Sự phản đối và thiếu chính nghĩa trong nước là một nguyên nhân dẫn đến thất bại của Pháp."
+        ],
+        [
+         "Nhận định của Hen-ri Na-va thể hiện tính chất phi nghĩa của cuộc chiến tranh mà thực dân Pháp tiến hành ở Việt Nam.",
+         1,
+         "Cuộc chiến tranh của Pháp ở Việt Nam mang tính phi nghĩa."
+        ],
+        [
+         "Đoạn tư liệu phản ánh ý nghĩa lịch sử của cuộc kháng chiến chống thực dân Pháp xâm lược (1945 - 1954) của Việt Nam.",
+         0,
+         "Tư liệu nói về nhận định của người Pháp về cuộc chiến, không nêu ý nghĩa lịch sử đối với Việt Nam."
+        ],
+        [
+         "Đoạn tư liệu phản ánh nhận thức đa chiều về cuộc chiến tranh của Pháp ở Việt Nam.",
+         1,
+         "Trong xã hội Pháp có nhiều quan điểm khác nhau về cuộc chiến tranh."
+        ]
+       ],
+       "n": 52
+      },
+      {
+       "t": "tf",
+       "s": "\"Nhiều đồng chí Việt Nam đã hi sinh trên chiến trường sầm Nưa, cánh đồng Chum, ... Nhiều cán bộ Việt Nam sang Lào hoạt động từ khi cách mạng mới bắt đầu cho đến khi tóc bạc, coi nhân dân Lào như nhân dân mình, coi sự nghiệp cách mạng Lào như sự nghiệp cách mạng Việt Nam\".<br>(Cay-xỏn Phôm-vi-hẳn, về cuộc cách mạng dân tộc, dân chủ ở Lào, NXB Sự thật, Hà Nội, 1985, tr.22)",
+       "ins": "Đọc đoạn tư liệu dưới đây, chọn đúng hoặc sai ở mỗi ý a, b, c, d.",
+       "lv": 1,
+       "st": [
+        [
+         "Nhận định của Cay-xỏn Phôm-vi-hăn chứng tỏ Việt Nam đóng vai trò quyết định đôi với sự phát triển của cách mạng Lào.",
+         0,
+         "Tư liệu thể hiện sự giúp đỡ của Việt Nam, không khẳng định vai trò quyết định đối với cách mạng Lào."
+        ],
+        [
+         "Đoạn tư liệu thể hiện tình đoàn kết chiến đấu của nhân dân Việt Nam - Lào trong cuộc kháng chiến chống Mỹ, cứu nước.",
+         1,
+         "Tư liệu thể hiện tình đoàn kết chiến đấu Việt - Lào trong kháng chiến chống Mỹ."
+        ],
+        [
+         "Đoạn tư liệu phản ánh đóng góp quan trọng của nhân dân Việt Nam đối với sự nghiệp cách mạng của nhân dân Lào.",
+         1,
+         "Nhân dân Việt Nam đã có đóng góp quan trọng, kể cả hi sinh xương máu, cho cách mạng Lào."
+        ],
+        [
+         "Nhận định của Cay-xỏn Phôm-vi-hăn thể hiện sự biết ơn đối với nhân dân Việt Nam trong cuộc kháng chiến chống Mỹ (1954 - 1975).",
+         1,
+         "Lời nhận định thể hiện sự biết ơn đối với nhân dân Việt Nam."
+        ]
+       ],
+       "n": 53
+      },
+      {
+       "t": "tf",
+       "s": "“Năm tháng sẽ trôi qua, nhưng thắng lợi của nhân dân ta trong sự nghiệp kháng chiến chống Mỹ, cứu nước mãi mãi được ghi vào lịch sử dân tộc ta như một trong những trang chói lọi nhất, một biểu tượng sáng ngời về sự toàn thắng của chủ nghĩa anh hùng cách mạng và trí tuệ con người, và đi vào lịch sử thế giới như một chiến công vĩ đại của thế kỉ XX, một sự kiện có tầm quan trọng quốc tế to lớn và có tính thời đại sâu sắc\".<br>(Đảng Cộng sản Việt Nam, Báo cáo chính trị của Ban Chấp hành Trung ương<br>tại Đại hội đại biểu toàn quốc lần thứ IV (1976), trích trong: Văn kiện Đảng, Toàn tập, Tập 37,<br>NXB Chinh trị quốc gia, Hà Nội, 2004, tr.457)",
+       "ins": "Đọc đoạn tư liệu dưới đây, chọn đúng hoặc sai ở mỗi ý a, b, c, d.",
+       "lv": 1,
+       "st": [
+        [
+         "Nhận định của Đảng Cộng sản Việt Nam phản ánh mối quan hệ gắn bó giữa cách mạng Việt Nam và cách mạng thế giới.",
+         0,
+         "Tư liệu tập trung vào ý nghĩa của thắng lợi, không nhấn mạnh mối quan hệ với cách mạng thế giới."
+        ],
+        [
+         "Đoạn tư liệu phản ánh ý nghĩa lịch sử của cuộc kháng chiến chống Mỹ, cứu nước (1954 - 1975) đối với dân tộc Việt Nam.",
+         1,
+         "Thắng lợi của kháng chiến chống Mỹ là mốc lịch sử với dân tộc Việt Nam."
+        ],
+        [
+         "Đoạn tư liệu phản ánh ý nghĩa của cuộc kháng chiến chống Mỹ, cứu nước (1954 - 1975) đối với thế giới.",
+         1,
+         "Thắng lợi có ý nghĩa đối với thế giới, khẳng định sức mạnh của cách mạng và trí tuệ con người."
+        ],
+        [
+         "Thắng lợi của cuộc kháng chiến chống Mỹ, cứu nước của nhân dân Việt Nam đã tác động đến tất cả các quốc gia trên thế giới.",
+         0,
+         "Tư liệu nói về ý nghĩa đối với thế giới nói chung, không khẳng định tác động đến tất cả các quốc gia."
+        ]
+       ],
+       "n": 54
+      },
+      {
+       "t": "tf",
+       "s": "“... Con hiểu lòng mẹ héo hon, đau xót khi con của mẹ còn phải lăn mình trong lửa đạn, những lá thư của con, của các em gửi đến mẹ chỉ nói lên một phần vạn sự gian khổ ác liệt... lòng con bao giờ cũng ao ước được trở về với mẹ với ba, với miền Bắc ngàn vạn yêu thương\".<br>(Nhật ký Đặng Thuỳ Trâm, NXB Hội Nhà văn, Hà Nội, 2023, tr.252 - 253)",
+       "ins": "Đọc đoạn tư liệu dưới đây, chọn đúng hoặc sai ở mỗi ý a, b, c, d.",
+       "lv": 1,
+       "st": [
+        [
+         "Đoạn tư liệu phản ánh nỗi buồn và bi quan của những người con phải xa gia đình vì chiến tranh.",
+         0,
+         "Lá thư thể hiện nỗi nhớ nhà và niềm tin, không thể hiện sự bi quan."
+        ],
+        [
+         "Đoạn tư liệu phản ánh sự khốc liệt của chiến tranh.",
+         1,
+         "Tư liệu mô tả \"lửa đạn\", \"gian khổ ác liệt\" của chiến tranh."
+        ],
+        [
+         "Đoạn tư liệu là minh chứng về tình cảm gia đình sâu nặng và trách nhiệm của người trẻ đối với cuộc kháng chiến chống Mỹ, cứu nước.",
+         1,
+         "Tư liệu thể hiện tình cảm gia đình và trách nhiệm của người trẻ với kháng chiến."
+        ],
+        [
+         "Đoạn tư liệu phản ánh nỗi đau của sự chia cắt đất nước trong cuộc chiến tranh ở Việt Nam.",
+         1,
+         "Tư liệu nói về nỗi đau xa cách giữa miền Bắc và người con ở miền Nam trong chiến tranh."
+        ]
+       ],
+       "n": 55
+      },
+      {
+       "t": "tf",
+       "s": "“Khối đại đoàn kết toàn dân tuy có phạm vi rộng rãi nhưng lại được tổ chức một cách có hệ thống để phối hợp hành động, do đó sức mạnh của đoàn kết toàn dân được tăng lên gấp bội. Cuộc đấu tranh giải phóng dân tộc đã được toàn dân tiến hành một cách có tổ chức... nên dù trải qua nhiều hi sinh, gian khổ lâu dài, nhưng cuối cùng đã giành được thắng lợi\".<br>(Lê Hữu Nghĩa (Chủ biên), Những bài học kinh nghiệm của cách mạng Việt Nam,<br>NXB Chính trị quốc gia Sự thật, Hà Nội, 2023, tr.159 - 160)",
+       "ins": "Đọc đoạn tư liệu dưới đây, chọn đúng hoặc sai ở mỗi ý a, b, c, d.",
+       "lv": 1,
+       "st": [
+        [
+         "Đoạn tư liệu khẳng định sức mạnh của khối đoàn kết dân tộc là cội nguồn tạo nên thắng lợi của cách mạng Việt Nam.",
+         1,
+         "Đoàn kết toàn dân là cội nguồn sức mạnh tạo nên thắng lợi của cách mạng Việt Nam."
+        ],
+        [
+         "Đoạn tư liệu phản ánh bài học về củng cố, tăng cường khối đại đoàn kết dân tộc của các cuộc kháng chiến bảo vệ Tổ quốc.",
+         1,
+         "Đoạn tư liệu nêu bài học củng cố, tăng cường khối đại đoàn kết trong các cuộc kháng chiến."
+        ],
+        [
+         "Đoạn tư liệu khẳng định sức mạnh của đại đoàn kết dân tộc là nhân tố duy nhất tạo nên thắng lợi của cuộc đấu tranh giải phóng dân tộc ở Việt Nam.",
+         0,
+         "Đại đoàn kết là nhân tố quan trọng, không phải nhân tố duy nhất tạo nên thắng lợi."
+        ],
+        [
+         "Đoạn tư liệu phản ánh về đường lối đấu tranh giải phóng dân tộc của Đảng Cộng sản Việt Nam.",
+         0,
+         "Tư liệu nói về sức mạnh của đoàn kết, không nói về đường lối đấu tranh giải phóng dân tộc."
+        ]
+       ],
+       "n": 56
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
