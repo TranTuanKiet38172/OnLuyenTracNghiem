@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": "20261202123645212",
+ "version": "20261207110930557",
  "collections": [
   {
    "path": "data/sinh12-tkn-2627.json",
@@ -153,6 +153,10 @@
   {
    "path": "data/theory-hoa.json",
    "v": "20261202105458102"
+  },
+  {
+   "path": "data/su-on-tap-thi.json",
+   "v": "20261207110930557"
   }
  ],
  "figures": {
