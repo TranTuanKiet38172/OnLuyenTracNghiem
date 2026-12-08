@@ -1,0 +1,502 @@
+{
+ "id": "sinh-bai-1-dna-va-co-che-tai-ban-dna",
+ "subject": "Sinh học",
+ "name": "Bài 1: DNA và cơ chế tái bản DNA",
+ "chapters": [
+  {
+   "name": "Chung",
+   "lessons": [
+    {
+     "id": "bai-1-dna-va-co-che-tai-ban-dna",
+     "name": "Bài 1: DNA và cơ chế tái bản DNA",
+     "qs": [
+      {
+       "t": "mc",
+       "s": "Khi phân tích thành phần nucleotide của bốn mẫu acid nucleic, người ta thu được kết quả sau:<br>[table:  ;; Mẫu | Các loại nucleotide phát hiện được ;; I | A, T, G, C ;; II | A, U, G, C ;; III | A, T, G ;; IV | T, G, C]<br>Dựa vào thành phần nucleotide, mẫu nào sau đây chắc chắn không phải DNA?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Mẫu I.",
+        "Mẫu II.",
+        "Mẫu III.",
+        "Mẫu IV."
+       ],
+       "a": 1,
+       "e": "DNA được cấu tạo từ 4 loại đơn phân là A, T, G, C và không có U; mẫu II chứa U nên chắc chắn không phải DNA.",
+       "n": 1
+      },
+      {
+       "t": "mc",
+       "s": "Ở các sinh vật có cấu tạo tế bào, vật chất di truyền lưu giữ phần lớn thông tin di truyền là",
+       "k": "lt",
+       "o": [
+        "DNA sợi kép.",
+        "DNA sợi đơn.",
+        "RNA.",
+        "protein."
+       ],
+       "a": 0,
+       "e": "Ở hầu hết các sinh vật có cấu tạo tế bào, vật chất di truyền chủ yếu nằm trong nhân hoặc vùng nhân là phân tử DNA mạch kép.",
+       "n": 2
+      },
+      {
+       "t": "mc",
+       "s": "Hình bên mô phỏng một đơn vị cấu tạo của phân tử DNA gồm ba thành phần: nhóm phosphate, đường deoxyribose và một nitrogenous base. Đơn vị cấu tạo được mô tả trong hình là<br>[svg: &lt;svg viewBox=\"0 0 460 190\" width=\"460\" height=\"190\" xmlns=\"http://www.w3.org/2000/svg\"&gt;&lt;circle cx=\"75\" cy=\"75\" r=\"34\" fill=\"#e8eef5\" stroke=\"#222\" stroke-width=\"1.5\"/&gt;&lt;text x=\"75\" y=\"80\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" font-family=\"Arial\"&gt;P&lt;/text&gt;&lt;text x=\"75\" y=\"56\" text-anchor=\"middle\" font-size=\"13\" font-family=\"Arial\"&gt;O-&lt;/text&gt;&lt;text x=\"75\" y=\"102\" text-anchor=\"middle\" font-size=\"13\" font-family=\"Arial\"&gt;O-&lt;/text&gt;&lt;text x=\"51\" y=\"80\" text-anchor=\"middle\" font-size=\"13\" font-family=\"Arial\"&gt;O&lt;/text&gt;&lt;text x=\"99\" y=\"80\" text-anchor=\"middle\" font-size=\"13\" font-family=\"Arial\"&gt;O&lt;/text&gt;&lt;text x=\"75\" y=\"130\" text-anchor=\"middle\" font-size=\"13\" font-family=\"Arial\"&gt;Nhóm phosphate&lt;/text&gt;&lt;line x1=\"109\" y1=\"75\" x2=\"155\" y2=\"95\" stroke=\"#222\" stroke-width=\"1.5\"/&gt;&lt;text x=\"148\" y=\"82\" text-anchor=\"middle\" font-size=\"13\" font-family=\"Arial\"&gt;5'&lt;/text&gt;&lt;polygon points=\"205,65 255,95 236,142 174,142 155,95\" fill=\"#f5f5f5\" stroke=\"#222\" stroke-width=\"1.5\"/&gt;&lt;text x=\"205\" y=\"85\" text-anchor=\"middle\" font-size=\"13\" font-family=\"Arial\"&gt;O&lt;/text&gt;&lt;text x=\"166\" y=\"156\" text-anchor=\"middle\" font-size=\"13\" font-family=\"Arial\"&gt;3'&lt;/text&gt;&lt;text x=\"263\" y=\"112\" text-anchor=\"middle\" font-size=\"13\" font-family=\"Arial\"&gt;1'&lt;/text&gt;&lt;text x=\"205\" y=\"175\" text-anchor=\"middle\" font-size=\"13\" font-family=\"Arial\"&gt;Đường deoxyribose&lt;/text&gt;&lt;line x1=\"255\" y1=\"95\" x2=\"300\" y2=\"75\" stroke=\"#222\" stroke-width=\"1.5\"/&gt;&lt;polygon points=\"330,40 360,57 360,92 330,109 300,92 300,57\" fill=\"#e8eef5\" stroke=\"#222\" stroke-width=\"1.5\"/&gt;&lt;text x=\"353\" y=\"65\" text-anchor=\"middle\" font-size=\"13\" font-family=\"Arial\"&gt;N&lt;/text&gt;&lt;text x=\"308\" y=\"90\" text-anchor=\"middle\" font-size=\"13\" font-family=\"Arial\"&gt;N&lt;/text&gt;&lt;line x1=\"330\" y1=\"40\" x2=\"330\" y2=\"22\" stroke=\"#222\" stroke-width=\"1.5\"/&gt;&lt;text x=\"330\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" font-family=\"Arial\"&gt;NH2&lt;/text&gt;&lt;text x=\"412\" y=\"80\" text-anchor=\"middle\" font-size=\"13\" font-family=\"Arial\"&gt;Base nitrogen&lt;/text&gt;&lt;/svg&gt;]",
+       "k": "lt",
+       "o": [
+        "một nucleotide.",
+        "một amino acid.",
+        "một nucleosome.",
+        "một monosaccharide."
+       ],
+       "a": 0,
+       "e": "Một nucleotide cấu tạo gồm 3 thành phần: nhóm phosphate, đường pentose (deoxyribose ở DNA) và một nitrogenous base.",
+       "n": 3
+      },
+      {
+       "t": "mc",
+       "s": "Trong 4 loại đơn phân của DNA, hai nitrogenous base thuộc nhóm pyrimidine là",
+       "k": "lt",
+       "o": [
+        "Cytosine và Adenine.",
+        "Guanine và Adenine.",
+        "Thymine và Cytosine.",
+        "Adenine và Thymine."
+       ],
+       "a": 2,
+       "e": "Nhóm pyrimidine (kích thước nhỏ, 1 vòng) gồm Thymine (T) và Cytosine (C); nhóm purine gồm Adenine (A) và Guanine (G).",
+       "n": 4
+      },
+      {
+       "t": "mc",
+       "s": "Một nhà nghiên cứu xử lí DNA bằng phản ứng hóa học làm tách một thành phần của nucleotide nhưng không làm đứt khung đường – phosphate của mạch. Thành phần bị tách là",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Đường deoxyribose.",
+        "Nitrogenous base.",
+        "Gốc phosphate.",
+        "Đường deoxyribose và nitrogenous base."
+       ],
+       "a": 1,
+       "e": "Khung xương của mạch polynucleotide gồm đường deoxyribose và gốc phosphate liên kết với nhau, còn nitrogenous base gắn vào đường nên khi tách ra không làm đứt khung mạch.",
+       "n": 5
+      },
+      {
+       "t": "mc",
+       "s": "Phân tích một mẫu nucleic acid được cho là DNA sợi kép lấy từ tế bào người, người ta thu được A = G = 20%, T = C = 30%. Dựa vào nguyên tắc bổ sung, kết luận hợp lí nhất là",
+       "lv": 1,
+       "k": "tt",
+       "o": [
+        "Mẫu DNA đang được tái bản nên tỉ lệ nucleotide bị thay đổi.",
+        "Mẫu chắc chắn là DNA của vi khuẩn gây bệnh.",
+        "DNA tế bào người đã bị đột biến làm thay đổi đồng thời quy luật A = T và G = C.",
+        "Dữ liệu không phù hợp với một phân tử DNA sợi kép hoàn chỉnh của tế bào người."
+       ],
+       "a": 3,
+       "e": "Trong phân tử DNA sợi kép hoàn chỉnh, theo nguyên tắc bổ sung luôn có A = T và G = C, do đó số liệu A ≠ T và G ≠ C là không phù hợp.",
+       "n": 6
+      },
+      {
+       "t": "mc",
+       "s": "Một đoạn DNA mạch kép được quan sát trong quá trình tái bản và ghi nhận có nhiều “bong bóng tái bản” xuất hiện đồng thời tại các vị trí khác nhau trên cùng phân tử DNA. Đặc điểm trên có ý nghĩa chủ yếu là",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "giúp rút ngắn thời gian tái bản của phân tử DNA có kích thước lớn.",
+        "đảm bảo mỗi phân tử DNA chỉ được tái bản tại một điểm duy nhất.",
+        "làm cho mỗi đoạn DNA được tổng hợp theo một nguyên tắc bổ sung khác nhau.",
+        "giúp hai mạch mới của DNA đều được tổng hợp liên tục theo chiều 3' → 5'."
+       ],
+       "a": 0,
+       "e": "Việc hình thành nhiều đơn vị tái bản (bong bóng tái bản) đồng thời trên phân tử DNA kích thước lớn ở sinh vật nhân thực giúp tăng tốc độ và rút ngắn thời gian nhân đôi.",
+       "n": 7
+      },
+      {
+       "t": "mc",
+       "s": "Một tế bào được nuôi trong môi trường có nucleotide đánh dấu. Sau một chu kì tế bào, người ta phát hiện các phân tử DNA trong hai tế bào con đều chứa nucleotide đánh dấu trên các mạch DNA mới được tổng hợp. Kết quả trên phản ánh trực tiếp cơ chế nào?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Phiên mã.",
+        "Dịch mã.",
+        "Tái bản DNA.",
+        "Giảm phân."
+       ],
+       "a": 2,
+       "e": "Quá trình tái bản DNA diễn ra theo nguyên tắc bán bảo toàn, tạo ra hai phân tử DNA con mỗi phân tử gồm một mạch cũ và một mạch mới được tổng hợp từ nguyên liệu môi trường.",
+       "n": 8
+      },
+      {
+       "t": "mc",
+       "s": "Một học sinh mô tả các vai trò của DNA như sau. Mô tả nào không phù hợp với vai trò của DNA trong tế bào?",
+       "k": "lt",
+       "o": [
+        "Mang thông tin di truyền quy định sự hình thành các tính trạng của cơ thể.",
+        "Đóng vai trò quan trọng trong tiến hóa thông qua các đột biến của DNA.",
+        "Trực tiếp tham gia vào quá trình sinh tổng hợp protein.",
+        "Duy trì thông tin di truyền ổn định qua các thế hệ tế bào của cơ thể."
+       ],
+       "a": 2,
+       "e": "DNA không trực tiếp tham gia sinh tổng hợp protein mà truyền thông tin qua mRNA trung gian để tổng hợp protein ở ribosome.",
+       "n": 9
+      },
+      {
+       "t": "mc",
+       "s": "Khi nghiên cứu vi khuẩn, người ta thu dịch chiết từ các tế bào mang một đặc điểm di truyền. Dịch chiết vẫn làm tế bào nhận biểu hiện đặc điểm đó sau khi xử lí bằng enzyme phân giải protein hoặc RNA; nhưng khả năng này mất đi khi dịch chiết được xử lí bằng enzyme phân giải DNA.<br>Kết quả thí nghiệm trên cung cấp bằng chứng trực tiếp nhất cho thấy DNA",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "là thành phần chủ yếu cấu tạo nên màng tế bào.",
+        "mang thông tin di truyền quy định các đặc điểm của tế bào.",
+        "trực tiếp xúc tác các phản ứng chuyển hóa trong tế bào.",
+        "trực tiếp tổng hợp protein để biểu hiện tính trạng."
+       ],
+       "a": 1,
+       "e": "Khi DNA bị phân giải thì hiện tượng biến nạp (truyền đặc điểm di truyền) mất đi, chứng tỏ DNA chính là vật chất mang thông tin di truyền.",
+       "n": 10
+      },
+      {
+       "t": "mc",
+       "s": "Một gene trong tế bào nhân thực được biểu hiện theo sơ đồ:<br>[svg: &lt;svg viewBox=\"0 0 600 110\" width=\"600\" height=\"110\" xmlns=\"http://www.w3.org/2000/svg\"&gt;&lt;defs&gt;&lt;marker id=\"arr11\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"&gt;&lt;path d=\"M0,0 L8,4 L0,8 z\" fill=\"#222\"/&gt;&lt;/marker&gt;&lt;/defs&gt;&lt;rect x=\"10\" y=\"35\" width=\"105\" height=\"40\" rx=\"4\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/&gt;&lt;text x=\"62\" y=\"60\" text-anchor=\"middle\" font-size=\"14\" font-family=\"Arial\"&gt;DNA của gene&lt;/text&gt;&lt;line x1=\"115\" y1=\"55\" x2=\"173\" y2=\"55\" stroke=\"#222\" stroke-width=\"1.5\" marker-end=\"url(#arr11)\"/&gt;&lt;text x=\"144\" y=\"45\" text-anchor=\"middle\" font-size=\"13\" font-family=\"Arial\"&gt;(1)&lt;/text&gt;&lt;text x=\"144\" y=\"75\" text-anchor=\"middle\" font-size=\"13\" font-family=\"Arial\"&gt;Phiên mã&lt;/text&gt;&lt;rect x=\"175\" y=\"35\" width=\"90\" height=\"40\" rx=\"4\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/&gt;&lt;text x=\"220\" y=\"60\" text-anchor=\"middle\" font-size=\"14\" font-family=\"Arial\"&gt;pre-mRNA&lt;/text&gt;&lt;line x1=\"265\" y1=\"55\" x2=\"328\" y2=\"55\" stroke=\"#222\" stroke-width=\"1.5\" marker-end=\"url(#arr11)\"/&gt;&lt;text x=\"296\" y=\"45\" text-anchor=\"middle\" font-size=\"13\" font-family=\"Arial\"&gt;(2)&lt;/text&gt;&lt;text x=\"296\" y=\"75\" text-anchor=\"middle\" font-size=\"13\" font-family=\"Arial\"&gt;Xử lí RNA&lt;/text&gt;&lt;rect x=\"330\" y=\"35\" width=\"135\" height=\"40\" rx=\"4\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/&gt;&lt;text x=\"397\" y=\"60\" text-anchor=\"middle\" font-size=\"14\" font-family=\"Arial\"&gt;mRNA trưởng thành&lt;/text&gt;&lt;line x1=\"465\" y1=\"55\" x2=\"518\" y2=\"55\" stroke=\"#222\" stroke-width=\"1.5\" marker-end=\"url(#arr11)\"/&gt;&lt;text x=\"491\" y=\"45\" text-anchor=\"middle\" font-size=\"13\" font-family=\"Arial\"&gt;(3)&lt;/text&gt;&lt;text x=\"491\" y=\"75\" text-anchor=\"middle\" font-size=\"13\" font-family=\"Arial\"&gt;Dịch mã&lt;/text&gt;&lt;rect x=\"520\" y=\"35\" width=\"70\" height=\"40\" rx=\"4\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/&gt;&lt;text x=\"555\" y=\"60\" text-anchor=\"middle\" font-size=\"14\" font-family=\"Arial\"&gt;Protein&lt;/text&gt;&lt;/svg&gt;]<br>Nhận định nào sau đây không đúng?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Quá trình (1) sử dụng một mạch DNA của gene làm khuôn để tổng hợp RNA.",
+        "Quá trình (2) có thể loại bỏ các intron và nối các exon để tạo mRNA trưởng thành.",
+        "Trong quá trình (3), ribosome trực tiếp đọc trình tự nucleotide trên DNA để tổng hợp chuỗi polypeptide.",
+        "Trình tự nucleotide của DNA chứa thông tin có thể quy định trình tự amino acid của protein thông qua RNA trung gian."
+       ],
+       "a": 2,
+       "e": "Trong quá trình dịch mã (3), ribosome trượt trên phân tử mRNA trưởng thành để đọc mã di truyền và tổng hợp chuỗi polypeptide chứ không đọc trực tiếp trên DNA.",
+       "n": 11
+      },
+      {
+       "t": "mc",
+       "s": "Cho hình vẽ cấu tạo của một nucleotide. Nucleotide này là đơn phân của phân tử nào sau đây?<br>[svg: &lt;svg viewBox=\"0 0 500 225\" width=\"500\" height=\"225\" xmlns=\"http://www.w3.org/2000/svg\"&gt;&lt;circle cx=\"65\" cy=\"65\" r=\"32\" fill=\"#e8eef5\" stroke=\"#222\" stroke-width=\"1.5\"/&gt;&lt;text x=\"65\" y=\"70\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" font-family=\"Arial\"&gt;P&lt;/text&gt;&lt;text x=\"65\" y=\"47\" text-anchor=\"middle\" font-size=\"13\" font-family=\"Arial\"&gt;O-&lt;/text&gt;&lt;text x=\"65\" y=\"91\" text-anchor=\"middle\" font-size=\"13\" font-family=\"Arial\"&gt;O-&lt;/text&gt;&lt;text x=\"42\" y=\"70\" text-anchor=\"middle\" font-size=\"13\" font-family=\"Arial\"&gt;O&lt;/text&gt;&lt;text x=\"88\" y=\"70\" text-anchor=\"middle\" font-size=\"13\" font-family=\"Arial\"&gt;O&lt;/text&gt;&lt;text x=\"65\" y=\"116\" text-anchor=\"middle\" font-size=\"13\" font-family=\"Arial\"&gt;Phosphate group&lt;/text&gt;&lt;polyline points=\"97,65 142,65 142,125\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.5\"/&gt;&lt;text x=\"142\" y=\"58\" text-anchor=\"middle\" font-size=\"13\" font-family=\"Arial\"&gt;CH2&lt;/text&gt;&lt;polygon points=\"192,90 242,125 224,175 160,175 142,125\" fill=\"#f5f5f5\" stroke=\"#222\" stroke-width=\"1.5\"/&gt;&lt;text x=\"192\" y=\"110\" text-anchor=\"middle\" font-size=\"13\" font-family=\"Arial\"&gt;O&lt;/text&gt;&lt;text x=\"192\" y=\"148\" text-anchor=\"middle\" font-size=\"13\" font-family=\"Arial\"&gt;Deoxyribose&lt;/text&gt;&lt;line x1=\"160\" y1=\"175\" x2=\"160\" y2=\"196\" stroke=\"#222\" stroke-width=\"1.5\"/&gt;&lt;text x=\"160\" y=\"210\" text-anchor=\"middle\" font-size=\"13\" font-family=\"Arial\"&gt;OH&lt;/text&gt;&lt;line x1=\"224\" y1=\"175\" x2=\"224\" y2=\"196\" stroke=\"#222\" stroke-width=\"1.5\"/&gt;&lt;text x=\"224\" y=\"210\" text-anchor=\"middle\" font-size=\"13\" font-family=\"Arial\"&gt;H (2')&lt;/text&gt;&lt;line x1=\"242\" y1=\"125\" x2=\"242\" y2=\"85\" stroke=\"#222\" stroke-width=\"1.5\"/&gt;&lt;polygon points=\"242,85 227,55 252,30 282,45 282,80\" fill=\"#e8eef5\" stroke=\"#222\" stroke-width=\"1.5\"/&gt;&lt;polygon points=\"282,45 317,25 352,45 352,80 317,100 282,80\" fill=\"#e8eef5\" stroke=\"#222\" stroke-width=\"1.5\"/&gt;&lt;line x1=\"317\" y1=\"25\" x2=\"317\" y2=\"12\" stroke=\"#222\" stroke-width=\"1.5\"/&gt;&lt;text x=\"317\" y=\"11\" text-anchor=\"middle\" font-size=\"13\" font-family=\"Arial\"&gt;NH2&lt;/text&gt;&lt;text x=\"317\" y=\"125\" text-anchor=\"middle\" font-size=\"13\" font-family=\"Arial\"&gt;Nitrogenous base&lt;/text&gt;&lt;text x=\"317\" y=\"142\" text-anchor=\"middle\" font-size=\"13\" font-family=\"Arial\"&gt;(Adenine)&lt;/text&gt;&lt;/svg&gt;]",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "mRNA.",
+        "tRNA.",
+        "rRNA.",
+        "DNA."
+       ],
+       "a": 3,
+       "e": "Nucleotide trong hình có đường deoxyribose (không có nhóm -OH ở vị trí carbon số 2') và base nitrogenous là Adenine, nên là đơn phân của DNA.",
+       "n": 12
+      },
+      {
+       "t": "mc",
+       "s": "Sơ đồ nào sau đây mô tả đúng về giai đoạn kéo dài mạch polynucleotide mới trên một chạc chữ Y trong quá trình tái bản DNA ở sinh vật nhân sơ?<br>[svg: &lt;svg viewBox=\"0 0 600 175\" width=\"600\" height=\"175\" xmlns=\"http://www.w3.org/2000/svg\"&gt;&lt;defs&gt;&lt;marker id=\"arr13\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"&gt;&lt;path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#222\"/&gt;&lt;/marker&gt;&lt;/defs&gt;&lt;g transform=\"translate(10,10)\"&gt;&lt;line x1=\"15\" y1=\"55\" x2=\"70\" y2=\"55\" stroke=\"#222\" stroke-width=\"1.5\"/&gt;&lt;line x1=\"15\" y1=\"80\" x2=\"70\" y2=\"80\" stroke=\"#222\" stroke-width=\"1.5\"/&gt;&lt;line x1=\"22\" y1=\"55\" x2=\"22\" y2=\"80\" stroke=\"#222\"/&gt;&lt;line x1=\"32\" y1=\"55\" x2=\"32\" y2=\"80\" stroke=\"#222\"/&gt;&lt;line x1=\"42\" y1=\"55\" x2=\"42\" y2=\"80\" stroke=\"#222\"/&gt;&lt;line x1=\"52\" y1=\"55\" x2=\"52\" y2=\"80\" stroke=\"#222\"/&gt;&lt;line x1=\"62\" y1=\"55\" x2=\"62\" y2=\"80\" stroke=\"#222\"/&gt;&lt;line x1=\"70\" y1=\"55\" x2=\"125\" y2=\"25\" stroke=\"#222\" stroke-width=\"1.5\"/&gt;&lt;line x1=\"70\" y1=\"80\" x2=\"125\" y2=\"110\" stroke=\"#222\" stroke-width=\"1.5\"/&gt;&lt;text x=\"2\" y=\"55\" font-size=\"13\" font-family=\"Arial\"&gt;3'&lt;/text&gt;&lt;text x=\"2\" y=\"88\" font-size=\"13\" font-family=\"Arial\"&gt;5'&lt;/text&gt;&lt;text x=\"122\" y=\"20\" font-size=\"13\" font-family=\"Arial\"&gt;5'&lt;/text&gt;&lt;text x=\"122\" y=\"123\" font-size=\"13\" font-family=\"Arial\"&gt;3'&lt;/text&gt;&lt;line x1=\"120\" y1=\"36\" x2=\"106\" y2=\"44\" stroke=\"#222\" stroke-width=\"1.5\" marker-end=\"url(#arr13)\"/&gt;&lt;line x1=\"103\" y1=\"46\" x2=\"89\" y2=\"54\" stroke=\"#222\" stroke-width=\"1.5\" marker-end=\"url(#arr13)\"/&gt;&lt;line x1=\"86\" y1=\"56\" x2=\"74\" y2=\"62\" stroke=\"#222\" stroke-width=\"1.5\" marker-end=\"url(#arr13)\"/&gt;&lt;line x1=\"74\" y1=\"74\" x2=\"120\" y2=\"99\" stroke=\"#222\" stroke-width=\"1.5\" marker-end=\"url(#arr13)\"/&gt;&lt;text x=\"65\" y=\"148\" text-anchor=\"middle\" font-size=\"14\" font-family=\"Arial\"&gt;Sơ đồ I&lt;/text&gt;&lt;/g&gt;&lt;g transform=\"translate(158,10)\"&gt;&lt;line x1=\"15\" y1=\"55\" x2=\"70\" y2=\"55\" stroke=\"#222\" stroke-width=\"1.5\"/&gt;&lt;line x1=\"15\" y1=\"80\" x2=\"70\" y2=\"80\" stroke=\"#222\" stroke-width=\"1.5\"/&gt;&lt;line x1=\"22\" y1=\"55\" x2=\"22\" y2=\"80\" stroke=\"#222\"/&gt;&lt;line x1=\"32\" y1=\"55\" x2=\"32\" y2=\"80\" stroke=\"#222\"/&gt;&lt;line x1=\"42\" y1=\"55\" x2=\"42\" y2=\"80\" stroke=\"#222\"/&gt;&lt;line x1=\"52\" y1=\"55\" x2=\"52\" y2=\"80\" stroke=\"#222\"/&gt;&lt;line x1=\"62\" y1=\"55\" x2=\"62\" y2=\"80\" stroke=\"#222\"/&gt;&lt;line x1=\"70\" y1=\"55\" x2=\"125\" y2=\"25\" stroke=\"#222\" stroke-width=\"1.5\"/&gt;&lt;line x1=\"70\" y1=\"80\" x2=\"125\" y2=\"110\" stroke=\"#222\" stroke-width=\"1.5\"/&gt;&lt;text x=\"2\" y=\"55\" font-size=\"13\" font-family=\"Arial\"&gt;3'&lt;/text&gt;&lt;text x=\"2\" y=\"88\" font-size=\"13\" font-family=\"Arial\"&gt;5'&lt;/text&gt;&lt;text x=\"122\" y=\"20\" font-size=\"13\" font-family=\"Arial\"&gt;5'&lt;/text&gt;&lt;text x=\"122\" y=\"123\" font-size=\"13\" font-family=\"Arial\"&gt;3'&lt;/text&gt;&lt;line x1=\"74\" y1=\"62\" x2=\"88\" y2=\"54\" stroke=\"#222\" stroke-width=\"1.5\" marker-end=\"url(#arr13)\"/&gt;&lt;line x1=\"91\" y1=\"52\" x2=\"105\" y2=\"44\" stroke=\"#222\" stroke-width=\"1.5\" marker-end=\"url(#arr13)\"/&gt;&lt;line x1=\"108\" y1=\"42\" x2=\"121\" y2=\"35\" stroke=\"#222\" stroke-width=\"1.5\" marker-end=\"url(#arr13)\"/&gt;&lt;line x1=\"120\" y1=\"99\" x2=\"74\" y2=\"74\" stroke=\"#222\" stroke-width=\"1.5\" marker-end=\"url(#arr13)\"/&gt;&lt;text x=\"65\" y=\"148\" text-anchor=\"middle\" font-size=\"14\" font-family=\"Arial\"&gt;Sơ đồ II&lt;/text&gt;&lt;/g&gt;&lt;g transform=\"translate(306,10)\"&gt;&lt;line x1=\"15\" y1=\"55\" x2=\"70\" y2=\"55\" stroke=\"#222\" stroke-width=\"1.5\"/&gt;&lt;line x1=\"15\" y1=\"80\" x2=\"70\" y2=\"80\" stroke=\"#222\" stroke-width=\"1.5\"/&gt;&lt;line x1=\"22\" y1=\"55\" x2=\"22\" y2=\"80\" stroke=\"#222\"/&gt;&lt;line x1=\"32\" y1=\"55\" x2=\"32\" y2=\"80\" stroke=\"#222\"/&gt;&lt;line x1=\"42\" y1=\"55\" x2=\"42\" y2=\"80\" stroke=\"#222\"/&gt;&lt;line x1=\"52\" y1=\"55\" x2=\"52\" y2=\"80\" stroke=\"#222\"/&gt;&lt;line x1=\"62\" y1=\"55\" x2=\"62\" y2=\"80\" stroke=\"#222\"/&gt;&lt;line x1=\"70\" y1=\"55\" x2=\"125\" y2=\"25\" stroke=\"#222\" stroke-width=\"1.5\"/&gt;&lt;line x1=\"70\" y1=\"80\" x2=\"125\" y2=\"110\" stroke=\"#222\" stroke-width=\"1.5\"/&gt;&lt;text x=\"2\" y=\"55\" font-size=\"13\" font-family=\"Arial\"&gt;3'&lt;/text&gt;&lt;text x=\"2\" y=\"88\" font-size=\"13\" font-family=\"Arial\"&gt;5'&lt;/text&gt;&lt;text x=\"122\" y=\"20\" font-size=\"13\" font-family=\"Arial\"&gt;5'&lt;/text&gt;&lt;text x=\"122\" y=\"123\" font-size=\"13\" font-family=\"Arial\"&gt;3'&lt;/text&gt;&lt;line x1=\"120\" y1=\"36\" x2=\"74\" y2=\"62\" stroke=\"#222\" stroke-width=\"1.5\" marker-end=\"url(#arr13)\"/&gt;&lt;line x1=\"74\" y1=\"74\" x2=\"88\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.5\" marker-end=\"url(#arr13)\"/&gt;&lt;line x1=\"91\" y1=\"84\" x2=\"105\" y2=\"92\" stroke=\"#222\" stroke-width=\"1.5\" marker-end=\"url(#arr13)\"/&gt;&lt;line x1=\"108\" y1=\"94\" x2=\"121\" y2=\"101\" stroke=\"#222\" stroke-width=\"1.5\" marker-end=\"url(#arr13)\"/&gt;&lt;text x=\"65\" y=\"148\" text-anchor=\"middle\" font-size=\"14\" font-family=\"Arial\"&gt;Sơ đồ III&lt;/text&gt;&lt;/g&gt;&lt;g transform=\"translate(454,10)\"&gt;&lt;line x1=\"15\" y1=\"55\" x2=\"70\" y2=\"55\" stroke=\"#222\" stroke-width=\"1.5\"/&gt;&lt;line x1=\"15\" y1=\"80\" x2=\"70\" y2=\"80\" stroke=\"#222\" stroke-width=\"1.5\"/&gt;&lt;line x1=\"22\" y1=\"55\" x2=\"22\" y2=\"80\" stroke=\"#222\"/&gt;&lt;line x1=\"32\" y1=\"55\" x2=\"32\" y2=\"80\" stroke=\"#222\"/&gt;&lt;line x1=\"42\" y1=\"55\" x2=\"42\" y2=\"80\" stroke=\"#222\"/&gt;&lt;line x1=\"52\" y1=\"55\" x2=\"52\" y2=\"80\" stroke=\"#222\"/&gt;&lt;line x1=\"62\" y1=\"55\" x2=\"62\" y2=\"80\" stroke=\"#222\"/&gt;&lt;line x1=\"70\" y1=\"55\" x2=\"125\" y2=\"25\" stroke=\"#222\" stroke-width=\"1.5\"/&gt;&lt;line x1=\"70\" y1=\"80\" x2=\"125\" y2=\"110\" stroke=\"#222\" stroke-width=\"1.5\"/&gt;&lt;text x=\"2\" y=\"55\" font-size=\"13\" font-family=\"Arial\"&gt;3'&lt;/text&gt;&lt;text x=\"2\" y=\"88\" font-size=\"13\" font-family=\"Arial\"&gt;5'&lt;/text&gt;&lt;text x=\"122\" y=\"20\" font-size=\"13\" font-family=\"Arial\"&gt;5'&lt;/text&gt;&lt;text x=\"122\" y=\"123\" font-size=\"13\" font-family=\"Arial\"&gt;3'&lt;/text&gt;&lt;line x1=\"74\" y1=\"62\" x2=\"120\" y2=\"36\" stroke=\"#222\" stroke-width=\"1.5\" marker-end=\"url(#arr13)\"/&gt;&lt;line x1=\"120\" y1=\"99\" x2=\"106\" y2=\"91\" stroke=\"#222\" stroke-width=\"1.5\" marker-end=\"url(#arr13)\"/&gt;&lt;line x1=\"103\" y1=\"89\" x2=\"89\" y2=\"81\" stroke=\"#222\" stroke-width=\"1.5\" marker-end=\"url(#arr13)\"/&gt;&lt;line x1=\"86\" y1=\"79\" x2=\"74\" y2=\"73\" stroke=\"#222\" stroke-width=\"1.5\" marker-end=\"url(#arr13)\"/&gt;&lt;text x=\"65\" y=\"148\" text-anchor=\"middle\" font-size=\"14\" font-family=\"Arial\"&gt;Sơ đồ IV&lt;/text&gt;&lt;/g&gt;&lt;/svg&gt;]",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Sơ đồ IV.",
+        "Sơ đồ I.",
+        "Sơ đồ III.",
+        "Sơ đồ II."
+       ],
+       "a": 3,
+       "e": "Enzyme DNA polymerase luôn tổng hợp mạch mới theo chiều 5' → 3' (bổ sung ngược chiều với mạch khuôn 3' → 5'), nên trên chạc chữ Y có một mạch tổng hợp liên tục hướng vào trong và một mạch tổng hợp gián đoạn hướng ra ngoài như Sơ đồ II.",
+       "n": 13
+      },
+      {
+       "t": "mc",
+       "s": "Một nhà hóa sinh học đã phân lập và tinh sạch được các phân tử cần thiết cho quá trình sao chép DNA của vi khuẩn E. Coli. Khi bổ sung thêm DNA, sự sao chép diễn ra, nhưng mỗi phân tử DNA mới tạo ra bao gồm một đoạn mạch dài kết cặp với nhiều phân đoạn DNA gồm vài trăm nucleotide. Nhiều khả năng là nhà khoa học đã quên bổ sung vào hỗn hợp thành phần gì?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Primase.",
+        "DNA polymerase.",
+        "RNA polymerase.",
+        "Ligase."
+       ],
+       "a": 3,
+       "e": "Thiếu enzyme DNA ligase nên các đoạn Okazaki trên mạch tổng hợp gián đoạn không được nối liền với nhau, tạo thành nhiều phân đoạn DNA ngắn dài vài trăm nucleotide.",
+       "n": 14
+      },
+      {
+       "t": "mc",
+       "s": "Bốn đoạn DNA có cùng chiều dài được phân tích thành phần nucleotide như bảng bên. Biết cặp A–T hình thành 2 liên kết hydrogen, còn cặp G–C hình thành 3 liên kết hydrogen. Nếu tăng dần nhiệt độ để tách hai mạch DNA, đoạn nào dự kiến cần nhiệt độ cao nhất để hai mạch tách hoàn toàn?<br>[table:  ;; Đoạn DNA | Tỉ lệ A + T (%) | Tỉ lệ G + C (%) ;; I | 70 | 30 ;; II | 60 | 40 ;; III | 45 | 55 ;; IV | 30 | 70]",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Đoạn I.",
+        "Đoạn II.",
+        "Đoạn III.",
+        "Đoạn IV."
+       ],
+       "a": 3,
+       "e": "Bốn đoạn DNA có cùng chiều dài, đoạn IV có tỉ lệ G + C cao nhất (70%) nên có tổng số liên kết hydrogen nhiều nhất và cần nhiệt độ nóng chảy cao nhất để tách hai mạch.",
+       "n": 15
+      },
+      {
+       "t": "mc",
+       "s": "Trong một thí nghiệm, bốn loại phân tử acid nucleic trong tế bào được kí hiệu (1), (2), (3) và (4). Khi làm mất chức năng từng loại, người ta ghi nhận:<br>[table:  ;; Phân tử bị mất chức năng | Hiện tượng quan sát được ;; (1) | Thông tin di truyền không được lưu giữ và truyền ổn định qua các thế hệ tế bào ;; (2) | Ribosome không có khuôn chứa các codon để tổng hợp protein ;; (3) | Amino acid không được vận chuyển đến ribosome để tham gia dịch mã ;; (4) | Cấu trúc và hoạt động của ribosome bị ảnh hưởng trực tiếp]<br>Cách xác định các phân tử (1), (2), (3) và (4) nào sau đây là đúng?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "(1) DNA; (2) mRNA; (3) tRNA; (4) rRNA.",
+        "(1) DNA; (2) tRNA; (3) mRNA; (4) rRNA.",
+        "(1) mRNA; (2) DNA; (3) rRNA; (4) tRNA.",
+        "(1) rRNA; (2) mRNA; (3) tRNA; (4) DNA."
+       ],
+       "a": 0,
+       "e": "DNA lưu giữ và truyền đạt thông tin di truyền (1); mRNA làm khuôn dịch mã (2); tRNA vận chuyển amino acid (3); rRNA cấu tạo nên ribosome (4).",
+       "n": 16
+      },
+      {
+       "t": "mc",
+       "s": "Trong quá trình tái bản DNA, nếu một chất ức chế đặc hiệu enzyme DNA ligase được bổ sung vào tế bào, hiện tượng nào sau đây có khả năng xảy ra?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Các đoạn mồi RNA không được tổng hợp nên quá trình tái bản không thể khởi đầu.",
+        "DNA polymerase không thể gắn nucleotide vào đầu 3'-OH của mạch đang tổng hợp.",
+        "Các đoạn Okazaki vẫn có thể được tổng hợp nhưng không được nối hoàn chỉnh thành mạch DNA liên tục.",
+        "DNA polymerase chuyển sang tổng hợp DNA theo chiều 3' → 5' để bù cho hoạt động của ligase."
+       ],
+       "a": 2,
+       "e": "Enzyme DNA ligase có chức năng nối các đoạn Okazaki bằng liên kết phosphodiester; khi enzyme này bị ức chế thì các đoạn Okazaki vẫn hình thành nhưng không nối được thành mạch liên tục.",
+       "n": 17
+      },
+      {
+       "t": "mc",
+       "s": "Sơ đồ hình bên mô tả quá trình tái bản DNA đang thực hiện ở một đơn vị tái bản. Nhận định nào sau đây đúng?<br>[svg: &lt;svg viewBox=\"0 0 520 180\" width=\"520\" height=\"180\" xmlns=\"http://www.w3.org/2000/svg\"&gt;&lt;defs&gt;&lt;marker id=\"arr18\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"&gt;&lt;path d=\"M0,0 L8,4 L0,8 z\" fill=\"#222\"/&gt;&lt;/marker&gt;&lt;/defs&gt;&lt;text x=\"14\" y=\"80\" font-size=\"14\" font-family=\"Arial\"&gt;3'&lt;/text&gt;&lt;text x=\"14\" y=\"112\" font-size=\"14\" font-family=\"Arial\"&gt;5'&lt;/text&gt;&lt;line x1=\"32\" y1=\"78\" x2=\"125\" y2=\"78\" stroke=\"#222\" stroke-width=\"1.5\"/&gt;&lt;line x1=\"32\" y1=\"104\" x2=\"125\" y2=\"104\" stroke=\"#222\" stroke-width=\"1.5\"/&gt;&lt;line x1=\"45\" y1=\"78\" x2=\"45\" y2=\"104\" stroke=\"#222\"/&gt;&lt;line x1=\"62\" y1=\"78\" x2=\"62\" y2=\"104\" stroke=\"#222\"/&gt;&lt;line x1=\"79\" y1=\"78\" x2=\"79\" y2=\"104\" stroke=\"#222\"/&gt;&lt;line x1=\"96\" y1=\"78\" x2=\"96\" y2=\"104\" stroke=\"#222\"/&gt;&lt;line x1=\"113\" y1=\"78\" x2=\"113\" y2=\"104\" stroke=\"#222\"/&gt;&lt;polygon points=\"125,78 260,20 395,78 395,104 260,162 125,104\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.5\"/&gt;&lt;line x1=\"260\" y1=\"20\" x2=\"260\" y2=\"162\" stroke=\"#222\" stroke-width=\"1\" stroke-dasharray=\"4,3\"/&gt;&lt;line x1=\"260\" y1=\"91\" x2=\"145\" y2=\"91\" stroke=\"#222\" stroke-width=\"1.5\" marker-end=\"url(#arr18)\"/&gt;&lt;line x1=\"260\" y1=\"91\" x2=\"375\" y2=\"91\" stroke=\"#222\" stroke-width=\"1.5\" marker-end=\"url(#arr18)\"/&gt;&lt;text x=\"185\" y=\"44\" font-size=\"14\" font-weight=\"bold\" font-family=\"Arial\"&gt;I&lt;/text&gt;&lt;text x=\"330\" y=\"44\" font-size=\"14\" font-weight=\"bold\" font-family=\"Arial\"&gt;II&lt;/text&gt;&lt;text x=\"330\" y=\"148\" font-size=\"14\" font-weight=\"bold\" font-family=\"Arial\"&gt;III&lt;/text&gt;&lt;text x=\"185\" y=\"148\" font-size=\"14\" font-weight=\"bold\" font-family=\"Arial\"&gt;IV&lt;/text&gt;&lt;line x1=\"395\" y1=\"78\" x2=\"488\" y2=\"78\" stroke=\"#222\" stroke-width=\"1.5\"/&gt;&lt;line x1=\"395\" y1=\"104\" x2=\"488\" y2=\"104\" stroke=\"#222\" stroke-width=\"1.5\"/&gt;&lt;line x1=\"407\" y1=\"78\" x2=\"407\" y2=\"104\" stroke=\"#222\"/&gt;&lt;line x1=\"424\" y1=\"78\" x2=\"424\" y2=\"104\" stroke=\"#222\"/&gt;&lt;line x1=\"441\" y1=\"78\" x2=\"441\" y2=\"104\" stroke=\"#222\"/&gt;&lt;line x1=\"458\" y1=\"78\" x2=\"458\" y2=\"104\" stroke=\"#222\"/&gt;&lt;line x1=\"475\" y1=\"78\" x2=\"475\" y2=\"104\" stroke=\"#222\"/&gt;&lt;text x=\"494\" y=\"80\" font-size=\"14\" font-family=\"Arial\"&gt;5'&lt;/text&gt;&lt;text x=\"494\" y=\"112\" font-size=\"14\" font-family=\"Arial\"&gt;3'&lt;/text&gt;&lt;/svg&gt;]",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Đoạn mạch mới trên mạch khuôn số I được tổng hợp liên tục.",
+        "Quá trình tái bản khi kết thúc tạo ra 4 phân tử DNA con.",
+        "Đoạn mạch mới trên mạch khuôn số III và mạch khuôn số IV có cùng chiều tổng hợp.",
+        "Đoạn mạch mới trên mạch khuôn số II là mạch gián đoạn gồm các đoạn Okazaki."
+       ],
+       "a": 2,
+       "e": "Trên một đơn vị tái bản gồm hai chạc chữ Y ngược chiều nhau, mạch khuôn số III và mạch khuôn số IV đều có chiều từ tâm ra chạc tái bản là 3' → 5' nên hai đoạn mạch mới trên chúng đều được tổng hợp liên tục theo chiều 5' → 3'.",
+       "n": 18
+      },
+      {
+       "t": "mc",
+       "s": "Khi nói về quá trình tái bản DNA, phát biểu nào sau đây là sai?",
+       "k": "lt",
+       "o": [
+        "Nhờ các enzyme tháo xoắn, hai mạch đơn của DNA tách nhau tạo nên chạc chữ Y.",
+        "Quá trình tái bản DNA diễn ra theo NTBS và nguyên tắc bán bảo toàn.",
+        "Enzyme DNA polymerase tổng hợp và kéo dài mạch mới theo chiều 3' → 5'.",
+        "Enzyme ligase nối các đoạn Okazaki thành mạch đơn mới hoàn chỉnh."
+       ],
+       "a": 2,
+       "e": "Enzyme DNA polymerase chỉ có khả năng bổ sung nucleotide vào đầu 3'-OH tự do nên luôn tổng hợp và kéo dài mạch mới theo chiều 5' → 3'.",
+       "n": 19
+      },
+      {
+       "t": "mc",
+       "s": "Cho một vi khuẩn (vi khuẩn này không chứa plasmid và DNA của nó được cấu tạo từ <sup>15</sup>N) vào môi trường nuôi cấy chỉ có <sup>14</sup>N. Sau nhiều thế hệ sinh sản, người ta thu lấy toàn bộ các vi khuẩn, phá màng tế bào của chúng và tiến hành phân tích đồng vị thì thu được 2 loại phân tử DNA, trong đó loại DNA chỉ có <sup>14</sup>N có số lượng nhiều gấp 15 lần loại phân tử DNA có <sup>15</sup>N. Phân tử DNA của vi khuẩn nói trên đã tái bản bao nhiêu lần?",
+       "lv": 2,
+       "k": "tt",
+       "o": [
+        "16 lần.",
+        "5 lần.",
+        "15 lần.",
+        "4 lần."
+       ],
+       "a": 1,
+       "e": "Gọi k là số lần tái bản; số phân tử DNA có chứa <sup>15</sup>N luôn là 2, số phân tử DNA chỉ chứa <sup>14</sup>N là 2<sup>k</sup> - 2 = 15 × 2 = 30 suy ra 2<sup>k</sup> = 32 nên k = 5 lần.",
+       "n": 20
+      },
+      {
+       "t": "tf",
+       "s": "Quan sát sơ đồ DNA theo mô hình Watson – Crick và cho biết các nhận định dưới đây là Đúng hay Sai.<br>[svg: &lt;svg viewBox=\"0 0 460 220\" width=\"460\" height=\"220\" xmlns=\"http://www.w3.org/2000/svg\"&gt;&lt;path d=\"M 80,25 C 160,25 160,110 240,110 C 320,110 320,25 400,25\" fill=\"none\" stroke=\"#222\" stroke-width=\"3\"/&gt;&lt;path d=\"M 80,110 C 160,110 160,25 240,25 C 320,25 320,110 400,110\" fill=\"none\" stroke=\"#666\" stroke-width=\"3\"/&gt;&lt;text x=\"62\" y=\"30\" font-size=\"14\" font-family=\"Arial\"&gt;5'&lt;/text&gt;&lt;text x=\"406\" y=\"30\" font-size=\"14\" font-family=\"Arial\"&gt;3'&lt;/text&gt;&lt;text x=\"62\" y=\"115\" font-size=\"14\" font-family=\"Arial\"&gt;3'&lt;/text&gt;&lt;text x=\"406\" y=\"115\" font-size=\"14\" font-family=\"Arial\"&gt;5'&lt;/text&gt;&lt;line x1=\"115\" y1=\"35\" x2=\"115\" y2=\"100\" stroke=\"#222\" stroke-width=\"1.5\" stroke-dasharray=\"3,2\"/&gt;&lt;text x=\"115\" y=\"72\" text-anchor=\"middle\" font-size=\"13\" font-family=\"Arial\"&gt;A=T&lt;/text&gt;&lt;line x1=\"205\" y1=\"35\" x2=\"205\" y2=\"100\" stroke=\"#222\" stroke-width=\"1.5\" stroke-dasharray=\"3,2\"/&gt;&lt;text x=\"205\" y=\"72\" text-anchor=\"middle\" font-size=\"13\" font-family=\"Arial\"&gt;G≡C&lt;/text&gt;&lt;line x1=\"275\" y1=\"35\" x2=\"275\" y2=\"100\" stroke=\"#222\" stroke-width=\"1.5\" stroke-dasharray=\"3,2\"/&gt;&lt;text x=\"275\" y=\"72\" text-anchor=\"middle\" font-size=\"13\" font-family=\"Arial\"&gt;T=A&lt;/text&gt;&lt;line x1=\"365\" y1=\"35\" x2=\"365\" y2=\"100\" stroke=\"#222\" stroke-width=\"1.5\" stroke-dasharray=\"3,2\"/&gt;&lt;text x=\"365\" y=\"72\" text-anchor=\"middle\" font-size=\"13\" font-family=\"Arial\"&gt;C≡G&lt;/text&gt;&lt;line x1=\"80\" y1=\"145\" x2=\"400\" y2=\"145\" stroke=\"#222\" stroke-width=\"1.2\"/&gt;&lt;line x1=\"80\" y1=\"138\" x2=\"80\" y2=\"152\" stroke=\"#222\" stroke-width=\"1.2\"/&gt;&lt;line x1=\"400\" y1=\"138\" x2=\"400\" y2=\"152\" stroke=\"#222\" stroke-width=\"1.2\"/&gt;&lt;text x=\"240\" y=\"165\" text-anchor=\"middle\" font-size=\"13\" font-family=\"Arial\"&gt;1 chu kì xoắn = 3,4 nm (10 cặp nucleotide)&lt;/text&gt;&lt;text x=\"240\" y=\"190\" text-anchor=\"middle\" font-size=\"13\" font-family=\"Arial\"&gt;Đường kính vòng xoắn = 2 nm | Liên kết hydrogen &amp;amp; phosphodiester&lt;/text&gt;&lt;/svg&gt;]",
+       "lv": 1,
+       "k": "lt",
+       "st": [
+        [
+         "DNA gồm hai mạch polynucleotide xoắn quanh cùng một trục và ngược chiều nhau.",
+         1,
+         "Hai mạch của DNA chạy song song ngược chiều nhau (một mạch 3' → 5', mạch kia 5' → 3') và xoắn đều quanh một trục tưởng tượng."
+        ],
+        [
+         "Các liên kết hydrogene giữa hai mạch góp phần ổn định cấu trúc DNA nhưng vẫn có thể bị phá vỡ thuận lợi khi DNA tái bản hoặc phiên mã.",
+         1,
+         "Liên kết hydrogene là liên kết yếu, đủ bền vững để giữ hai mạch ổn định nhưng dễ dàng bị cắt đứt bởi enzyme khi cần tách mạch."
+        ],
+        [
+         "Nhờ liên kết hydrogene và liên kết phosphodiester giúp cho DNA bảo quản được thông tin di truyền tốt hơn.",
+         1,
+         "Liên kết phosphodiester bền vững bảo vệ trình tự nucleotide trên mỗi mạch, còn liên kết hydrogene giúp hai mạch gắn kết bổ sung và dễ sửa sai."
+        ],
+        [
+         "Hai đoạn DNA có cùng chiều dài nhưng đoạn thứ nhất có tỉ lệ G–C cao hơn đoạn thứ hai thì đoạn thứ nhất thường bị biến tính ở nhiệt độ cao hơn.",
+         1,
+         "Cặp G–C có 3 liên kết hydrogene (nhiều hơn 2 liên kết của A–T) nên đoạn DNA giàu G–C bền nhiệt hơn và có nhiệt độ nóng chảy cao hơn."
+        ]
+       ],
+       "n": 21
+      },
+      {
+       "t": "tf",
+       "s": "Bốn đoạn DNA mạch kép P, Q, R và S có cùng chiều dài. Cho biết tỉ lệ G + C của mỗi đoạn như sau:<br>P: 30%; Q: 40%; R: 55%; S: 70%;<br>Dựa vào dữ liệu trên và kiến thức về cấu trúc DNA, mỗi nhận định sau đây là Đúng hay Sai?",
+       "lv": 1,
+       "k": "tt",
+       "st": [
+        [
+         "Ở đoạn DNA P, tổng tỉ lệ A + T bằng 70%.",
+         1,
+         "Trong DNA mạch kép luôn có (A + T) + (G + C) = 100%, nên khi G + C = 30% thì A + T = 100% - 30% = 70%."
+        ],
+        [
+         "Đoạn DNA S có số cặp G–C nhiều hơn đoạn DNA Q.",
+         1,
+         "Hai đoạn có cùng chiều dài (tổng số cặp nucleotide bằng nhau) mà đoạn S có tỉ lệ G + C là 70% lớn hơn 40% của đoạn Q nên số cặp G–C của S nhiều hơn."
+        ],
+        [
+         "Nếu tăng dần nhiệt độ, đoạn DNA S dự kiến cần nhiệt độ cao hơn đoạn P để hai mạch tách hoàn toàn.",
+         1,
+         "Đoạn S có tỉ lệ G + C cao hơn (70% so với 30%) nên có nhiều liên kết hydrogene hơn và cần nhiệt độ cao hơn để tách mạch."
+        ],
+        [
+         "Nếu một số cặp G–C của đoạn R được thay bằng số lượng tương ứng các cặp A–T mà chiều dài DNA không đổi thì tổng số liên kết hydrogene của đoạn DNA sẽ tăng.",
+         0,
+         "Thay cặp G–C (3 liên kết hydrogene) bằng cặp A–T (2 liên kết hydrogene) làm tổng số liên kết hydrogene của phân tử DNA giảm đi."
+        ]
+       ],
+       "n": 22
+      },
+      {
+       "t": "tf",
+       "s": "Nhiệt độ làm tách hai mạch của phân tử DNA được gọi là nhiệt độ nóng chảy. Dưới đây là nhiệt độ nóng chảy của DNA trong nhân tế bào ở một số đối tượng sinh vật khác nhau được kí hiệu từ A đến E khi xét các gene có cùng chiều dài được kết quả như sau: A = 36°C; B = 78°C; C = 55°C; D = 83°C; E = 44°C. Các nhận định dưới đây là Đúng hay Sai khi nói về gene của các loài này?",
+       "lv": 2,
+       "k": "tt",
+       "st": [
+        [
+         "Tỉ lệ G/A của 5 loài sinh vật nói trên theo thứ tự giảm dần là D → B → C → E → A.",
+         1,
+         "Nhiệt độ nóng chảy tỉ lệ thuận với tỉ lệ G + C (tức tỉ lệ G/A tăng khi G + C tăng), nên sắp xếp nhiệt độ nóng chảy giảm dần là D (83°C) &gt; B (78°C) &gt; C (55°C) &gt; E (44°C) &gt; A (36°C)."
+        ],
+        [
+         "Số liên kết hydrogene của DNA loài A nhiều hơn loài E.",
+         0,
+         "Loài A có nhiệt độ nóng chảy thấp hơn loài E (36°C so với 44°C) nên số liên kết hydrogene của loài A ít hơn loài E."
+        ],
+        [
+         "Cả 5 phân tử DNA này đều có tỉ lệ (A+T)/(G+C) = 1.",
+         0,
+         "Mỗi loài sinh vật có đặc trưng riêng về tỉ lệ (A+T)/(G+C) nên tỉ số này không nhất thiết bằng 1 ở tất cả các loài."
+        ],
+        [
+         "Cả 5 phân tử DNA này đều gồm 2 mạch, xoắn song song ngược chiều nhau.",
+         1,
+         "DNA trong nhân tế bào của các sinh vật đều có cấu trúc xoắn kép gồm hai mạch polynucleotide song song và ngược chiều nhau."
+        ]
+       ],
+       "n": 23
+      },
+      {
+       "t": "tf",
+       "s": "Một quần thể vi khuẩn E. Coli được nuôi nhiều thế hệ trong môi trường chứa <sup>15</sup>N để toàn bộ DNA mang nitrogene nặng. Sau đó, vi khuẩn được chuyển sang môi trường chỉ chứa <sup>14</sup>N. Sau mỗi thế hệ, DNA được tách ra và li tâm trong gradient mật độ, thu được kết quả:<br>[table:  ;; Thế hệ | DNA nặng | DNA lai ^{15}N/^{14}N | DNA nhẹ ;; 0 | 100% | 0% | 0% ;; 1 | 0% | 100% | 0% ;; 2 | 0% | 50% | 50% ;; 3 | 0% | 25% | 75%]<br>Dựa vào kết quả trên, mỗi nhận định sau đây là Đúng hay Sai?",
+       "lv": 1,
+       "k": "tt",
+       "st": [
+        [
+         "Kết quả thí nghiệm phù hợp với nguyên tắc bán bảo toàn của quá trình tái bản DNA.",
+         1,
+         "Sau thế hệ 1 tạo ra 100% DNA lai <sup>15</sup>N/<sup>14</sup>N và tỉ lệ DNA lai giảm một nửa qua mỗi thế hệ tiếp theo, chứng minh mỗi DNA con giữ lại một mạch cũ."
+        ],
+        [
+         "Sau thế hệ thứ nhất, mỗi phân tử DNA đều có một mạch chứa <sup>15</sup>N và một mạch chứa <sup>14</sup>N.",
+         1,
+         "Bảng số liệu cho thấy ở thế hệ 1 có 100% là DNA lai <sup>15</sup>N/<sup>14</sup>N, tức mỗi phân tử gồm một mạch cũ mang <sup>15</sup>N và một mạch mới mang <sup>14</sup>N."
+        ],
+        [
+         "Sau thế hệ thứ hai, một nửa số phân tử DNA vẫn còn chứa ít nhất một mạch có <sup>15</sup>N.",
+         1,
+         "Ở thế hệ thứ 2, tỉ lệ DNA lai <sup>15</sup>N/<sup>14</sup>N chiếm 50% (một nửa tổng số phân tử DNA)."
+        ],
+        [
+         "Nếu DNA tái bản theo cơ chế bảo tồn, sau thế hệ thứ nhất cũng chỉ xuất hiện một băng DNA có mật độ trung gian.",
+         0,
+         "Nếu tái bản theo cơ chế bảo tồn thì sau thế hệ thứ nhất sẽ xuất hiện hai băng riêng biệt gồm 50% DNA nặng (<sup>15</sup>N/<sup>15</sup>N) và 50% DNA nhẹ (<sup>14</sup>N/<sup>14</sup>N), không tạo DNA lai trung gian."
+        ]
+       ],
+       "n": 24
+      },
+      {
+       "t": "tf",
+       "s": "Xác định “đúng – sai” cho các phát biểu về DNA và cơ chế tái bản DNA ở bên dưới:",
+       "lv": 1,
+       "k": "lt",
+       "st": [
+        [
+         "DNA là vật chất di truyền chủ yếu ở cấp độ phân tử, có chức năng lưu trữ, bảo quản, truyền đạt, biểu hiện thông tin di truyền và tạo biến dị.",
+         1,
+         "DNA mang thông tin di truyền của tế bào, có khả năng nhân đôi để truyền đạt và phiên mã – dịch mã để biểu hiện tính trạng cũng như phát sinh đột biến tạo biến dị."
+        ],
+        [
+         "DNA trong nhân ở sinh vật nhân thực mang thông tin di truyền trực tiếp tham gia quá trình dịch mã.",
+         0,
+         "DNA nằm trong nhân tế bào không trực tiếp dịch mã mà phải phiên mã tạo mRNA rồi mRNA đi ra tế bào chất làm khuôn dịch mã."
+        ],
+        [
+         "DNA ở sinh vật nhân sơ chỉ có 1 chuỗi polynucleotide còn DNA trong nhân ở sinh vật nhân thực gồm 2 chuỗi polynucleotide.",
+         0,
+         "DNA ở cả tế bào sinh vật nhân sơ và nhân thực đều có cấu trúc mạch kép gồm 2 chuỗi polynucleotide."
+        ],
+        [
+         "Một mẫu thử DNA có chứa 60% nucleotide loại A và G, có thể kết luận đây là mẫu DNA có nguồn gốc từ tế bào sinh vật nhân thực.",
+         0,
+         "Trong DNA mạch kép, theo nguyên tắc bổ sung A = T và G = C nên tổng A + G luôn bằng 50%, không thể bằng 60% ở DNA mạch kép bình thường."
+        ]
+       ],
+       "n": 25
+      },
+      {
+       "t": "sa",
+       "s": "Bốn mẫu DNA sợi kép có cùng chiều dài và được khảo sát trong cùng điều kiện. Tỉ lệ G + C của các mẫu lần lượt là:<br>[table:  ;; Mẫu DNA | 1 | 2 | 3 | 4 ;; G + C (%) | 30 | 40 | 55 | 70]<br>Biết DNA có tỉ lệ G + C càng cao thì nhiệt độ làm tách hai mạch càng lớn. Mẫu DNA nào dự đoán có nhiệt độ nóng chảy cao nhất?",
+       "k": "lt",
+       "a": "0004",
+       "e": "Mẫu DNA số 4 có tỉ lệ G + C cao nhất (70%) nên có nhiều liên kết hydrogene nhất và nhiệt độ nóng chảy cao nhất.",
+       "n": 26
+      },
+      {
+       "t": "sa",
+       "s": "Một quần thể vi khuẩn được nuôi nhiều thế hệ trong môi trường chứa <sup>15</sup>N để DNA được đánh dấu hoàn toàn. Sau đó, vi khuẩn được chuyển sang môi trường chỉ chứa <sup>14</sup>N. Giả sử DNA tái bản theo nguyên tắc bán bảo toàn. Sau 4 lần tái bản, các phân tử DNA còn chứa ít nhất một mạch <sup>15</sup>N chiếm bao nhiêu phần trăm tổng số DNA?",
+       "lv": 2,
+       "k": "tt",
+       "a": "12,5",
+       "e": "Sau 4 lần tái bản tạo ra 2<sup>4</sup> = 16 phân tử DNA, trong đó luôn có 2 phân tử chứa mạch <sup>15</sup>N nên tỉ lệ là 2/16 = 12,5%.",
+       "n": 27
+      },
+      {
+       "t": "sa",
+       "s": "Trong một thí nghiệm, người ta bổ sung chất ức chế đặc hiệu enzyme DNA ligase vào tế bào đang tái bản DNA. Xét các nhận định:<br>(1) DNA polymerase vẫn có thể tổng hợp các đoạn DNA mới.<br>(2) Các đoạn Okazaki có xu hướng tích lũy.<br>(3) Hai mạch khuôn của DNA không thể tách nhau tại chạc tái bản.<br>(4) Quá trình hoàn thiện mạch được tổng hợp gián đoạn bị ảnh hưởng rõ rệt.<br>Có bao nhiêu nhận định trên đây là đúng?",
+       "lv": 1,
+       "k": "lt",
+       "a": "0003",
+       "e": "Các nhận định đúng là (1), (2) và (4); nhận định (3) sai vì việc tháo xoắn tách hai mạch khuôn do enzyme helicase thực hiện nên không bị ảnh hưởng bởi chất ức chế ligase.",
+       "n": 28
+      },
+      {
+       "t": "sa",
+       "s": "Một phân tử DNA của sinh vật nhân thực dài 72 triệu cặp nucleotide. Giả sử:<br>- Mỗi đơn vị tái bản hình thành 2 chạc tái bản;<br>- Mỗi chạc di chuyển với tốc độ trung bình 50 cặp nucleotide/giây;<br>- Các đơn vị tái bản hoạt động đồng thời và liên tục;<br>- Toàn bộ DNA phải được tái bản xong trong 4 giờ.<br>Theo lí thuyết, tối thiểu cần bao nhiêu đơn vị tái bản hoạt động đồng thời?",
+       "lv": 2,
+       "k": "tt",
+       "a": "0050",
+       "e": "Đổi 4 giờ = 14400 giây; mỗi đơn vị tái bản có 2 chạc nên trong 4 giờ tái bản được 2 × 50 × 14400 = 1440000 cặp nucleotide, do đó số đơn vị tái bản tối thiểu là 72000000 / 1440000 = 50.",
+       "n": 29
+      },
+      {
+       "t": "sa",
+       "s": "Một phân tử nucleic acid mạch kép có tỉ lệ từng loại nitrogenous base của từng mạch được thể hiện ở bảng bên (dấu “-” thể hiện chưa xác định số liệu). Biết rằng tổng tỉ lệ 4 loại nitrogenous base trên mỗi mạch đơn là 1,00. Theo lí thuyết, cytosine (C) ở mạch 2 chiếm tỉ lệ bao nhiêu? Hãy thể hiện kết quả bằng số thập phân và làm tròn đến 2 chữ số sau dấu phẩy.<br>[table:  ;; Loại Nu | A | T | G | C ;; Mạch 1 | 0,28 | 0,12 | - | - ;; Mạch 2 | - | - | 0,38 | -]",
+       "lv": 2,
+       "k": "tt",
+       "a": "0,22",
+       "e": "Theo nguyên tắc bổ sung giữa hai mạch, A<sub>2</sub> = T<sub>1</sub> = 0,12 và T<sub>2</sub> = A<sub>1</sub> = 0,28; trên mạch 2 có A<sub>2</sub> + T<sub>2</sub> + G<sub>2</sub> + C<sub>2</sub> = 1,00 nên C<sub>2</sub> = 1,00 - (0,12 + 0,28 + 0,38) = 0,22.",
+       "n": 30
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
