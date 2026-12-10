@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": "20261208050643412",
+ "version": "20261210025918669",
  "collections": [
   {
    "path": "data/sinh12-tkn-2627.json",
@@ -161,6 +161,10 @@
   {
    "path": "data/sinh-bai-1-dna-va-co-che-tai-ban-dna.json",
    "v": "20261208050643412"
+  },
+  {
+   "path": "data/tin-de-cuong.json",
+   "v": "20261210025918669"
   }
  ],
  "figures": {
