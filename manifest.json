@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": "20261210025918669",
+ "version": "20261210030231750",
  "collections": [
   {
    "path": "data/sinh12-tkn-2627.json",
@@ -165,6 +165,10 @@
   {
    "path": "data/tin-de-cuong.json",
    "v": "20261210025918669"
+  },
+  {
+   "path": "data/tin-de-thi-thu.json",
+   "v": "20261210030231750"
   }
  ],
  "figures": {
