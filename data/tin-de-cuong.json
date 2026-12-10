@@ -1,0 +1,1120 @@
+{
+ "id": "tin-de-cuong",
+ "subject": "Tin học",
+ "name": "ĐỀ CƯƠNG",
+ "chapters": [
+  {
+   "name": "ÔN THI HỌC KÌ 1",
+   "lessons": [
+    {
+     "id": "de-cuong",
+     "name": "ĐỀ CƯƠNG",
+     "qs": [
+      {
+       "t": "mc",
+       "s": "AI (Trí tuệ nhân tạo) là gì?",
+       "k": "lt",
+       "o": [
+        "Hệ thống tự động.",
+        "Khả năng của máy tính thực hiện các công việc mang tính trí tuệ của con người.",
+        "Phần mềm diệt virus.",
+        "Ứng dụng điện thoại thông minh."
+       ],
+       "a": 1,
+       "e": "AI là khả năng của máy tính thực hiện các công việc mang tính trí tuệ như học tập, suy luận, nhận thức của con người.",
+       "n": 1
+      },
+      {
+       "t": "mc",
+       "s": "Mục đích chính của AI là gì?",
+       "k": "lt",
+       "o": [
+        "Xây dựng các phần mềm diệt virus.",
+        "Xây dựng các phần mềm giúp máy tính có năng lực trí tuệ tương tự con người.",
+        "Tạo ra các ứng dụng giải trí.",
+        "Phát triển các trò chơi điện tử."
+       ],
+       "a": 1,
+       "e": "Mục đích chính của AI là tạo ra các phần mềm giúp máy tính có được những năng lực trí tuệ tương tự con người.",
+       "n": 2
+      },
+      {
+       "t": "mc",
+       "s": "Khả năng nào của AI cho phép máy tính điều chỉnh hành vi dựa trên dữ liệu mới?",
+       "k": "lt",
+       "o": [
+        "Khả năng suy luận.",
+        "Khả năng học.",
+        "Khả năng nhận thức.",
+        "Khả năng giải quyết vấn đề."
+       ],
+       "a": 1,
+       "e": "Khả năng học giúp máy tính rút ra tri thức từ dữ liệu mới để điều chỉnh hành vi và cải thiện hiệu suất.",
+       "n": 3
+      },
+      {
+       "t": "mc",
+       "s": "Hệ thống nào sau đây là ví dụ về khả năng suy luận của AI?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Hệ thống khuyến nghị YouTube.",
+        "Hệ thống chẩn đoán y tế.",
+        "Máy tính điều khiển xe tự lái.",
+        "Công cụ tìm kiếm Google."
+       ],
+       "a": 1,
+       "e": "Hệ thống chẩn đoán y tế vận dụng các quy tắc logic và tri thức sẵn có để suy luận ra bệnh từ triệu chứng.",
+       "n": 4
+      },
+      {
+       "t": "mc",
+       "s": "Khả năng nhận thức của AI là gì?",
+       "k": "lt",
+       "o": [
+        "Điều chỉnh hành vi dựa trên dữ liệu mới.",
+        "Áp dụng logic để đưa ra quyết định.",
+        "Cảm nhận và hiểu biết môi trường qua cảm biến.",
+        "Xử lí ngôn ngữ tự nhiên."
+       ],
+       "a": 2,
+       "e": "Khả năng nhận thức là khả năng cảm nhận và hiểu biết thế giới xung quanh thông qua các thiết bị cảm biến (hình ảnh, âm thanh...).",
+       "n": 5
+      },
+      {
+       "t": "mc",
+       "s": "AI khác biệt so với tự động hóa như thế nào?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "AI yêu cầu sự kết hợp của nhiều đặc trưng trí tuệ để thực hiện các nhiệm vụ phức tạp.",
+        "AI chỉ thực hiện được một nhiệm vụ duy nhất.",
+        "Tự động hóa không yêu cầu sự can thiệp của con người.",
+        "Tự động hóa chỉ áp dụng trong lĩnh vực công nghiệp."
+       ],
+       "a": 0,
+       "e": "Tự động hóa chỉ thực hiện lặp đi lặp lại các thao tác theo kịch bản cố định, còn AI kết hợp nhiều đặc trưng trí tuệ để xử lý tình huống linh hoạt, phức tạp.",
+       "n": 6
+      },
+      {
+       "t": "mc",
+       "s": "Trí tuệ nhân tạo được thiết kế để thực hiện nhiệm vụ nào sau đây?",
+       "k": "lt",
+       "o": [
+        "Tự học và thực hiện nhiều công việc giống con người.",
+        "Chơi cờ và nhận dạng khuôn mặt.",
+        "Chăm sóc sức khỏe.",
+        "Dự báo thời tiết."
+       ],
+       "a": 0,
+       "e": "Trí tuệ nhân tạo hướng tới việc giúp máy tính có thể tự học và thực hiện đa dạng các công việc mang tính trí tuệ giống con người.",
+       "n": 7
+      },
+      {
+       "t": "mc",
+       "s": "Lĩnh vực nào sau đây phát triển nhờ ứng dụng AI?",
+       "k": "lt",
+       "o": [
+        "Nông nghiệp.",
+        "Chế biến thực phẩm.",
+        "Phát triển người máy thông minh.",
+        "Nghề thủ công."
+       ],
+       "a": 2,
+       "e": "AI là nền tảng cốt lõi thúc đẩy sự phát triển của ngành chế tạo người máy (robot) thông minh.",
+       "n": 8
+      },
+      {
+       "t": "mc",
+       "s": "AI giúp phát triển điều khiển tự động trong lĩnh vực nào?",
+       "k": "lt",
+       "o": [
+        "Nấu ăn tự động.",
+        "Quản lý tài chính.",
+        "Thiết bị bay không người lái.",
+        "Đào tạo nhân sự."
+       ],
+       "a": 2,
+       "e": "AI được ứng dụng mạnh mẽ trong hệ thống điều khiển tự động của các thiết bị bay không người lái (drone).",
+       "n": 9
+      },
+      {
+       "t": "mc",
+       "s": "Sản phẩm nào dưới đây không được phát triển nhờ AI?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Nhận dạng vân tay.",
+        "Điều hoà không khí tự động.",
+        "Trợ lý ảo như Siri.",
+        "Chatbot hỗ trợ khách hàng."
+       ],
+       "a": 1,
+       "e": "Điều hòa không khí tự động truyền thống chỉ hoạt động dựa trên cảm biến nhiệt độ cơ bản theo ngưỡng cài đặt sẵn mà không cần AI.",
+       "n": 10
+      },
+      {
+       "t": "mc",
+       "s": "AI có thể được ứng dụng trong dịch vụ nào?",
+       "k": "lt",
+       "o": [
+        "Chẩn đoán bệnh bằng DeepMind.",
+        "Sản xuất thuốc bằng máy móc.",
+        "Dịch vụ vận chuyển hàng hóa.",
+        "Dịch vụ sửa chữa ô tô."
+       ],
+       "a": 0,
+       "e": "DeepMind ứng dụng AI để phân tích dữ liệu y khoa và hỗ trợ bác sĩ chẩn đoán bệnh chính xác.",
+       "n": 11
+      },
+      {
+       "t": "mc",
+       "s": "Ứng dụng nào dưới đây liên quan đến AI trong y tế?",
+       "k": "lt",
+       "o": [
+        "Chẩn đoán bệnh bằng DeepMind.",
+        "Sản xuất thuốc bằng máy móc.",
+        "Vận hành bệnh viện tự động.",
+        "Quản lý dược phẩm."
+       ],
+       "a": 0,
+       "e": "Hệ thống DeepMind sử dụng trí tuệ nhân tạo để hỗ trợ phân tích hình ảnh y tế và chẩn đoán bệnh.",
+       "n": 12
+      },
+      {
+       "t": "mc",
+       "s": "Một cảnh báo về ứng dụng AI là gì?",
+       "k": "lt",
+       "o": [
+        "Tăng cường bảo mật dữ liệu.",
+        "Tạo ra nhiều việc làm mới.",
+        "Đe dọa an ninh hệ thống.",
+        "Giảm bớt sự phân biệt đối xử."
+       ],
+       "a": 2,
+       "e": "Việc lạm dụng AI có thể tạo ra các cuộc tấn công mạng tinh vi, gây đe dọa đến an ninh hệ thống và quyền riêng tư.",
+       "n": 13
+      },
+      {
+       "t": "mc",
+       "s": "Lợi ích của AI trong giáo dục và đào tạo là gì?",
+       "k": "lt",
+       "o": [
+        "Tăng chi phí giáo dục.",
+        "Cá nhân hoá học tập.",
+        "Giảm chất lượng giảng dạy.",
+        "Tăng áp lực cho học viên."
+       ],
+       "a": 1,
+       "e": "AI phân tích năng lực từng người học để đề xuất lộ trình và nội dung phù hợp, giúp cá nhân hóa việc học tập.",
+       "n": 14
+      },
+      {
+       "t": "mc",
+       "s": "Thiết bị nào hoạt động tại tầng vật lý của mô hình OSI và chuyển tiếp dữ liệu đến tất cả các thiết bị?",
+       "k": "lt",
+       "o": [
+        "Hub.",
+        "Switch.",
+        "Router.",
+        "Modem."
+       ],
+       "a": 0,
+       "e": "Hub hoạt động ở tầng vật lý, khi nhận tín hiệu từ một cổng sẽ phát tán dữ liệu đó ra tất cả các cổng còn lại.",
+       "n": 15
+      },
+      {
+       "t": "mc",
+       "s": "Thiết bị nào có khả năng chuyển tiếp dữ liệu chỉ đến thiết bị đích mà không phải gửi đến tất cả các thiết bị khác trong mạng?",
+       "k": "lt",
+       "o": [
+        "Hub.",
+        "Switch.",
+        "Router.",
+        "Modem."
+       ],
+       "a": 1,
+       "e": "Switch sử dụng bảng địa chỉ MAC để xác định đúng cổng kết nối với thiết bị đích và chỉ truyền dữ liệu tới cổng đó.",
+       "n": 16
+      },
+      {
+       "t": "mc",
+       "s": "Thiết bị nào có chức năng dẫn đường cho dữ liệu khi kết nối trên mạng Internet?",
+       "k": "lt",
+       "o": [
+        "Hub.",
+        "Switch.",
+        "Router.",
+        "Modem."
+       ],
+       "a": 2,
+       "e": "Router (bộ định tuyến) có chức năng tìm đường đi tối ưu và chuyển tiếp các gói dữ liệu giữa các mạng khác nhau trên Internet.",
+       "n": 17
+      },
+      {
+       "t": "mc",
+       "s": "Thiết bị nào chuyển đổi tín hiệu từ tín hiệu số sang tín hiệu tương tự và ngược lại, thường dùng khi kết nối LAN với Internet?",
+       "k": "lt",
+       "o": [
+        "Hub.",
+        "Switch.",
+        "Router.",
+        "Modem."
+       ],
+       "a": 3,
+       "e": "Modem thực hiện điều chế và giải điều chế để chuyển đổi qua lại giữa tín hiệu số của máy tính và tín hiệu tương tự trên đường truyền của nhà mạng.",
+       "n": 18
+      },
+      {
+       "t": "mc",
+       "s": "Bộ thu phát Wi-Fi còn được gọi là gì?",
+       "k": "lt",
+       "o": [
+        "Hub.",
+        "Switch.",
+        "Access Point.",
+        "Modem."
+       ],
+       "a": 2,
+       "e": "Access Point (điểm truy cập không dây) là thiết bị dùng để thu phát sóng Wi-Fi cho các thiết bị không dây kết nối vào mạng.",
+       "n": 19
+      },
+      {
+       "t": "mc",
+       "s": "Thiết bị nào sử dụng địa chỉ MAC để định tuyến/chuyển tiếp dữ liệu trong mạng LAN?",
+       "k": "lt",
+       "o": [
+        "Hub.",
+        "Switch.",
+        "Router.",
+        "Modem."
+       ],
+       "a": 1,
+       "e": "Switch lưu trữ bảng ánh xạ giữa địa chỉ vật lý (MAC) và cổng kết nối để chuyển tiếp khung dữ liệu chính xác trong mạng LAN.",
+       "n": 20
+      },
+      {
+       "t": "mc",
+       "s": "Để mở rộng phạm vi của một mạng LAN không dây, thiết bị nào thường được sử dụng?",
+       "k": "lt",
+       "o": [
+        "Hub.",
+        "Switch.",
+        "Router.",
+        "Access Point."
+       ],
+       "a": 3,
+       "e": "Người ta thường lắp đặt thêm các Access Point để mở rộng vùng phủ sóng Wi-Fi của mạng cục bộ không dây.",
+       "n": 21
+      },
+      {
+       "t": "mc",
+       "s": "Giao thức mạng là gì?",
+       "k": "lt",
+       "o": [
+        "Phần cứng trong mạng.",
+        "Tập hợp các quy định về cách thức giao tiếp trong mạng.",
+        "Phần mềm dùng để kiểm tra bảo mật.",
+        "Một loại thiết bị mạng."
+       ],
+       "a": 1,
+       "e": "Giao thức mạng là tập hợp các quy tắc, chuẩn mực quy định cách thức đóng gói, truyền tải và xử lý dữ liệu giữa các thiết bị trong mạng.",
+       "n": 22
+      },
+      {
+       "t": "mc",
+       "s": "Giao thức IP làm nhiệm vụ gì trong mạng?",
+       "k": "lt",
+       "o": [
+        "Xác định địa chỉ MAC cho các thiết bị.",
+        "Chia dữ liệu thành các gói nhỏ.",
+        "Thiết lập địa chỉ và dẫn đường các gói dữ liệu.",
+        "Kiểm tra lỗi trong truyền dữ liệu."
+       ],
+       "a": 2,
+       "e": "Giao thức IP chịu trách nhiệm đánh địa chỉ logic (địa chỉ IP) cho các thiết bị và định tuyến gói tin từ nguồn đến đích qua các mạng.",
+       "n": 23
+      },
+      {
+       "t": "mc",
+       "s": "Có bao nhiêu phiên bản địa chỉ IP chính?",
+       "k": "lt",
+       "o": [
+        "1.",
+        "2.",
+        "3.",
+        "4."
+       ],
+       "a": 1,
+       "e": "Hiện nay có 2 phiên bản địa chỉ IP chính đang được sử dụng phổ biến là IPv4 (32 bit) và IPv6 (128 bit).",
+       "n": 24
+      },
+      {
+       "t": "mc",
+       "s": "Địa chỉ IP khác với địa chỉ MAC ở điểm nào?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "IP là địa chỉ phần cứng, MAC là địa chỉ logic.",
+        "IP và MAC là địa chỉ cố định.",
+        "IP là địa chỉ của giao diện mạng, MAC là địa chỉ của thiết bị vật lý.",
+        "IP là địa chỉ trong mạng LAN, MAC là địa chỉ trong mạng WAN."
+       ],
+       "a": 2,
+       "e": "Địa chỉ MAC được gắn cố định vào card mạng vật lý từ nhà sản xuất, còn địa chỉ IP là địa chỉ logic được gán cho giao diện mạng và có thể thay đổi.",
+       "n": 25
+      },
+      {
+       "t": "mc",
+       "s": "Router trong mạng đóng vai trò gì?",
+       "k": "lt",
+       "o": [
+        "Chia sẻ tài nguyên mạng.",
+        "Chuyển tiếp bưu phẩm dữ liệu.",
+        "Kiểm tra lỗi dữ liệu.",
+        "Tạo và quản lý kết nối VPN."
+       ],
+       "a": 1,
+       "e": "Router đóng vai trò như trạm trung chuyển, đọc địa chỉ IP đích để định tuyến và chuyển tiếp các gói dữ liệu đi đúng hướng.",
+       "n": 26
+      },
+      {
+       "t": "mc",
+       "s": "Giao thức nào đảm bảo dữ liệu được truyền đến đúng ứng dụng và theo thứ tự?",
+       "k": "lt",
+       "o": [
+        "IP.",
+        "TCP.",
+        "UDP.",
+        "HTTP."
+       ],
+       "a": 1,
+       "e": "Giao thức TCP thiết lập kết nối tin cậy, đánh số thứ tự các gói tin và chuyển dữ liệu đến đúng cổng ứng dụng nhận.",
+       "n": 27
+      },
+      {
+       "t": "mc",
+       "s": "Giao thức TCP cung cấp cơ chế gì để đảm bảo truyền dữ liệu tin cậy?",
+       "k": "lt",
+       "o": [
+        "Phát hiện và sửa lỗi.",
+        "Chuyển đổi địa chỉ IP.",
+        "Chuyển đổi địa chỉ MAC.",
+        "Phân phối tải giữa các máy chủ."
+       ],
+       "a": 0,
+       "e": "TCP sử dụng cơ chế xác nhận (ACK), phát hiện mất gói/lỗi và yêu cầu truyền lại để đảm bảo dữ liệu đến đích toàn vẹn.",
+       "n": 28
+      },
+      {
+       "t": "mc",
+       "s": "Khái niệm không gian mạng là gì?",
+       "k": "lt",
+       "o": [
+        "Môi trường truyền thông không dây.",
+        "Môi trường được tạo ra nhờ các mạng máy tính.",
+        "Môi trường giao tiếp thông qua điện thoại.",
+        "Môi trường chỉ dành cho việc chơi game."
+       ],
+       "a": 1,
+       "e": "Không gian mạng là môi trường ảo được hình thành từ hệ thống cơ sở hạ tầng các mạng máy tính kết nối với nhau trên toàn cầu.",
+       "n": 29
+      },
+      {
+       "t": "mc",
+       "s": "Một trong những ưu điểm của giao tiếp trong không gian mạng là gì?",
+       "k": "lt",
+       "o": [
+        "Chi phí cao.",
+        "Khó khăn trong việc tìm kiếm thông tin.",
+        "Mở rộng kết nối xã hội.",
+        "Thiếu sự bảo mật."
+       ],
+       "a": 2,
+       "e": "Giao tiếp qua mạng xóa bỏ rào cản địa lý, giúp con người dễ dàng kết nối và mở rộng mạng lưới quan hệ xã hội.",
+       "n": 30
+      },
+      {
+       "t": "mc",
+       "s": "Một trong những nhược điểm của giao tiếp trong không gian mạng là gì?",
+       "k": "lt",
+       "o": [
+        "Tính tiện lợi.",
+        "Thiếu tín hiệu phi ngôn ngữ.",
+        "Sử dụng công cụ giao tiếp đa dạng.",
+        "Tiết kiệm thời gian."
+       ],
+       "a": 1,
+       "e": "Khi giao tiếp trực tuyến qua văn bản hoặc giọng nói, người tham gia thường thiếu các tín hiệu phi ngôn ngữ như nét mặt, cử chỉ, ánh mắt.",
+       "n": 31
+      },
+      {
+       "t": "mc",
+       "s": "Điều nào sau đây không phải là cách ứng xử nhân văn khi giao tiếp trong không gian mạng?",
+       "k": "lt",
+       "o": [
+        "Tôn trọng người khác.",
+        "Sử dụng ngôn ngữ khiêu khích.",
+        "Thấu hiểu, cảm thông.",
+        "Lịch sự, sử dụng ngôn từ đúng mực."
+       ],
+       "a": 1,
+       "e": "Sử dụng ngôn ngữ khiêu khích, xúc phạm là hành vi thiếu văn hóa, đi ngược lại nguyên tắc ứng xử nhân văn trên mạng.",
+       "n": 32
+      },
+      {
+       "t": "mc",
+       "s": "Khi giao tiếp trong không gian mạng, tại sao nên đọc kĩ bài viết của người khác trước khi đưa ra ý kiến của mình?",
+       "k": "lt",
+       "o": [
+        "Để tránh lỗi chính tả.",
+        "Để hiểu rõ nội dung và tránh hiểu lầm.",
+        "Để làm bài viết của mình dài hơn.",
+        "Để có thể phản đối mạnh mẽ hơn."
+       ],
+       "a": 1,
+       "e": "Đọc kĩ toàn bộ nội dung giúp nắm bắt đúng thông điệp của tác giả, tránh suy diễn sai lệch và bình luận thiếu chuẩn mực.",
+       "n": 33
+      },
+      {
+       "t": "mc",
+       "s": "Vì sao nên kiểm tra tính chính xác của thông tin trước khi chia sẻ trên không gian mạng?",
+       "k": "lt",
+       "o": [
+        "Để bảo vệ thiết bị của mình.",
+        "Để đảm bảo không làm tổn hại đến danh tiếng hoặc quyền riêng tư của người khác.",
+        "Để có thêm lượt thích (like).",
+        "Để tiết kiệm thời gian."
+       ],
+       "a": 1,
+       "e": "Kiểm chứng nguồn tin trước khi chia sẻ giúp ngăn chặn tin giả, tránh gây ảnh hưởng xấu đến uy tín, danh dự và quyền riêng tư của cá nhân, tổ chức.",
+       "n": 34
+      },
+      {
+       "t": "mc",
+       "s": "Tại sao giao tiếp trong không gian mạng có thể khó xây dựng mối quan hệ chặt chẽ?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Vì các công cụ giao tiếp hạn chế.",
+        "Vì thiếu tín hiệu phi ngôn ngữ và cảm xúc.",
+        "Vì chi phí cao.",
+        "Vì dễ bị lộ thông tin cá nhân."
+       ],
+       "a": 1,
+       "e": "Việc thiếu tương tác trực tiếp và các biểu cảm phi ngôn ngữ khiến việc truyền tải trọn vẹn cảm xúc và sự đồng cảm trở nên hạn chế hơn.",
+       "n": 35
+      },
+      {
+       "t": "mc",
+       "s": "Thẻ HTML được viết trong cặp dấu nào?",
+       "k": "lt",
+       "o": [
+        "{ }.",
+        "[ ].",
+        "( ).",
+        "‹ ›."
+       ],
+       "a": 3,
+       "e": "Tên các thẻ đánh dấu trong HTML luôn được đặt bên trong cặp dấu ngoặc nhọn ‹ và ›.",
+       "n": 36
+      },
+      {
+       "t": "mc",
+       "s": "Tên thẻ HTML có phân biệt chữ hoa và chữ thường không?",
+       "k": "lt",
+       "o": [
+        "Có, luôn phải viết chữ hoa.",
+        "Có, luôn phải viết chữ thường.",
+        "Không phân biệt, nhưng thường viết chữ thường.",
+        "Không phân biệt, nhưng thường viết chữ hoa."
+       ],
+       "a": 2,
+       "e": "Trình duyệt không phân biệt chữ hoa hay chữ thường ở tên thẻ HTML, tuy nhiên theo chuẩn hiện đại người ta thường viết chữ thường.",
+       "n": 37
+      },
+      {
+       "t": "mc",
+       "s": "Thẻ HTML nào dưới đây là thẻ đơn?",
+       "k": "lt",
+       "o": [
+        "‹div›.",
+        "‹img›.",
+        "‹h1›.",
+        "‹p›."
+       ],
+       "a": 1,
+       "e": "Thẻ ‹img› là thẻ đơn (thẻ rỗng) dùng để chèn ảnh và không có thẻ đóng đi kèm.",
+       "n": 38
+      },
+      {
+       "t": "mc",
+       "s": "Phần tử nào chứa toàn bộ nội dung HTML của trang web?",
+       "k": "lt",
+       "o": [
+        "‹head›.",
+        "‹body›.",
+        "‹html›.",
+        "‹footer›."
+       ],
+       "a": 2,
+       "e": "Phần tử gốc ‹html› bao bọc toàn bộ mã nguồn HTML của một trang web, gồm cả phần ‹head› và ‹body›.",
+       "n": 39
+      },
+      {
+       "t": "mc",
+       "s": "Thẻ nào dùng để đặt tên cho trang web, xuất hiện trong kết quả tìm kiếm?",
+       "k": "lt",
+       "o": [
+        "‹meta›.",
+        "‹title›.",
+        "‹header›.",
+        "‹script›."
+       ],
+       "a": 1,
+       "e": "Thẻ ‹title› nằm trong phần ‹head›, dùng để xác định tiêu đề hiển thị trên tab trình duyệt và kết quả tìm kiếm.",
+       "n": 40
+      },
+      {
+       "t": "mc",
+       "s": "Phần tử HTML nào chứa nội dung hiển thị của trang web?",
+       "k": "lt",
+       "o": [
+        "‹header›.",
+        "‹body›.",
+        "‹main›.",
+        "‹footer›."
+       ],
+       "a": 1,
+       "e": "Toàn bộ nội dung văn bản, hình ảnh, liên kết... hiển thị trực tiếp cho người dùng xem đều nằm trong cặp thẻ ‹body›.",
+       "n": 41
+      },
+      {
+       "t": "mc",
+       "s": "Thẻ nào sau đây dùng để mô tả các thông tin bổ sung như mã hoá và từ khoá?",
+       "k": "lt",
+       "o": [
+        "‹style›.",
+        "‹meta›.",
+        "‹script›.",
+        "‹link›."
+       ],
+       "a": 1,
+       "e": "Thẻ ‹meta› cung cấp siêu dữ liệu (metadata) cho trang web như bảng mã ký tự (charset), từ khóa, mô tả trang.",
+       "n": 42
+      },
+      {
+       "t": "mc",
+       "s": "Thẻ HTML nào được sử dụng để định dạng tiêu đề chính của một văn bản?",
+       "k": "lt",
+       "o": [
+        "‹h1›.",
+        "‹h2›.",
+        "‹h3›.",
+        "‹title›."
+       ],
+       "a": 0,
+       "e": "Trong 6 cấp độ tiêu đề từ ‹h1› đến ‹h6›, thẻ ‹h1› dùng cho tiêu đề chính quan trọng nhất trên trang.",
+       "n": 43
+      },
+      {
+       "t": "mc",
+       "s": "Thẻ HTML nào thường được sử dụng để tạo đoạn văn bản?",
+       "k": "lt",
+       "o": [
+        "‹div›.",
+        "‹span›.",
+        "‹p›.",
+        "‹section›."
+       ],
+       "a": 2,
+       "e": "Thẻ ‹p› (paragraph) được dùng để định nghĩa một đoạn văn bản trong HTML.",
+       "n": 44
+      },
+      {
+       "t": "mc",
+       "s": "Thẻ nào trong HTML được sử dụng để tạo một khối nội dung và bắt đầu trên dòng mới?",
+       "k": "lt",
+       "o": [
+        "‹span›.",
+        "‹div›.",
+        "‹section›.",
+        "‹p›."
+       ],
+       "a": 1,
+       "e": "Thẻ ‹div› là phần tử khối (block-level) dùng để nhóm các phần tử khác và luôn bắt đầu trên một dòng mới.",
+       "n": 45
+      },
+      {
+       "t": "mc",
+       "s": "Thẻ nào trong HTML không được hỗ trợ để tạo kiểu chữ lớn hơn?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "‹big›.",
+        "‹u›.",
+        "‹strong›.",
+        "‹em›."
+       ],
+       "a": 1,
+       "e": "Theo bảng đáp án gốc của tài liệu, đáp án là B (thẻ ‹u› dùng để gạch chân văn bản, không dùng để làm chữ to hay nhấn mạnh).",
+       "n": 46
+      },
+      {
+       "t": "mc",
+       "s": "Thuộc tính nào được sử dụng để thay đổi màu sắc của phông chữ trong HTML?",
+       "k": "lt",
+       "o": [
+        "color.",
+        "font-family.",
+        "font-size.",
+        "style."
+       ],
+       "a": 0,
+       "e": "Trong thuộc tính style của HTML/CSS, thuộc tính color quy định màu sắc của chữ.",
+       "n": 47
+      },
+      {
+       "t": "mc",
+       "s": "Để thay đổi kiểu phông chữ trong một đoạn văn bản HTML, thuộc tính nào được sử dụng?",
+       "k": "lt",
+       "o": [
+        "color.",
+        "font-family.",
+        "font-size.",
+        "text-align."
+       ],
+       "a": 1,
+       "e": "Thuộc tính font-family dùng để thiết lập tên phông chữ (như Arial, Times New Roman...) cho văn bản.",
+       "n": 48
+      },
+      {
+       "t": "mc",
+       "s": "Thẻ nào được sử dụng để tạo dòng kẻ ngang trên trang web?",
+       "k": "lt",
+       "o": [
+        "‹br›.",
+        "‹hr›.",
+        "‹line›.",
+        "‹span›."
+       ],
+       "a": 1,
+       "e": "Thẻ đơn ‹hr› (horizontal rule) tạo một đường kẻ ngang phân cách nội dung trên trang web.",
+       "n": 49
+      },
+      {
+       "t": "mc",
+       "s": "Để tạo danh sách có thứ tự, chúng ta sử dụng thẻ nào trong HTML?",
+       "k": "lt",
+       "o": [
+        "‹ul›.",
+        "‹ol›.",
+        "‹dl›.",
+        "‹li›."
+       ],
+       "a": 1,
+       "e": "Thẻ ‹ol› (ordered list) dùng để khai báo danh sách có đánh số hoặc ký tự thứ tự.",
+       "n": 50
+      },
+      {
+       "t": "mc",
+       "s": "Thuộc tính nào được sử dụng để xác định kiểu đánh số trong danh sách có thứ tự?",
+       "k": "lt",
+       "o": [
+        "start.",
+        "list-style-type.",
+        "type.",
+        "order."
+       ],
+       "a": 2,
+       "e": "Thuộc tính type của thẻ ‹ol› cho phép chọn kiểu đánh số (1, A, a, I, i).",
+       "n": 51
+      },
+      {
+       "t": "mc",
+       "s": "Để tạo danh sách không có thứ tự, chúng ta sử dụng thẻ nào?",
+       "k": "lt",
+       "o": [
+        "‹ol›.",
+        "‹dl›.",
+        "‹ul›.",
+        "‹li›."
+       ],
+       "a": 2,
+       "e": "Thẻ ‹ul› (unordered list) dùng để tạo danh sách liệt kê các mục bằng dấu đầu dòng không phân biệt thứ tự.",
+       "n": 52
+      },
+      {
+       "t": "mc",
+       "s": "Để thay đổi kí tự đầu dòng trong danh sách không có thứ tự, chúng ta sử dụng thuộc tính nào?",
+       "k": "lt",
+       "o": [
+        "type.",
+        "list-style-type.",
+        "start.",
+        "bullet-type."
+       ],
+       "a": 1,
+       "e": "Trong HTML5, thuộc tính CSS list-style-type được dùng để tùy chỉnh hình dạng dấu đầu dòng (disc, circle, square, none).",
+       "n": 53
+      },
+      {
+       "t": "mc",
+       "s": "Thẻ nào được sử dụng để tạo danh sách mô tả?",
+       "k": "lt",
+       "o": [
+        "‹ul›.",
+        "‹ol›.",
+        "‹dl›.",
+        "‹li›."
+       ],
+       "a": 2,
+       "e": "Thẻ ‹dl› (description list) dùng để tạo danh sách gồm các thuật ngữ và phần mô tả đi kèm.",
+       "n": 54
+      },
+      {
+       "t": "mc",
+       "s": "Trong cấu trúc danh sách mô tả, thẻ ‹dt› có chức năng gì?",
+       "k": "lt",
+       "o": [
+        "Định nghĩa từ khóa.",
+        "Định nghĩa mô tả.",
+        "Tạo mục không có thứ tự.",
+        "Tạo mục có thứ tự."
+       ],
+       "a": 0,
+       "e": "Thẻ ‹dt› (description term) xác định tên thuật ngữ hoặc từ khóa cần được giải thích trong danh sách mô tả.",
+       "n": 55
+      },
+      {
+       "t": "mc",
+       "s": "Thuộc tính nào được sử dụng để thêm tiêu đề cho bảng trong HTML?",
+       "k": "lt",
+       "o": [
+        "‹caption›.",
+        "‹title›.",
+        "‹header›.",
+        "‹thead›."
+       ],
+       "a": 0,
+       "e": "Thẻ ‹caption› đặt ngay sau thẻ mở ‹table› dùng để hiển thị tiêu đề của bảng.",
+       "n": 56
+      },
+      {
+       "t": "mc",
+       "s": "Siêu văn bản là gì?",
+       "k": "lt",
+       "o": [
+        "Một loại văn bản chỉ chứa văn bản thuần túy.",
+        "Văn bản chứa nhiều loại dữ liệu và các liên kết tới siêu văn bản khác.",
+        "Văn bản chứa hình ảnh và âm thanh.",
+        "Văn bản chỉ chứa liên kết tới các trang web khác."
+       ],
+       "a": 1,
+       "e": "Siêu văn bản (Hypertext) tích hợp văn bản, đa phương tiện và đặc biệt là các siêu liên kết trỏ tới tài liệu khác.",
+       "n": 57
+      },
+      {
+       "t": "mc",
+       "s": "Đường dẫn tương đối là gì?",
+       "k": "lt",
+       "o": [
+        "Đường dẫn chứa giao thức và tên miền đầy đủ.",
+        "Đường dẫn chỉ cần cung cấp tên đường dẫn đến tài liệu trong cùng máy chủ.",
+        "Đường dẫn chứa thông tin về địa chỉ IP của máy chủ.",
+        "Đường dẫn chỉ cần chứa tên tệp tin."
+       ],
+       "a": 1,
+       "e": "Đường dẫn tương đối xác định vị trí tệp tin dựa trên vị trí của trang web hiện tại trong cùng một máy chủ/thư mục.",
+       "n": 58
+      },
+      {
+       "t": "mc",
+       "s": "Thẻ HTML nào được sử dụng để tạo liên kết?",
+       "k": "lt",
+       "o": [
+        "‹link›.",
+        "‹a›.",
+        "‹href›.",
+        "‹anchor›."
+       ],
+       "a": 1,
+       "e": "Thẻ ‹a› (anchor) kết hợp với thuộc tính href được dùng để tạo siêu liên kết trên trang web.",
+       "n": 59
+      },
+      {
+       "t": "mc",
+       "s": "Để tạo liên kết tới một trang web khác trên Internet, ta sử dụng loại đường dẫn nào?",
+       "k": "lt",
+       "o": [
+        "Đường dẫn tuyệt đối.",
+        "Đường dẫn tương đối.",
+        "Đường dẫn ảo.",
+        "Đường dẫn tĩnh."
+       ],
+       "a": 0,
+       "e": "Khi trỏ tới tài nguyên ở trang web khác, ta phải dùng đường dẫn tuyệt đối bao gồm đầy đủ giao thức (http/https) và tên miền.",
+       "n": 60
+      },
+      {
+       "t": "mc",
+       "s": "Liên kết nội bộ là gì?",
+       "k": "lt",
+       "o": [
+        "Liên kết tới một trang web khác trên Internet.",
+        "Liên kết tới một phần khác của cùng trang web.",
+        "Liên kết tới một máy chủ khác.",
+        "Liên kết tới một tài liệu khác trên cùng máy chủ."
+       ],
+       "a": 1,
+       "e": "Liên kết nội bộ (internal link/bookmark) giúp người dùng nhảy nhanh đến một vị trí cụ thể ngay trên chính trang web đang xem.",
+       "n": 61
+      },
+      {
+       "t": "mc",
+       "s": "Thẻ hoặc thuộc tính HTML nào được sử dụng để tạo mã định danh cho phần tử, giúp liên kết đến vị trí cụ thể trong trang web?",
+       "k": "lt",
+       "o": [
+        "class.",
+        "‹div›.",
+        "id.",
+        "‹section›."
+       ],
+       "a": 2,
+       "e": "Thuộc tính id gán một định danh duy nhất cho phần tử HTML, cho phép thẻ ‹a› trỏ tới thông qua cú pháp href=\"#ten_id\".",
+       "n": 62
+      },
+      {
+       "t": "mc",
+       "s": "Thuộc tính nào của thẻ ‹a› dùng để xác định đường dẫn liên kết?",
+       "k": "lt",
+       "o": [
+        "src.",
+        "href.",
+        "link.",
+        "target."
+       ],
+       "a": 1,
+       "e": "Thuộc tính href (hypertext reference) chứa địa chỉ URL đích mà liên kết sẽ dẫn tới.",
+       "n": 63
+      },
+      {
+       "t": "mc",
+       "s": "Thẻ nào được sử dụng để chèn ảnh vào trang web?",
+       "k": "lt",
+       "o": [
+        "‹img›.",
+        "‹picture›.",
+        "‹photo›.",
+        "‹image›."
+       ],
+       "a": 0,
+       "e": "Thẻ ‹img› là thẻ chuẩn dùng để nhúng hình ảnh vào trang web.",
+       "n": 64
+      },
+      {
+       "t": "mc",
+       "s": "Thuộc tính nào của thẻ ‹img› là bắt buộc?",
+       "k": "lt",
+       "o": [
+        "alt.",
+        "src.",
+        "width.",
+        "height."
+       ],
+       "a": 1,
+       "e": "Thuộc tính src (source) là bắt buộc vì nó chỉ định đường dẫn tới tệp hình ảnh cần hiển thị.",
+       "n": 65
+      },
+      {
+       "t": "mc",
+       "s": "Để thiết lập kích thước cho ảnh trong HTML, bạn nên sử dụng thuộc tính nào?",
+       "k": "lt",
+       "o": [
+        "size.",
+        "dimension.",
+        "width và height.",
+        "scale."
+       ],
+       "a": 2,
+       "e": "Hai thuộc tính width (chiều rộng) và height (chiều cao) dùng để điều chỉnh kích thước hiển thị của ảnh.",
+       "n": 66
+      },
+      {
+       "t": "mc",
+       "s": "Thẻ nào được sử dụng để chèn video vào trang web?",
+       "k": "lt",
+       "o": [
+        "‹audio›.",
+        "‹media›.",
+        "‹video›.",
+        "‹movie›."
+       ],
+       "a": 2,
+       "e": "Thẻ ‹video› trong HTML5 dùng để nhúng trực tiếp trình phát video vào trang web.",
+       "n": 67
+      },
+      {
+       "t": "mc",
+       "s": "Thuộc tính nào không có trong thẻ ‹audio›?",
+       "k": "lt",
+       "o": [
+        "controls.",
+        "autoplay.",
+        "poster.",
+        "src."
+       ],
+       "a": 2,
+       "e": "Thuộc tính poster chỉ dùng cho thẻ ‹video› để hiển thị ảnh bìa trước khi phát, không áp dụng cho thẻ âm thanh ‹audio›.",
+       "n": 68
+      },
+      {
+       "t": "mc",
+       "s": "Thẻ nào được sử dụng để chèn âm thanh vào trang web?",
+       "k": "lt",
+       "o": [
+        "‹music›.",
+        "‹audio›.",
+        "‹sound›.",
+        "‹track›."
+       ],
+       "a": 1,
+       "e": "Thẻ ‹audio› được sử dụng để nhúng các tệp tin âm thanh vào trang HTML.",
+       "n": 69
+      },
+      {
+       "t": "mc",
+       "s": "Khi chèn khung nội tuyến vào trang web, bạn nên sử dụng thẻ nào?",
+       "k": "lt",
+       "o": [
+        "‹iframe›.",
+        "‹frame›.",
+        "‹embed›.",
+        "‹object›."
+       ],
+       "a": 0,
+       "e": "Thẻ ‹iframe› (inline frame) dùng để nhúng một trang web hoặc tài liệu HTML khác vào bên trong trang web hiện tại.",
+       "n": 70
+      },
+      {
+       "t": "tf",
+       "s": "Trí tuệ nhân tạo (AI) ngày càng đóng vai trò quan trọng trong nhiều lĩnh vực của đời sống và xã hội, từ y tế, giáo dục, tài chính đến giao thông. Vậy, trong những nhận định sau về AI, đâu là đúng?",
+       "lv": 1,
+       "k": "lt",
+       "st": [
+        [
+         "AI có khả năng tự học từ dữ liệu và đưa ra quyết định mà không cần sự can thiệp của con người.",
+         1,
+         "AI sử dụng các thuật toán học máy để tự rút ra quy luật từ dữ liệu và ra quyết định tự động."
+        ],
+        [
+         "AI chỉ có khả năng xử lý dữ liệu sẵn có mà không thể tự học hỏi thêm.",
+         0,
+         "Các hệ thống AI hiện đại có khả năng học tăng cường và cập nhật tri thức liên tục từ dữ liệu mới."
+        ],
+        [
+         "AI đang góp phần cải thiện hiệu suất và chất lượng của nhiều dịch vụ xã hội.",
+         1,
+         "Ứng dụng AI giúp tự động hóa quy trình, giảm sai sót và nâng cao chất lượng dịch vụ y tế, giáo dục, giao thông."
+        ],
+        [
+         "AI không được sử dụng trong lĩnh vực y tế vì thiếu độ tin cậy.",
+         0,
+         "AI đang được ứng dụng rộng rãi trong y tế để hỗ trợ chẩn đoán hình ảnh, phát hiện bệnh sớm và nghiên cứu thuốc."
+        ]
+       ],
+       "n": 71
+      },
+      {
+       "t": "tf",
+       "s": "AI không chỉ tác động đến các lĩnh vực công nghiệp mà còn có những ứng dụng trong đời sống hàng ngày, giúp con người tiết kiệm thời gian và tối ưu hóa nhiều công việc. Dưới đây là những ví dụ về ứng dụng của AI trong cuộc sống, đâu là nhận định đúng?",
+       "lv": 1,
+       "k": "lt",
+       "st": [
+        [
+         "AI giúp hệ thống giao thông trở nên thông minh hơn, giảm thiểu tình trạng ùn tắc và tai nạn.",
+         1,
+         "AI phân tích lưu lượng xe theo thời gian thực để điều tiết đèn tín hiệu và cảnh báo va chạm."
+        ],
+        [
+         "AI chỉ có thể được áp dụng trong các công việc liên quan đến công nghệ cao, không có ứng dụng trong cuộc sống hàng ngày.",
+         0,
+         "AI hiện diện phổ biến trong đời sống qua trợ lý ảo, nhận diện khuôn mặt mở khóa điện thoại, gợi ý mua sắm."
+        ],
+        [
+         "AI giúp tối ưu hóa việc quản lý năng lượng, tiết kiệm chi phí cho các hộ gia đình và doanh nghiệp.",
+         1,
+         "Hệ thống nhà thông minh và lưới điện thông minh dùng AI để điều chỉnh mức tiêu thụ điện hợp lý."
+        ],
+        [
+         "AI có thể phân tích dữ liệu lớn để dự đoán các xu hướng, hỗ trợ ra quyết định trong nhiều lĩnh vực.",
+         1,
+         "Khả năng xử lý dữ liệu lớn giúp AI nhận diện mẫu hình và dự báo xu hướng thị trường, thời tiết, tiêu dùng."
+        ]
+       ],
+       "n": 72
+      },
+      {
+       "t": "tf",
+       "s": "Một công ty lớn có nhiều phòng ban khác nhau, kết nối qua các switch và router trong mạng nội bộ để truyền tải dữ liệu nhanh chóng và hiệu quả. Để nhân viên có thể truy cập tài liệu từ các phòng ban khác, công ty sử dụng mạng nội bộ và kết nối với internet để việc trao đổi dễ dàng hơn. Các nhận định sau đúng hay sai?",
+       "lv": 1,
+       "k": "lt",
+       "st": [
+        [
+         "Các switch trong mạng nội bộ của công ty chịu trách nhiệm chuyển tiếp gói tin tới các thiết bị đích trong cùng một mạng LAN.",
+         1,
+         "Switch dựa vào bảng địa chỉ MAC để truyền khung dữ liệu chính xác đến thiết bị đích trong cùng mạng cục bộ."
+        ],
+        [
+         "Router trong mạng của công ty có chức năng định tuyến dữ liệu giữa các phòng ban, thậm chí khi các phòng ban ở các địa điểm khác nhau.",
+         1,
+         "Router kết nối các mạng con hoặc mạng ở các vị trí địa lý khác nhau và tìm đường truyền gói tin giữa chúng."
+        ],
+        [
+         "Giao thức TCP trong TCP/IP đảm bảo dữ liệu sẽ được truyền tải mà không mất gói tin, giúp các phòng ban nhận đủ dữ liệu đã gửi.",
+         1,
+         "TCP kiểm soát luồng, xác nhận gói tin đã nhận và tự động gửi lại nếu phát hiện dữ liệu bị thất lạc."
+        ],
+        [
+         "TCP/IP chỉ được dùng để truyền tải dữ liệu trên mạng nội bộ và không hỗ trợ truyền tải dữ liệu ra internet.",
+         0,
+         "Bộ giao thức TCP/IP là nền tảng truyền thông chuẩn cho cả mạng nội bộ (LAN) lẫn mạng toàn cầu Internet."
+        ]
+       ],
+       "n": 73
+      },
+      {
+       "t": "tf",
+       "s": "Một nhóm nhân viên trong một văn phòng nhỏ kết nối với nhau qua mạng cục bộ (LAN) để làm việc cùng nhau. Họ thường xuyên chia sẻ tệp và thư mục để dễ dàng truy cập tài liệu. Ngoài ra, họ còn sử dụng chung một máy in được kết nối vào mạng này để tiết kiệm chi phí.",
+       "lv": 1,
+       "k": "lt",
+       "st": [
+        [
+         "Các thư mục và tệp được chia sẻ trên mạng LAN có thể được truy cập bởi bất kỳ ai trong mạng nếu quyền truy cập được cấp.",
+         1,
+         "Khi chủ sở hữu thiết lập chia sẻ và cấp quyền (Permissions), các máy tính cùng mạng LAN đều có thể truy cập."
+        ],
+        [
+         "Để một máy tính trong mạng LAN có thể sử dụng máy in được chia sẻ, máy tính đó cần được kết nối trực tiếp với máy in qua cáp USB.",
+         0,
+         "Các máy tính trong mạng LAN kết nối và gửi lệnh in tới máy in chia sẻ thông qua hạ tầng mạng mà không cần cắm cáp trực tiếp."
+        ],
+        [
+         "Để tạo môi trường thuận lợi để có thể chia sẻ tệp và máy in trong mạng ta cần tạm thời tắt tường lửa.",
+         1,
+         "Tường lửa (Firewall) mặc định có thể chặn các yêu cầu truy cập chia sẻ tệp và máy in nội bộ nên đôi khi cần tắt tạm thời hoặc mở ngoại lệ."
+        ],
+        [
+         "Chia sẻ máy in qua mạng LAN yêu cầu tất cả các máy tính đều phải sử dụng cùng hệ điều hành với máy in.",
+         0,
+         "Các máy tính trong mạng LAN có thể dùng hệ điều hành khác nhau vẫn kết nối được với máy in dùng chung miễn là cài đúng trình điều khiển (driver)."
+        ]
+       ],
+       "n": 74
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
