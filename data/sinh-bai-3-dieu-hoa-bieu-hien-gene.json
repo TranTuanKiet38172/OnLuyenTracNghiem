@@ -1,0 +1,448 @@
+{
+ "id": "sinh-bai-3-dieu-hoa-bieu-hien-gene",
+ "subject": "Sinh học",
+ "name": "Bài 3: Điều hòa biểu hiện gene",
+ "chapters": [
+  {
+   "name": "Chung",
+   "lessons": [
+    {
+     "id": "bai-3-dieu-hoa-bieu-hien-gene",
+     "name": "Bài 3: Điều hòa biểu hiện gene",
+     "qs": [
+      {
+       "t": "mc",
+       "s": "Mô hình cấu trúc của operon Lac ở vi khuẩn E. Coli (theo Jacob và Monod, 1961) bao gồm các thành phần nào sau đây?",
+       "k": "lt",
+       "o": [
+        "Gene điều hòa, vùng khởi động (P) và vùng vận hành (O).",
+        "Cụm gene cấu trúc và vùng vận hành (O).",
+        "Cụm gene cấu trúc, vùng khởi động (P) của cụm gene cấu trúc và vùng vận hành (O).",
+        "Gene điều hòa, cụm gene cấu trúc, vùng khởi động (P) của cụm gene cấu trúc, vùng vận hành (O)."
+       ],
+       "a": 2,
+       "e": "Một operon Lac ở vi khuẩn E. coli gồm 3 thành phần: vùng khởi động (P), vùng vận hành (O) và cụm gene cấu trúc (lacZ, lacY, lacA); gene điều hòa lacI không thuộc cấu trúc operon.",
+       "n": 1
+      },
+      {
+       "t": "mc",
+       "s": "Người ta nuôi hai chủng E. Coli trong môi trường có lactose và theo dõi mức phiên mã các gene cấu trúc của operon Lac:<br>[table:  ;; Chủng vi khuẩn | Đặc điểm protein ức chế | Mức phiên mã các gene cấu trúc ;; Bình thường | Gắn được lactose | Cao ;; Đột biến | Không gắn được lactose nhưng vẫn gắn được vùng vận hành | Rất thấp]<br>Kết quả trên cho thấy vai trò trực tiếp của lactose trong điều hòa operon Lac là",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "gắn vào vùng vận hành và ngăn RNA polymerase hoạt động.",
+        "gắn vào protein ức chế, làm protein này không còn gắn được với vùng vận hành.",
+        "gắn trực tiếp vào RNA polymerase để tăng tốc độ phiên mã.",
+        "hoạt hóa trực tiếp các protein do gene lacZ, lacY và lacA mã hóa."
+       ],
+       "a": 1,
+       "e": "Khi protein ức chế gắn được lactose (chủng bình thường), nó bị biến đổi cấu hình và rời khỏi vùng vận hành O nên operon phiên mã mạnh; nếu không gắn được lactose (chủng đột biến), protein ức chế vẫn bám chặt vùng O làm mức phiên mã rất thấp.",
+       "n": 2
+      },
+      {
+       "t": "mc",
+       "s": "Trong cơ chế điều hòa biểu hiện gene của operon Lac ở vi khuẩn E. Coli, protein điều hòa (protein ức chế) do gene nào sau đây mã hóa?",
+       "k": "lt",
+       "o": [
+        "Gene điều hòa lacI.",
+        "Gene cấu trúc lacZ.",
+        "Gene cấu trúc lacY.",
+        "Gene cấu trúc lacA."
+       ],
+       "a": 0,
+       "e": "Protein điều hòa (protein ức chế) được tổng hợp từ gene điều hòa lacI nằm trước vùng khởi động của operon Lac.",
+       "n": 3
+      },
+      {
+       "t": "mc",
+       "s": "Một đoạn DNA của E. Coli được mô tả theo thứ tự: lacI – P – O – lacZ – lacY – lacA. Biết gene lacI được phiên mã độc lập, còn P, O, lacZ, lacY, lacA cùng tham gia điều hòa và thực hiện các gene cấu trúc của operon Lac.<br>[svg: &lt;svg viewBox=\"0 0 540 130\" width=\"540\" height=\"130\" xmlns=\"http://www.w3.org/2000/svg\"&gt;&lt;defs&gt;&lt;marker id=\"arr4\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"&gt;&lt;path d=\"M0,0 L8,4 L0,8 z\" fill=\"#333\"/&gt;&lt;/marker&gt;&lt;/defs&gt;&lt;line x1=\"20\" y1=\"80\" x2=\"520\" y2=\"80\" stroke=\"#333\" stroke-width=\"2\"/&gt;&lt;rect x=\"35\" y=\"64\" width=\"60\" height=\"32\" fill=\"#f2f2f2\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;text x=\"65\" y=\"85\" text-anchor=\"middle\" font-size=\"14\" font-style=\"italic\" fill=\"#111\"&gt;lacI&lt;/text&gt;&lt;line x1=\"115\" y1=\"68\" x2=\"123\" y2=\"92\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;line x1=\"123\" y1=\"68\" x2=\"131\" y2=\"92\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;rect x=\"150\" y=\"64\" width=\"50\" height=\"32\" fill=\"#e6e6e6\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;text x=\"175\" y=\"85\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#111\"&gt;P&lt;/text&gt;&lt;rect x=\"200\" y=\"64\" width=\"50\" height=\"32\" fill=\"#e6e6e6\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;text x=\"225\" y=\"85\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#111\"&gt;O&lt;/text&gt;&lt;rect x=\"250\" y=\"64\" width=\"85\" height=\"32\" fill=\"#f9f9f9\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;text x=\"292\" y=\"85\" text-anchor=\"middle\" font-size=\"14\" font-style=\"italic\" fill=\"#111\"&gt;lacZ&lt;/text&gt;&lt;rect x=\"335\" y=\"64\" width=\"85\" height=\"32\" fill=\"#f9f9f9\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;text x=\"377\" y=\"85\" text-anchor=\"middle\" font-size=\"14\" font-style=\"italic\" fill=\"#111\"&gt;lacY&lt;/text&gt;&lt;rect x=\"420\" y=\"64\" width=\"85\" height=\"32\" fill=\"#f9f9f9\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;text x=\"462\" y=\"85\" text-anchor=\"middle\" font-size=\"14\" font-style=\"italic\" fill=\"#111\"&gt;lacA&lt;/text&gt;&lt;text x=\"145\" y=\"25\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\"&gt;RNA polymerase&lt;/text&gt;&lt;line x1=\"155\" y1=\"32\" x2=\"172\" y2=\"60\" stroke=\"#333\" stroke-width=\"1.5\" marker-end=\"url(#arr4)\"/&gt;&lt;/svg&gt;]<br>Thành phần nào sau đây mô tả đúng cấu trúc của operon Lac?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "lacI – P – O – lacZ – lacY – lacA.",
+        "P – O – lacZ – lacY – lacA.",
+        "O – lacZ – lacY – lacA.",
+        "lacZ – lacY – lacA."
+       ],
+       "a": 1,
+       "e": "Operon Lac chỉ bao gồm vùng khởi động (P), vùng vận hành (O) và cụm gene cấu trúc lacZ – lacY – lacA, không bao gồm gene điều hòa lacI.",
+       "n": 4
+      },
+      {
+       "t": "mc",
+       "s": "Xét ở mức độ tế bào, bản chất của điều hòa biểu hiện gene là",
+       "k": "lt",
+       "o": [
+        "kiểm soát quá trình tạo ra sản phẩm của gene.",
+        "điều hòa lượng nucleotide (A, T, G, C) tham gia tổng hợp DNA.",
+        "điều hòa lượng nucleotide (A, U, G, C) tham gia tổng hợp RNA.",
+        "điều hòa lượng glucose tham gia tổng hợp tinh bột."
+       ],
+       "a": 0,
+       "e": "Điều hòa biểu hiện gene là sự kiểm soát quá trình tạo ra sản phẩm của gene (mRNA, protein) đúng thời điểm và liều lượng phù hợp với nhu cầu tế bào.",
+       "n": 5
+      },
+      {
+       "t": "mc",
+       "s": "Hình bên mô tả cấu trúc của operon Lac ở vi khuẩn E. Coli (theo Jacob và Monod).<br>[svg: &lt;svg viewBox=\"0 0 540 130\" width=\"540\" height=\"130\" xmlns=\"http://www.w3.org/2000/svg\"&gt;&lt;defs&gt;&lt;marker id=\"arrop\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"&gt;&lt;path d=\"M0,0 L8,4 L0,8 z\" fill=\"#333\"/&gt;&lt;/marker&gt;&lt;/defs&gt;&lt;line x1=\"20\" y1=\"80\" x2=\"520\" y2=\"80\" stroke=\"#333\" stroke-width=\"2\"/&gt;&lt;rect x=\"35\" y=\"64\" width=\"60\" height=\"32\" fill=\"#f2f2f2\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;text x=\"65\" y=\"85\" text-anchor=\"middle\" font-size=\"14\" font-style=\"italic\" fill=\"#111\"&gt;lacI&lt;/text&gt;&lt;line x1=\"115\" y1=\"68\" x2=\"123\" y2=\"92\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;line x1=\"123\" y1=\"68\" x2=\"131\" y2=\"92\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;rect x=\"150\" y=\"64\" width=\"50\" height=\"32\" fill=\"#e6e6e6\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;text x=\"175\" y=\"85\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#111\"&gt;P&lt;/text&gt;&lt;rect x=\"200\" y=\"64\" width=\"50\" height=\"32\" fill=\"#e6e6e6\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;text x=\"225\" y=\"85\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#111\"&gt;O&lt;/text&gt;&lt;rect x=\"250\" y=\"64\" width=\"85\" height=\"32\" fill=\"#f9f9f9\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;text x=\"292\" y=\"85\" text-anchor=\"middle\" font-size=\"14\" font-style=\"italic\" fill=\"#111\"&gt;lacZ&lt;/text&gt;&lt;rect x=\"335\" y=\"64\" width=\"85\" height=\"32\" fill=\"#f9f9f9\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;text x=\"377\" y=\"85\" text-anchor=\"middle\" font-size=\"14\" font-style=\"italic\" fill=\"#111\"&gt;lacY&lt;/text&gt;&lt;rect x=\"420\" y=\"64\" width=\"85\" height=\"32\" fill=\"#f9f9f9\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;text x=\"462\" y=\"85\" text-anchor=\"middle\" font-size=\"14\" font-style=\"italic\" fill=\"#111\"&gt;lacA&lt;/text&gt;&lt;text x=\"145\" y=\"25\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\"&gt;RNA polymerase&lt;/text&gt;&lt;line x1=\"155\" y1=\"32\" x2=\"172\" y2=\"60\" stroke=\"#333\" stroke-width=\"1.5\" marker-end=\"url(#arrop)\"/&gt;&lt;/svg&gt;]<br>Vùng nào là vị trí enzyme RNA polymerase nhận biết, liên kết và khởi động cụm gene cấu trúc phiên mã?",
+       "k": "lt",
+       "o": [
+        "Vùng P.",
+        "Vùng O.",
+        "lacZ.",
+        "lacZ, lacY và lacA."
+       ],
+       "a": 0,
+       "e": "Vùng khởi động (P - promoter) là trình tự nucleotide đặc hiệu nơi enzyme RNA polymerase nhận biết, liên kết và khởi động quá trình phiên mã cụm gene cấu trúc.",
+       "n": 6
+      },
+      {
+       "t": "mc",
+       "s": "Hình bên mô tả cấu trúc của operon Lac ở vi khuẩn E. Coli (theo Jacob và Monod).<br>[svg: &lt;svg viewBox=\"0 0 540 130\" width=\"540\" height=\"130\" xmlns=\"http://www.w3.org/2000/svg\"&gt;&lt;defs&gt;&lt;marker id=\"arrop\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"&gt;&lt;path d=\"M0,0 L8,4 L0,8 z\" fill=\"#333\"/&gt;&lt;/marker&gt;&lt;/defs&gt;&lt;line x1=\"20\" y1=\"80\" x2=\"520\" y2=\"80\" stroke=\"#333\" stroke-width=\"2\"/&gt;&lt;rect x=\"35\" y=\"64\" width=\"60\" height=\"32\" fill=\"#f2f2f2\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;text x=\"65\" y=\"85\" text-anchor=\"middle\" font-size=\"14\" font-style=\"italic\" fill=\"#111\"&gt;lacI&lt;/text&gt;&lt;line x1=\"115\" y1=\"68\" x2=\"123\" y2=\"92\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;line x1=\"123\" y1=\"68\" x2=\"131\" y2=\"92\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;rect x=\"150\" y=\"64\" width=\"50\" height=\"32\" fill=\"#e6e6e6\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;text x=\"175\" y=\"85\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#111\"&gt;P&lt;/text&gt;&lt;rect x=\"200\" y=\"64\" width=\"50\" height=\"32\" fill=\"#e6e6e6\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;text x=\"225\" y=\"85\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#111\"&gt;O&lt;/text&gt;&lt;rect x=\"250\" y=\"64\" width=\"85\" height=\"32\" fill=\"#f9f9f9\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;text x=\"292\" y=\"85\" text-anchor=\"middle\" font-size=\"14\" font-style=\"italic\" fill=\"#111\"&gt;lacZ&lt;/text&gt;&lt;rect x=\"335\" y=\"64\" width=\"85\" height=\"32\" fill=\"#f9f9f9\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;text x=\"377\" y=\"85\" text-anchor=\"middle\" font-size=\"14\" font-style=\"italic\" fill=\"#111\"&gt;lacY&lt;/text&gt;&lt;rect x=\"420\" y=\"64\" width=\"85\" height=\"32\" fill=\"#f9f9f9\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;text x=\"462\" y=\"85\" text-anchor=\"middle\" font-size=\"14\" font-style=\"italic\" fill=\"#111\"&gt;lacA&lt;/text&gt;&lt;text x=\"145\" y=\"25\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\"&gt;RNA polymerase&lt;/text&gt;&lt;line x1=\"155\" y1=\"32\" x2=\"172\" y2=\"60\" stroke=\"#333\" stroke-width=\"1.5\" marker-end=\"url(#arrop)\"/&gt;&lt;/svg&gt;]<br>Vùng nào là vị trí liên kết với protein điều hòa?",
+       "k": "lt",
+       "o": [
+        "Vùng P.",
+        "Vùng O.",
+        "lacZ.",
+        "lacZ, lacY và lacA."
+       ],
+       "a": 1,
+       "e": "Vùng vận hành (O - operator) là nơi protein ức chế (protein điều hòa) có thể liên kết để ngăn cản enzyme RNA polymerase phiên mã.",
+       "n": 7
+      },
+      {
+       "t": "mc",
+       "s": "Hình bên mô tả cấu trúc của operon Lac ở vi khuẩn E. Coli (theo Jacob và Monod).<br>[svg: &lt;svg viewBox=\"0 0 540 130\" width=\"540\" height=\"130\" xmlns=\"http://www.w3.org/2000/svg\"&gt;&lt;defs&gt;&lt;marker id=\"arrop\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"&gt;&lt;path d=\"M0,0 L8,4 L0,8 z\" fill=\"#333\"/&gt;&lt;/marker&gt;&lt;/defs&gt;&lt;line x1=\"20\" y1=\"80\" x2=\"520\" y2=\"80\" stroke=\"#333\" stroke-width=\"2\"/&gt;&lt;rect x=\"35\" y=\"64\" width=\"60\" height=\"32\" fill=\"#f2f2f2\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;text x=\"65\" y=\"85\" text-anchor=\"middle\" font-size=\"14\" font-style=\"italic\" fill=\"#111\"&gt;lacI&lt;/text&gt;&lt;line x1=\"115\" y1=\"68\" x2=\"123\" y2=\"92\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;line x1=\"123\" y1=\"68\" x2=\"131\" y2=\"92\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;rect x=\"150\" y=\"64\" width=\"50\" height=\"32\" fill=\"#e6e6e6\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;text x=\"175\" y=\"85\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#111\"&gt;P&lt;/text&gt;&lt;rect x=\"200\" y=\"64\" width=\"50\" height=\"32\" fill=\"#e6e6e6\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;text x=\"225\" y=\"85\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#111\"&gt;O&lt;/text&gt;&lt;rect x=\"250\" y=\"64\" width=\"85\" height=\"32\" fill=\"#f9f9f9\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;text x=\"292\" y=\"85\" text-anchor=\"middle\" font-size=\"14\" font-style=\"italic\" fill=\"#111\"&gt;lacZ&lt;/text&gt;&lt;rect x=\"335\" y=\"64\" width=\"85\" height=\"32\" fill=\"#f9f9f9\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;text x=\"377\" y=\"85\" text-anchor=\"middle\" font-size=\"14\" font-style=\"italic\" fill=\"#111\"&gt;lacY&lt;/text&gt;&lt;rect x=\"420\" y=\"64\" width=\"85\" height=\"32\" fill=\"#f9f9f9\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;text x=\"462\" y=\"85\" text-anchor=\"middle\" font-size=\"14\" font-style=\"italic\" fill=\"#111\"&gt;lacA&lt;/text&gt;&lt;text x=\"145\" y=\"25\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\"&gt;RNA polymerase&lt;/text&gt;&lt;line x1=\"155\" y1=\"32\" x2=\"172\" y2=\"60\" stroke=\"#333\" stroke-width=\"1.5\" marker-end=\"url(#arrop)\"/&gt;&lt;/svg&gt;]<br>Ở một chủng E. Coli, vùng vận hành O của operon Lac bị biến đổi khiến protein ức chế không thể gắn vào, trong khi vùng khởi động P và các gene cấu trúc vẫn bình thường. Khi môi trường không có lactose, hiện tượng nào sau đây có khả năng xảy ra?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "RNA polymerase không thể gắn vào vùng P nên các gene cấu trúc không được phiên mã.",
+        "Các gene cấu trúc vẫn có thể được phiên mã do protein ức chế không ngăn cản RNA polymerase.",
+        "Gene lacI ngừng tổng hợp protein ức chế.",
+        "Các gene lacZ, lacY và lacA bị loại khỏi operon."
+       ],
+       "a": 1,
+       "e": "Vì vùng O bị đột biến nên protein ức chế không thể bám vào vùng O để cản trở RNA polymerase, do đó các gene cấu trúc vẫn được phiên mã ngay cả khi không có lactose.",
+       "n": 8
+      },
+      {
+       "t": "mc",
+       "s": "Hình bên mô tả cấu trúc của operon Lac ở vi khuẩn E. Coli (theo Jacob và Monod). Người ta tạo ba chủng E. Coli có cùng vùng P và O bình thường nhưng khác nhau về các gene cấu trúc:<br>[svg: &lt;svg viewBox=\"0 0 540 130\" width=\"540\" height=\"130\" xmlns=\"http://www.w3.org/2000/svg\"&gt;&lt;defs&gt;&lt;marker id=\"arrop\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"&gt;&lt;path d=\"M0,0 L8,4 L0,8 z\" fill=\"#333\"/&gt;&lt;/marker&gt;&lt;/defs&gt;&lt;line x1=\"20\" y1=\"80\" x2=\"520\" y2=\"80\" stroke=\"#333\" stroke-width=\"2\"/&gt;&lt;rect x=\"35\" y=\"64\" width=\"60\" height=\"32\" fill=\"#f2f2f2\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;text x=\"65\" y=\"85\" text-anchor=\"middle\" font-size=\"14\" font-style=\"italic\" fill=\"#111\"&gt;lacI&lt;/text&gt;&lt;line x1=\"115\" y1=\"68\" x2=\"123\" y2=\"92\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;line x1=\"123\" y1=\"68\" x2=\"131\" y2=\"92\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;rect x=\"150\" y=\"64\" width=\"50\" height=\"32\" fill=\"#e6e6e6\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;text x=\"175\" y=\"85\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#111\"&gt;P&lt;/text&gt;&lt;rect x=\"200\" y=\"64\" width=\"50\" height=\"32\" fill=\"#e6e6e6\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;text x=\"225\" y=\"85\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#111\"&gt;O&lt;/text&gt;&lt;rect x=\"250\" y=\"64\" width=\"85\" height=\"32\" fill=\"#f9f9f9\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;text x=\"292\" y=\"85\" text-anchor=\"middle\" font-size=\"14\" font-style=\"italic\" fill=\"#111\"&gt;lacZ&lt;/text&gt;&lt;rect x=\"335\" y=\"64\" width=\"85\" height=\"32\" fill=\"#f9f9f9\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;text x=\"377\" y=\"85\" text-anchor=\"middle\" font-size=\"14\" font-style=\"italic\" fill=\"#111\"&gt;lacY&lt;/text&gt;&lt;rect x=\"420\" y=\"64\" width=\"85\" height=\"32\" fill=\"#f9f9f9\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;text x=\"462\" y=\"85\" text-anchor=\"middle\" font-size=\"14\" font-style=\"italic\" fill=\"#111\"&gt;lacA&lt;/text&gt;&lt;text x=\"145\" y=\"25\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\"&gt;RNA polymerase&lt;/text&gt;&lt;line x1=\"155\" y1=\"32\" x2=\"172\" y2=\"60\" stroke=\"#333\" stroke-width=\"1.5\" marker-end=\"url(#arrop)\"/&gt;&lt;/svg&gt;]<br>[table: Đặc điểm các chủng E. Coli ;; Chủng | lacZ | lacY | lacA | Khả năng tạo các protein tham gia sử dụng lactose ;; I | Có | Có | Có | Đầy đủ ;; II | Mất | Có | Có | Thiếu một loại protein ;; III | Có | Mất | Có | Thiếu một loại protein]<br>Từ kết quả trên, nhận định nào sau đây phù hợp nhất?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Vùng P và O trực tiếp mã hóa các protein chuyển hóa lactose.",
+        "Các gene lacZ, lacY và lacA mang thông tin mã hóa các protein tham gia sử dụng lactose.",
+        "Gene lacI nằm trong nhóm gene cấu trúc của operon Lac.",
+        "Chỉ gene lacZ tham gia vào quá trình sử dụng lactose."
+       ],
+       "a": 1,
+       "e": "Khi mất bất kì gene nào trong ba gene lacZ, lacY, lacA đều làm thiếu một loại protein tương ứng, chứng tỏ cả ba gene này đều mã hóa các enzyme tham gia chuyển hóa và sử dụng lactose.",
+       "n": 9
+      },
+      {
+       "t": "mc",
+       "s": "Khi chuyển E. Coli từ môi trường không có sang môi trường có lactose, lượng mRNA của các gene cấu trúc thuộc operon lac tăng trước lượng enzyme tương ứng. Điều này cho thấy sự điều hòa biểu hiện gene ở vi khuẩn trước hết tác động vào quá trình nào sau đây?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Quá trình tái bản DNA.",
+        "Quá trình phiên mã.",
+        "Quá trình dịch mã.",
+        "Hoạt động của protein sau dịch mã."
+       ],
+       "a": 1,
+       "e": "Lượng mRNA tăng lên trước rồi mới dẫn đến tăng lượng enzyme tương ứng, chứng tỏ điều hòa biểu hiện gene ở vi khuẩn chủ yếu diễn ra ở mức độ phiên mã.",
+       "n": 10
+      },
+      {
+       "t": "mc",
+       "s": "Ở vi khuẩn E. Coli, khi nói về hoạt động của các gene cấu trúc trong operon Lac, kết luận nào sau đây đúng?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Các gene này có số lần nhân đôi bằng nhau nhưng số lần phiên mã khác nhau.",
+        "Các gene này có số lần nhân đôi bằng nhau và số lần phiên mã bằng nhau.",
+        "Các gene này có số lần nhân đôi khác nhau nhưng số lần phiên mã bằng nhau.",
+        "Các gene này có số lần nhân đôi khác nhau và số lần phiên mã khác nhau."
+       ],
+       "a": 1,
+       "e": "Các gene cấu trúc lacZ, lacY, lacA nằm trên cùng một phân tử DNA nên có số lần nhân đôi bằng nhau, đồng thời chung một vùng khởi động P và vùng vận hành O nên được phiên mã cùng một lượt thành một phân tử mRNA duy nhất (số lần phiên mã bằng nhau).",
+       "n": 11
+      },
+      {
+       "t": "mc",
+       "s": "Trong cơ chế điều hòa biểu hiện gene của operon Lac ở vi khuẩn E. Coli, sự kiện nào sau đây diễn ra cả khi môi trường có lactose và khi môi trường không có lactose?",
+       "k": "lt",
+       "o": [
+        "Protein ức chế liên kết với vùng vận hành (O).",
+        "Các gene cấu trúc lacZ, lacY và lacA phiên mã tạo ra mRNA.",
+        "Gene điều hòa lacI tổng hợp protein điều hòa.",
+        "Enzyme RNA polymerase liên kết với vùng khởi động của Operon Lac và tiến hành phiên mã các gene lacZ, lacY và lacA."
+       ],
+       "a": 2,
+       "e": "Gene điều hòa lacI không chịu sự kiểm soát của lactose nên luôn phiên mã và dịch mã tổng hợp protein điều hòa (protein ức chế) cả khi có và không có lactose.",
+       "n": 12
+      },
+      {
+       "t": "mc",
+       "s": "Một quần thể E. Coli đang sống trong môi trường không có lactose. Khi bổ sung lactose vào môi trường, sự kiện nào sau đây trực tiếp tạo điều kiện để RNA polymerase phiên mã các gene cấu trúc của operon Lac?",
+       "k": "lt",
+       "o": [
+        "Lactose làm protein ức chế mất khả năng liên kết với vùng vận hành O.",
+        "Lactose làm RNA polymerase được tổng hợp với số lượng lớn.",
+        "Lactose gắn trực tiếp vào vùng P và hoạt hóa RNA polymerase.",
+        "Lactose làm gene lacI ngừng tồn tại trong hệ gene vi khuẩn."
+       ],
+       "a": 0,
+       "e": "Khi có lactose, một lượng nhỏ lactose chuyển thành đồng phân allolactose liên kết với protein ức chế làm thay đổi cấu hình không gian của nó khiến protein ức chế không thể gắn vào vùng O, giải phóng đường cho RNA polymerase phiên mã.",
+       "n": 13
+      },
+      {
+       "t": "mc",
+       "s": "Một chủng E. Coli có hệ thống operon Lac bình thường đang được nuôi trong môi trường có lactose nên các gene lacZ, lacY và lacA được biểu hiện mạnh. Sau đó lactose được loại khỏi môi trường. Hiện tượng nào sau đây có khả năng xảy ra?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Protein ức chế trở lại trạng thái hoạt động và có thể gắn vào vùng O, làm giảm phiên mã các gene cấu trúc.",
+        "RNA polymerase bị phân hủy hoàn toàn nên mọi gene của tế bào ngừng phiên mã.",
+        "Gene lacI ngừng phiên mã nên protein ức chế không còn được tạo ra.",
+        "Các gene lacZ, lacY và lacA tiếp tục phiên mã mạnh không phụ thuộc điều kiện môi trường."
+       ],
+       "a": 0,
+       "e": "Khi lactose bị loại khỏi môi trường, lactose không còn gắn với protein ức chế nữa nên protein ức chế phục hồi cấu hình hoạt động và bám vào vùng O, ngăn cản quá trình phiên mã các gene cấu trúc.",
+       "n": 14
+      },
+      {
+       "t": "mc",
+       "s": "Hình dưới đây mô tả cơ chế điều hòa biểu hiện gene của operon Lac ở vi khuẩn E. Coli: Cơ chế này diễn ra khi nào?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Khi protein điều hòa được tổng hợp từ gene lacI.",
+        "Khi bổ sung lactose vào môi trường nuôi cấy vi khuẩn E. Coli.",
+        "Khi enzyme RNA polymerase không liên kết được vùng P của operon Lac.",
+        "Khi vùng O ngăn cản sự di chuyển của RNA polymerase."
+       ],
+       "a": null,
+       "n": 15
+      },
+      {
+       "t": "mc",
+       "s": "Quá trình nào sau đây giúp các tế bào có cùng hệ gene nhưng tổng hợp những protein đặc trưng cho từng loại tế bào?",
+       "k": "lt",
+       "o": [
+        "Nhân đôi DNA.",
+        "Nguyên phân.",
+        "Điều hòa biểu hiện gene.",
+        "Phiên mã."
+       ],
+       "a": 2,
+       "e": "Trong cơ thể đa bào, các tế bào đều có chung một hệ gene nhưng nhờ cơ chế điều hòa biểu hiện gene mà mỗi loại tế bào chỉ biểu hiện những nhóm gene nhất định để tạo nên các protein đặc trưng.",
+       "n": 16
+      },
+      {
+       "t": "mc",
+       "s": "Tế bào cơ và tế bào thần kinh của cùng một người có hệ gene về cơ bản giống nhau nhưng có hình thái và chức năng rất khác nhau. Nguyên nhân chủ yếu của sự khác biệt này là",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "hai loại tế bào biểu hiện những nhóm gene khác nhau.",
+        "tế bào cơ chứa nhiều gene hơn tế bào thần kinh.",
+        "trong quá trình biệt hóa, mỗi loại tế bào loại bỏ các gene không cần thiết.",
+        "mỗi loại tế bào có một bộ mã di truyền khác nhau."
+       ],
+       "a": 0,
+       "e": "Các tế bào chuyên hóa trong cùng một cơ thể đều mang bộ gene giống nhau nhưng có sự điều hòa biểu hiện các nhóm gene khác nhau nên tổng hợp các loại protein khác nhau, dẫn đến hình thái và chức năng khác nhau.",
+       "n": 17
+      },
+      {
+       "t": "mc",
+       "s": "Dưới đây là sơ đồ nghiên cứu mô hình bệnh dựa trên tế bào gốc đa năng cảm ứng ở người (hiPSC).<br>[svg: &lt;svg viewBox=\"0 0 500 175\" width=\"500\" height=\"175\" xmlns=\"http://www.w3.org/2000/svg\"&gt;&lt;defs&gt;&lt;marker id=\"arr18\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"&gt;&lt;path d=\"M0,0 L8,4 L0,8 z\" fill=\"#333\"/&gt;&lt;/marker&gt;&lt;/defs&gt;&lt;ellipse cx=\"125\" cy=\"52\" rx=\"105\" ry=\"38\" fill=\"#f4f4f4\" stroke=\"#333\" stroke-width=\"1.8\"/&gt;&lt;text x=\"125\" y=\"47\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\"&gt;Nuôi cấy hiPSC mang&lt;/text&gt;&lt;text x=\"125\" y=\"66\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\"&gt;các gene đột biến&lt;/text&gt;&lt;line x1=\"232\" y1=\"52\" x2=\"275\" y2=\"52\" stroke=\"#333\" stroke-width=\"1.8\" marker-end=\"url(#arr18)\"/&gt;&lt;rect x=\"280\" y=\"18\" width=\"205\" height=\"68\" rx=\"8\" fill=\"#f9f9f9\" stroke=\"#333\" stroke-width=\"1.8\"/&gt;&lt;text x=\"382\" y=\"40\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\"&gt;Tách hiPSC mang gene bệnh&lt;/text&gt;&lt;text x=\"382\" y=\"58\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\"&gt;thành các loại tế bào&lt;/text&gt;&lt;text x=\"382\" y=\"76\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\"&gt;mong muốn&lt;/text&gt;&lt;line x1=\"125\" y1=\"92\" x2=\"125\" y2=\"118\" stroke=\"#333\" stroke-width=\"1.8\" marker-end=\"url(#arr18)\"/&gt;&lt;rect x=\"20\" y=\"122\" width=\"210\" height=\"44\" rx=\"8\" fill=\"#f9f9f9\" stroke=\"#333\" stroke-width=\"1.8\"/&gt;&lt;text x=\"125\" y=\"141\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\"&gt;Nghiên cứu cơ chế biểu hiện&lt;/text&gt;&lt;text x=\"125\" y=\"158\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\"&gt;của bệnh ở mức độ phân tử&lt;/text&gt;&lt;/svg&gt;]<br>Cơ sở của mô hình nghiên cứu này là gì?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Tế bào gốc được nuôi cấy trong môi trường chứa các chất điều hòa biểu hiện các gene khác nhau sẽ biệt hóa thành các loại tế bào khác nhau.",
+        "Tế bào gốc được nuôi cấy trong các môi trường khác nhau đều cho biểu hiện các gene giống nhau.",
+        "Tế bào thần kinh và tế bào cơ không mang gene đột biến gây bệnh.",
+        "Tế bào gốc sẽ biệt hóa thành các loại tế bào không mang gene đột biến gây bệnh."
+       ],
+       "a": 0,
+       "e": "Tế bào gốc đa năng cảm ứng (hiPSC) có khả năng biệt hóa thành nhiều loại tế bào chuyên hóa khác nhau nhờ các tín hiệu môi trường điều hòa sự biểu hiện của các nhóm gene khác nhau.",
+       "n": 18
+      },
+      {
+       "t": "tf",
+       "s": "Một chủng E. Coli mang đột biến ở gene lacI làm protein ức chế được tạo ra nhưng không còn khả năng gắn vào vùng O. Vùng P, O và các gene lacZ, lacY, lacA đều bình thường. Mỗi nhận định sau là Đúng hay Sai?",
+       "lv": 1,
+       "k": "lt",
+       "st": [
+        [
+         "Protein ức chế vẫn được tổng hợp từ gene lacI.",
+         1,
+         "Đột biến chỉ làm thay đổi cấu trúc vùng liên kết của protein ức chế chứ không làm mất khả năng phiên mã, dịch mã của gene lacI nên protein ức chế vẫn được tạo ra."
+        ],
+        [
+         "Khi không có lactose, các gene cấu trúc vẫn có thể được phiên mã.",
+         1,
+         "Do protein ức chế bị đột biến không thể bám vào vùng O nên enzyme RNA polymerase vẫn liên kết được với vùng P để phiên mã cụm gene cấu trúc ngay cả khi không có lactose."
+        ],
+        [
+         "Đột biến này làm RNA polymerase mất khả năng liên kết với vùng P.",
+         0,
+         "Vùng khởi động P của operon Lac hoàn toàn bình thường nên enzyme RNA polymerase vẫn nhận biết và liên kết bình thường với vùng P."
+        ],
+        [
+         "Biểu hiện các gene cấu trúc trở nên kém phụ thuộc vào sự có mặt của lactose.",
+         1,
+         "Vì protein ức chế không gắn được vào vùng O bất kể có lactose hay không nên các gene cấu trúc luôn được phiên mã, không còn phụ thuộc vào sự điều hòa của lactose."
+        ]
+       ],
+       "n": 19
+      },
+      {
+       "t": "tf",
+       "s": "Vi khuẩn E. Coli có ba loại enzyme tham gia chuyển hóa đường lactose, được mã hóa bởi ba gene khác nhau là lacZ, lacY và lacA. Khi Jacob và Monod nuôi cấy vi khuẩn E. Coli trong các môi trường khác nhau và theo dõi số lượng enzyme trong tế bào:<br>- Khi môi trường không có lactose, mỗi tế bào vi khuẩn E. Coli chỉ có một vài phân tử enzyme.<br>- Khi lactose được bổ sung vào môi trường nuôi cấy (không chứa glucose), tốc độ tổng hợp cả ba loại enzyme đều tăng lên khoảng 1000 lần trong vòng 2-3 phút.<br>Mỗi nhận định sau Đúng hay Sai về thí nghiệm này?",
+       "lv": 1,
+       "k": "lt",
+       "st": [
+        [
+         "Lactose đóng vai trò là tín hiệu từ môi trường gây nên biểu hiện đồng thời của cả ba gene lacZ, lacY và lacA.",
+         1,
+         "Khi bổ sung lactose vào môi trường, tốc độ tổng hợp cả ba enzyme do ba gene lacZ, lacY, lacA mã hóa đều tăng đồng loạt khoảng 1000 lần."
+        ],
+        [
+         "Ba gene lacZ, lacY và lacA thuộc cùng một đơn vị phiên mã và có chung cơ chế điều hòa phiên mã.",
+         1,
+         "Cả ba gene cấu trúc nằm liền kề nhau dưới sự kiểm soát chung của một vùng khởi động P và một vùng vận hành O nên được phiên mã đồng thời."
+        ],
+        [
+         "Khi có lactose, sự bất hoạt protein ức chế tạo điều kiện để RNA polymerase phiên mã các gene lacZ, lacY và lacA mạnh hơn.",
+         1,
+         "Lactose (dưới dạng đồng phân allolactose) gắn vào protein ức chế làm bất hoạt nó, giải phóng vùng O giúp RNA polymerase phiên mã mạnh cụm gene cấu trúc."
+        ],
+        [
+         "Lactose đóng vai trò là tín hiệu từ môi trường gây ức chế biểu hiện của cả ba gene lacZ, lacY và lacA.",
+         0,
+         "Lactose là chất cảm ứng kích thích tăng mạnh biểu hiện của cụm gene cấu trúc chứ không gây ức chế."
+        ]
+       ],
+       "n": 20
+      },
+      {
+       "t": "tf",
+       "s": "Một chủng E. Coli có vùng P của operon Lac bị đột biến làm RNA polymerase không thể liên kết, trong khi gene lacI và các cấu trúc khác đều bình thường. Mỗi phát biểu sau là Đúng hay Sai?",
+       "lv": 1,
+       "k": "lt",
+       "st": [
+        [
+         "Protein ức chế vẫn có thể được tổng hợp.",
+         1,
+         "Gene điều hòa lacI có vùng khởi động riêng và hoạt động độc lập, không bị ảnh hưởng bởi đột biến tại vùng P của operon Lac."
+        ],
+        [
+         "Khi có lactose, protein ức chế có thể bị bất hoạt.",
+         1,
+         "Cấu trúc của gene lacI và phân tử protein ức chế vẫn bình thường nên khi môi trường có lactose, lactose vẫn gắn và làm bất hoạt protein ức chế."
+        ],
+        [
+         "Lactose có mặt sẽ khôi phục hoàn toàn quá trình phiên mã các gene cấu trúc.",
+         0,
+         "Dù có lactose làm bất hoạt protein ức chế, RNA polymerase vẫn không thể bám vào vùng P bị đột biến nên các gene cấu trúc không được phiên mã."
+        ],
+        [
+         "Các gene lacZ, lacY và lacA hầu như không được phiên mã do RNA polymerase không thể khởi đầu tại P.",
+         1,
+         "Vùng khởi động P là nơi enzyme RNA polymerase bám vào để khởi đầu phiên mã; khi vùng P mất khả năng liên kết thì quá trình phiên mã cụm gene cấu trúc không thể diễn ra."
+        ]
+       ],
+       "n": 21
+      },
+      {
+       "t": "tf",
+       "s": "Tế bào cơ và tế bào thần kinh của cùng một cơ thể được lấy để phân tích. Hai loại tế bào có hệ gene về cơ bản giống nhau nhưng thành phần protein biểu hiện khác nhau rõ rệt. Mỗi phát biểu sau là Đúng hay Sai?",
+       "lv": 1,
+       "k": "lt",
+       "st": [
+        [
+         "Hai loại tế bào có thể biểu hiện các nhóm gene khác nhau.",
+         1,
+         "Ở từng loại tế bào chuyên hóa, chỉ một số nhóm gene đặc thù được hoạt hóa phiên mã và dịch mã trong khi các gene khác bị bất hoạt."
+        ],
+        [
+         "Sự khác biệt biểu hiện gene góp phần nên chức năng chuyên hóa của từng loại tế bào.",
+         1,
+         "Biểu hiện các nhóm gene khác nhau tạo ra hệ protein đặc trưng quy định cấu trúc và chức năng chuyên hóa của tế bào cơ và tế bào thần kinh."
+        ],
+        [
+         "Mỗi loại tế bào chỉ chứa những gene cần thiết cho chức năng của nó.",
+         0,
+         "Hầu hết các tế bào sinh dưỡng trong cùng một cơ thể đều mang bộ gene giống hệt nhau (toàn bộ hệ gene của loài) chứ không loại bỏ các gene không dùng đến."
+        ],
+        [
+         "Điều hòa biểu hiện gene là một cơ sở của quá trình biệt hóa tế bào.",
+         1,
+         "Quá trình biệt hóa từ tế bào gốc thành các loại tế bào chuyên hóa dựa trên sự đóng/mở và điều hòa mức độ biểu hiện của các gene khác nhau."
+        ]
+       ],
+       "n": 22
+      },
+      {
+       "t": "sa",
+       "s": "Operon Lac ở vi khuẩn E. Coli có cấu trúc gồm mấy thành phần?",
+       "k": "lt",
+       "a": "0003",
+       "e": "Cấu trúc của operon Lac gồm 3 thành phần là vùng khởi động (P), vùng vận hành (O) và cụm gene cấu trúc (lacZ, lacY, lacA).",
+       "n": 23
+      },
+      {
+       "t": "sa",
+       "s": "Cho các vùng trình tự nucleotide trong hệ thống lactose ở vi khuẩn E. Coli: gene lacI, gene lacZ, gene lacY, gene lacA và vùng O. Có bao nhiêu vùng trình tự nucleotide không thuộc operon Lac?",
+       "lv": 1,
+       "k": "lt",
+       "a": "0001",
+       "e": "Trong 5 trình tự đã cho, chỉ có 1 trình tự không thuộc operon Lac là gene điều hòa lacI (các trình tự còn lại gồm vùng O và cụm gene cấu trúc lacZ, lacY, lacA đều thuộc operon Lac).",
+       "n": 24
+      },
+      {
+       "t": "sa",
+       "s": "Trong một tế bào, RNA polymerase khởi đầu phiên mã operon Lac 12 lần và mỗi lần đều phiên mã hoàn chỉnh cụm lacZ–lacY–lacA. Có bao nhiêu phân tử RNA chứa trình tự của gene lacY được tạo ra?",
+       "lv": 1,
+       "k": "tt",
+       "a": "0012",
+       "e": "Khi operon Lac phiên mã hoàn chỉnh, cả ba gene lacZ, lacY, lacA được phiên mã chung thành một phân tử mRNA polycistronic duy nhất trong mỗi lần, nên 12 lần phiên mã tạo ra 12 phân tử mRNA chứa trình tự của gene lacY.",
+       "n": 25
+      },
+      {
+       "t": "sa",
+       "s": "Một thí nghiệm phân tích 6 gene ở hai loại tế bào của cùng một cơ thể. Có 2 gene biểu hiện ở cả hai loại tế bào, 3 gene chỉ biểu hiện ở tế bào thứ nhất và 1 gene chỉ biểu hiện ở tế bào thứ hai. Có bao nhiêu gene có kiểu biểu hiện khác nhau giữa hai loại tế bào?",
+       "lv": 1,
+       "k": "tt",
+       "a": "0004",
+       "e": "Số gene có kiểu biểu hiện khác nhau giữa hai loại tế bào gồm 3 gene chỉ biểu hiện ở tế bào thứ nhất và 1 gene chỉ biểu hiện ở tế bào thứ hai, tổng cộng là 3 + 1 = 4 gene.",
+       "n": 26
+      },
+      {
+       "t": "sa",
+       "s": "Cho các sự kiện:<br>(1) Lactose xuất hiện trong môi trường.<br>(2) Protein ức chế bị bất hoạt.<br>(3) Protein ức chế không còn gắn với vùng O.<br>(4) RNA polymerase phiên mã các gene cấu trúc.<br>Có bao nhiêu sự kiện nằm trong chuỗi dẫn đến tăng biểu hiện operon Lac khi có lactose?",
+       "lv": 1,
+       "k": "lt",
+       "a": "0004",
+       "e": "Cả 4 sự kiện đều nằm theo đúng trình tự cơ chế cảm ứng operon Lac khi môi trường có lactose: (1) → (2) → (3) → (4).",
+       "n": 27
+      },
+      {
+       "t": "sa",
+       "s": "Có ba chủng vi khuẩn:<br>- Chủng I: gene lacI mất chức năng.<br>- Chủng II: vùng O không gắn được protein ức chế.<br>- Chủng III: vùng P không gắn được RNA polymerase.<br>Có bao nhiêu chủng có khả năng phiên mã các gene cấu trúc ngay khi môi trường không có lactose, giả sử các yếu tố khác bình thường?",
+       "lv": 1,
+       "k": "lt",
+       "a": "0002",
+       "e": "Có 2 chủng phiên mã được các gene cấu trúc khi không có lactose là chủng I (không tạo được protein ức chế có chức năng) và chủng II (protein ức chế không bám được vào vùng O); chủng III không phiên mã được do RNA polymerase không bám được vào vùng P.",
+       "n": 28
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
