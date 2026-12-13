@@ -1,0 +1,505 @@
+{
+ "id": "sinh-bai-11-lien-ket-gene-va-hoan-vi-gene",
+ "subject": "Sinh học",
+ "name": "Bài 11: Liên kết gene và hoán vị gene",
+ "chapters": [
+  {
+   "name": "Chung",
+   "lessons": [
+    {
+     "id": "bai-11-lien-ket-gene-va-hoan-vi-gene",
+     "name": "Bài 11: Liên kết gene và hoán vị gene",
+     "qs": [
+      {
+       "t": "mc",
+       "s": "Ở một loài ruồi, gene A/a quy định màu thân và gene B/b quy định dạng cánh. Cho một cá thể dị hợp về hai cặp gene lai phân tích, thu được kết quả:<br>[table: Kết quả phép lai phân tích cá thể dị hợp hai cặp gene ở ruồi ;; Kiểu hình đời con | Số cá thể ;; Thân xám, cánh dài | 412 ;; Thân đen, cánh cụt | 405 ;; Thân xám, cánh cụt | 91 ;; Thân đen, cánh dài | 92]<br>Từ kết quả trên, nhận định nào sau đây phù hợp nhất?",
+       "lv": 1,
+       "k": "tt",
+       "o": [
+        "Hai gene phân li độc lập vì đời con có bốn kiểu hình.",
+        "Hai gene có khả năng nằm trên cùng một NST vì các kiểu hình giống bố mẹ xuất hiện nhiều hơn các kiểu hình tái tổ hợp.",
+        "Hai gene nằm trên hai NST giới tính khác nhau.",
+        "Mỗi tính trạng do nhiều gene cùng quy định."
+       ],
+       "a": 1,
+       "e": "Hai kiểu hình giống bố mẹ (thân xám, cánh dài và thân đen, cánh cụt) chiếm tỉ lệ lớn hơn nhiều so với hai kiểu hình tái tổ hợp (91 và 92), chứng tỏ hai gene liên kết không hoàn toàn trên cùng một NST.",
+       "n": 1
+      },
+      {
+       "t": "mc",
+       "s": "Khi lập bản đồ gene ở một loài thực vật, các nhà nghiên cứu xác định được vị trí của một số gene như sau:<br>- Gene A, B và D cùng nằm trên NST số 2.<br>- Gene E và F cùng nằm trên NST số 5.<br>- Gene G nằm trên NST số 7.<br>Dựa vào thông tin trên, nhận định nào sau đây đúng về nhóm gene liên kết?",
+       "k": "lt",
+       "o": [
+        "A, B, D, E và F thuộc cùng một nhóm gene liên kết vì đều nằm trong cùng một bộ NST.",
+        "A, B và D thuộc một nhóm gene liên kết; E và F thuộc một nhóm gene liên kết khác.",
+        "Chỉ những gene allele mới được xếp vào cùng một nhóm gene liên kết.",
+        "Mọi gene trên cùng một NST luôn được di truyền cùng nhau trong mọi trường hợp."
+       ],
+       "a": 1,
+       "e": "Các gene không allele cùng nằm trên một NST tạo thành một nhóm gene liên kết, do đó A, B, D thuộc nhóm liên kết trên NST số 2 còn E, F thuộc nhóm liên kết trên NST số 5.",
+       "n": 2
+      },
+      {
+       "t": "mc",
+       "s": "Với 2 cặp gene không allele cùng nằm trên 1 cặp NST tương đồng, thì cách viết kiểu gene nào dưới đây là không đúng?",
+       "k": "lt",
+       "o": [
+        "AB/ab.",
+        "Ab/Ab.",
+        "Aa/bb.",
+        "Ab/ab."
+       ],
+       "a": 2,
+       "e": "Mỗi chiếc NST trong cặp tương đồng mang một allele của mỗi locus (A hoặc a và B hoặc b), nên cách viết Aa/bb đặt hai allele của cùng một gene trên cùng một NST là sai.",
+       "n": 3
+      },
+      {
+       "t": "mc",
+       "s": "Cơ sở tế bào học của hiện tượng hoán vị gene là sự",
+       "k": "lt",
+       "o": [
+        "trao đổi chéo giữa 2 chromatid trong cặp NST tương đồng ở kì đầu giảm phân I.",
+        "trao đổi đoạn tương ứng giữa 2 chromatid cùng nguồn gốc ở kì đầu của giảm phân I.",
+        "tiếp hợp giữa các NST tương đồng tại kì đầu của giảm phân I.",
+        "tiếp hợp giữa 2 chromatid cùng nguồn gốc ở kì đầu của giảm phân I."
+       ],
+       "a": 0,
+       "e": "Hoán vị gene xảy ra do sự trao đổi chéo các đoạn tương ứng giữa hai chromatid khác nguồn gốc trong cặp NST kép tương đồng ở kì đầu giảm phân I.",
+       "n": 4
+      },
+      {
+       "t": "mc",
+       "s": "Lúa nước có bộ NST 2n = 24. Theo lí thuyết, số nhóm gene liên kết của loài này là",
+       "k": "tt",
+       "o": [
+        "8.",
+        "12.",
+        "24.",
+        "6."
+       ],
+       "a": 1,
+       "e": "Số nhóm gene liên kết ở mỗi loài bằng số NST đơn bội của loài đó: n = 24 / 2 = 12.",
+       "n": 5
+      },
+      {
+       "t": "mc",
+       "s": "Quá trình giảm phân ở cơ thể có kiểu gene Ab/aB đã xảy ra hoán vị gene. Theo lí thuyết, số loại giao tử tối đa được tạo ra là",
+       "k": "tt",
+       "o": [
+        "1.",
+        "2.",
+        "3.",
+        "4."
+       ],
+       "a": 3,
+       "e": "Cơ thể dị hợp 2 cặp gene cùng nằm trên một cặp NST (Ab/aB) khi xảy ra hoán vị gene sẽ tạo tối đa 4 loại giao tử là Ab, aB, AB và ab.",
+       "n": 6
+      },
+      {
+       "t": "mc",
+       "s": "Cơ thể có kiểu gene BV/bv khi giảm phân có thể tạo ra tối đa bao nhiêu loại giao tử? Biết các gene liên kết hoàn toàn với nhau.",
+       "k": "tt",
+       "o": [
+        "1.",
+        "2.",
+        "3.",
+        "4."
+       ],
+       "a": 1,
+       "e": "Khi hai gene liên kết hoàn toàn với nhau, cơ thể có kiểu gene BV/bv giảm phân tạo ra tối đa 2 loại giao tử là BV và bv.",
+       "n": 7
+      },
+      {
+       "t": "mc",
+       "s": "Khi lập bản đồ di truyền ở một loài thực vật, người ta xác định được tần số hoán vị giữa ba gene A, B và D như sau:<br>[table: Tần số hoán vị giữa ba gene A, B và D ;; Cặp gene | Tần số hoán vị ;; A - B | 8% ;; B - D | 12% ;; A - D | 20%]<br>Cách sắp xếp nào sau đây phù hợp nhất với vị trí tương đối của ba gene trên NST?",
+       "lv": 1,
+       "k": "tt",
+       "o": [
+        "A – B – D.",
+        "B – A – D.",
+        "A – D – B.",
+        "Ba gene nằm trên ba NST khác nhau."
+       ],
+       "a": 0,
+       "e": "Vì khoảng cách A – B (8%) + B – D (12%) = A – D (20%) nên gene B nằm giữa hai gene A và D theo trật tự A – B – D.",
+       "n": 8
+      },
+      {
+       "t": "mc",
+       "s": "Quá trình giảm phân ở cơ thể có kiểu gene AB/ab đã xảy ra hoán vị gene. Theo lí thuyết, 2 loại giao tử mang gene hoán vị là:",
+       "k": "lt",
+       "o": [
+        "AB và ab.",
+        "AB và aB.",
+        "Ab và aB.",
+        "Ab và ab."
+       ],
+       "a": 2,
+       "e": "Ở cơ thể có kiểu gene AB/ab, hai giao tử liên kết là AB, ab và hai giao tử hoán vị là Ab, aB.",
+       "n": 9
+      },
+      {
+       "t": "mc",
+       "s": "Ở ruồi giấm, allele A quy định thân xám là trội hoàn toàn so với allele a quy định thân đen; allele B quy định cánh dài là trội hoàn toàn so với allele b quy định cánh cụt. Kiểu gene nào sau đây quy định kiểu hình thân xám, cánh cụt?",
+       "k": "lt",
+       "o": [
+        "AB/AB.",
+        "aB/aB.",
+        "Ab/Ab.",
+        "ab/ab."
+       ],
+       "a": 2,
+       "e": "Kiểu hình thân xám (A-) và cánh cụt (bb) tương ứng với kiểu gene đồng hợp Ab/Ab.",
+       "n": 10
+      },
+      {
+       "t": "mc",
+       "s": "Việc lập bản đồ gene dựa trên kết quả nào sau đây?",
+       "k": "lt",
+       "o": [
+        "Đột biến chuyển đoạn để suy ra vị trí của các gene liên kết.",
+        "Tần số hoán vị gene để suy ra khoảng cách tương đối của các gene trên NST.",
+        "Tỉ lệ phân li kiểu hình ở F<sub>2</sub>.",
+        "Phân li ngẫu nhiên và tổ hợp tự do của các gene trong giảm phân."
+       ],
+       "a": 1,
+       "e": "Bản đồ di truyền được xây dựng dựa trên tần số hoán vị gene (1% hoán vị tương ứng 1 đơn vị bản đồ cM) để xác định vị trí tương đối của các gene trên NST.",
+       "n": 11
+      },
+      {
+       "t": "mc",
+       "s": "Trong một chương trình chọn giống lúa, hai gene A quy định khả năng kháng bệnh và B quy định chất lượng hạt tốt nằm gần nhau trên cùng một NST. Qua nhiều thế hệ lai, các nhà chọn giống nhận thấy hai tính trạng có lợi này thường được truyền cùng nhau cho đời con nhiều hơn so với khi hai gene nằm trên các NST khác nhau. Hiện tượng trên được giải thích phù hợp nhất như thế nào?",
+       "k": "lt",
+       "o": [
+        "Hai gene nằm trên cùng một NST nên có xu hướng di truyền cùng nhau qua các thế hệ.",
+        "Hai gene là các allele khác nhau của cùng một gene nên luôn phân li cùng nhau.",
+        "Hai gene cùng quy định một tính trạng nên bắt buộc được truyền cùng nhau.",
+        "Hai gene nằm trên hai NST khác nhau nhưng luôn phân li về cùng một giao tử."
+       ],
+       "a": 0,
+       "e": "Các gene nằm gần nhau trên cùng một NST tạo thành nhóm gene liên kết nên có xu hướng di truyền cùng nhau.",
+       "n": 12
+      },
+      {
+       "t": "mc",
+       "s": "Khi cho lai 2 cơ thể bố mẹ thuần chủng khác nhau bởi 2 cặp tính trạng tương phản, F<sub>1</sub> đồng tính biểu hiện tính trạng của một bên bố hoặc mẹ, tiếp tục cho F<sub>1</sub> lai phân tích, nếu đời lai thu được tỉ lệ 1 : 1 thì hai tính trạng đó đã di truyền",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "tương tác gene.",
+        "liên kết hoàn toàn.",
+        "hoán vị gen.",
+        "phân li độc lập."
+       ],
+       "a": 1,
+       "e": "Cơ thể F<sub>1</sub> dị hợp tử hai cặp gene khi lai phân tích chỉ cho tỉ lệ kiểu hình 1 : 1 chứng tỏ F<sub>1</sub> chỉ tạo ra 2 loại giao tử liên kết, tức hai tính trạng di truyền liên kết hoàn toàn.",
+       "n": 13
+      },
+      {
+       "t": "mc",
+       "s": "Trong một nghiên cứu ở ngô, các nhà khoa học phân tích giao tử của các cây dị hợp từng cặp gene và thu được kết quả sau:<br>[table: Tỉ lệ giao tử kiểu liên kết và giao tử tái tổ hợp ở ngô ;; Cặp gene khảo sát | Giao tử kiểu liên kết | Giao tử tái tổ hợp ;; A - B | 92% | 8% ;; C - D | 76% | 24% ;; E - F | 58% | 42% ;; M - N | 50% | 50%]<br>Dựa vào dữ liệu trên, kết luận nào sau đây phù hợp nhất?",
+       "lv": 1,
+       "k": "tt",
+       "o": [
+        "Cặp A – B có mức độ liên kết chặt hơn cặp C – D.",
+        "Cặp E – F liên kết chặt hơn cặp A – B vì có nhiều giao tử tái tổ hợp hơn.",
+        "Tỉ lệ giao tử tái tổ hợp 50% chứng minh chắc chắn hai gene M và N nằm trên cùng một NST.",
+        "Tần số hoán vị gene càng lớn thì các gene càng có xu hướng di truyền cùng nhau."
+       ],
+       "a": 0,
+       "e": "Tần số giao tử tái tổ hợp của cặp A – B (8%) nhỏ hơn cặp C – D (24%) nên hai gene A và B nằm gần nhau và liên kết chặt hơn.",
+       "n": 14
+      },
+      {
+       "t": "mc",
+       "s": "Trong số các phát biểu về vấn đề hoán vị dưới đây, phát biểu nào không chính xác?",
+       "k": "lt",
+       "o": [
+        "Hoán vị gene làm tăng biến dị tổ hợp.",
+        "Ở tất cả các loài sinh vật, hoán vị gene chỉ xảy ra ở giới cái mà không xảy ra ở giới đực.",
+        "Tần số hoán vị gene phản ánh khoảng cách tương đối giữa các gene trên NST.",
+        "Tần số hoán vị gene không vượt quá 50%."
+       ],
+       "a": 1,
+       "e": "Ở đa số các loài sinh vật, hoán vị gene xảy ra ở cả giới đực và giới cái; chỉ một số ít loài (như ruồi giấm đực, tằm cái) mới không có hoán vị ở một giới.",
+       "n": 15
+      },
+      {
+       "t": "mc",
+       "s": "Sau khi lai ruồi giấm thuần chủng thân xám cánh dài với thân đen cánh cụt được F<sub>1</sub> thì Morgan đã thí nghiệm tiếp theo thế nào để phát hiện hoán vị gen?",
+       "k": "lt",
+       "o": [
+        "Lai phân tích ruồi cái F<sub>1</sub>.",
+        "Lai phân tích ruồi đực P.",
+        "Lai phân tích ruồi đực F<sub>1</sub>.",
+        "Lai phân tích ruồi cái P."
+       ],
+       "a": 0,
+       "e": "Ở ruồi giấm, hoán vị gene chỉ xảy ra ở giới cái nên Morgan đã cho ruồi cái F<sub>1</sub> lai phân tích với ruồi đực thân đen, cánh cụt để phát hiện hoán vị gene.",
+       "n": 16
+      },
+      {
+       "t": "mc",
+       "s": "Ở một loài thực vật, hai gene A/a và B/b cùng nằm trên một NST. Cho cây dị hợp AB/ab lai phân tích với cây ab/ab, thu được kết quả như sau:<br>[table: Kết quả phép lai phân tích cây dị hợp AB/ab ;; Kiểu gene đời con | AB/ab | ab/ab | Ab/ab | aB/ab ;; Số cá thể | 438 | 442 | 61 | 59]<br>Biết kiểu gene của đời con phản ánh trực tiếp loại giao tử do cây dị hợp tạo ra. Kết luận nào sau đây phù hợp nhất?",
+       "lv": 1,
+       "k": "tt",
+       "o": [
+        "Hai loại giao tử liên kết AB và ab được tạo ra với tỉ lệ cao hơn hai loại giao tử hoán vị Ab và aB.",
+        "Bốn loại giao tử được tạo ra với tỉ lệ bằng nhau.",
+        "Hai gene A và B phân li độc lập.",
+        "Giao tử hoán vị chiếm tỉ lệ lớn hơn giao tử liên kết."
+       ],
+       "a": 0,
+       "e": "Hai loại giao tử liên kết AB (438) và ab (442) chiếm tỉ lệ lớn hơn nhiều so với hai loại giao tử hoán vị Ab (61) và aB (59).",
+       "n": 17
+      },
+      {
+       "t": "mc",
+       "s": "Trong quá trình giảm phân, một tế bào sinh tinh ở cơ thể có kiểu gene AB/ab (đã xảy ra hoán vị giữa allele A và a). Cho biết không có đột biến xảy ra, tính theo lí thuyết, số loại giao tử và tỉ lệ từng loại giao tử được tạo ra từ quá trình giảm phân của tế bào trên là",
+       "lv": 1,
+       "k": "tt",
+       "o": [
+        "2 loại với tỉ lệ phụ thuộc vào tần số hoán vị gene.",
+        "4 loại với tỉ lệ phụ thuộc vào tần số hoán vị gene.",
+        "2 loại với tỉ lệ 1 : 1.",
+        "4 loại với tỉ lệ 1 : 1 : 1 : 1."
+       ],
+       "a": 3,
+       "e": "Một tế bào sinh tinh giảm phân có xảy ra hoán vị gene sẽ tạo ra 4 tinh trùng thuộc 4 loại giao tử khác nhau (AB, ab, Ab, aB) với tỉ lệ 1 : 1 : 1 : 1.",
+       "n": 18
+      },
+      {
+       "t": "mc",
+       "s": "Ở một loài thực vật, allele A quy định thân cao, allele a: thân thấp; allele B: quả đỏ, allele b: quả trắng. Biết các gene liên kết hoàn toàn với nhau, cho cây có kiểu gene Ab/aB giao phấn với cây có kiểu gene ab/ab thì tỉ lệ kiểu hình thu được ở F<sub>1</sub> là:",
+       "lv": 1,
+       "k": "tt",
+       "o": [
+        "1 cây thân cao, quả đỏ : 1 cây thân thấp, quả trắng.",
+        "3 cây thân cao, quả trắng : 1 cây thân thấp, quả đỏ.",
+        "1 cây thân cao, quả trắng : 1 cây thân thấp, quả đỏ.",
+        "9 cây thân cao, quả trắng : 7 cây thân thấp, quả đỏ."
+       ],
+       "a": 2,
+       "e": "Phép lai Ab/aB × ab/ab (liên kết hoàn toàn) cho đời F<sub>1</sub> gồm 1 Ab/ab (thân cao, quả trắng) : 1 aB/ab (thân thấp, quả đỏ).",
+       "n": 19
+      },
+      {
+       "t": "mc",
+       "s": "Một cơ thể dị hợp 2 cặp gen, khi giảm phân tạo giao tử BD = 5%, kiểu gene của cơ thể và tần số hoán vị gene là",
+       "lv": 1,
+       "k": "tt",
+       "o": [
+        "Bd/bD ; f = 10%.",
+        "Bd/bD ; f = 20%.",
+        "BD/bd ; f = 20%.",
+        "BD/bd ; f = 10%."
+       ],
+       "a": 0,
+       "e": "Vì tỉ lệ giao tử BD = 5% &lt; 25% nên BD là giao tử hoán vị; do đó kiểu gene của cơ thể là dị hợp chéo Bd/bD và tần số hoán vị f = 2 × 5% = 10%.",
+       "n": 20
+      },
+      {
+       "t": "tf",
+       "s": "Hình vẽ bên thể hiện một phần bản đồ di truyền NST số 2 của ruồi giấm. Hãy cho biết các nhận định sau là Đúng hay Sai?<br>[svg: &lt;svg viewBox=\"0 0 540 120\" width=\"540\" height=\"120\"&gt;&lt;rect x=\"30\" y=\"50\" width=\"480\" height=\"16\" rx=\"8\" fill=\"#e8eef5\" stroke=\"#333\"/&gt;&lt;line x1=\"40\" y1=\"45\" x2=\"40\" y2=\"71\" stroke=\"#333\" stroke-width=\"2\"/&gt;&lt;line x1=\"255\" y1=\"45\" x2=\"255\" y2=\"71\" stroke=\"#333\" stroke-width=\"2\"/&gt;&lt;line x1=\"295\" y1=\"45\" x2=\"295\" y2=\"71\" stroke=\"#333\" stroke-width=\"2\"/&gt;&lt;line x1=\"340\" y1=\"45\" x2=\"340\" y2=\"71\" stroke=\"#333\" stroke-width=\"2\"/&gt;&lt;line x1=\"500\" y1=\"45\" x2=\"500\" y2=\"71\" stroke=\"#333\" stroke-width=\"2\"/&gt;&lt;text x=\"40\" y=\"36\" text-anchor=\"middle\" font-size=\"11\"&gt;0&lt;/text&gt;&lt;text x=\"255\" y=\"36\" text-anchor=\"middle\" font-size=\"11\"&gt;48,5&lt;/text&gt;&lt;text x=\"295\" y=\"36\" text-anchor=\"middle\" font-size=\"11\"&gt;57,5&lt;/text&gt;&lt;text x=\"340\" y=\"36\" text-anchor=\"middle\" font-size=\"11\"&gt;67,0&lt;/text&gt;&lt;text x=\"500\" y=\"36\" text-anchor=\"middle\" font-size=\"11\"&gt;104,5&lt;/text&gt;&lt;text x=\"40\" y=\"18\" text-anchor=\"middle\" font-size=\"11\"&gt;Anten ngắn&lt;/text&gt;&lt;text x=\"255\" y=\"18\" text-anchor=\"middle\" font-size=\"11\"&gt;Thân đen&lt;/text&gt;&lt;text x=\"295\" y=\"18\" text-anchor=\"middle\" font-size=\"11\"&gt;Mắt gạch&lt;/text&gt;&lt;text x=\"340\" y=\"18\" text-anchor=\"middle\" font-size=\"11\"&gt;Cánh cụt&lt;/text&gt;&lt;text x=\"500\" y=\"18\" text-anchor=\"middle\" font-size=\"11\"&gt;Mắt nâu&lt;/text&gt;&lt;text x=\"40\" y=\"92\" text-anchor=\"middle\" font-size=\"11\"&gt;Anten dài&lt;/text&gt;&lt;text x=\"255\" y=\"92\" text-anchor=\"middle\" font-size=\"11\"&gt;Thân xám&lt;/text&gt;&lt;text x=\"295\" y=\"92\" text-anchor=\"middle\" font-size=\"11\"&gt;Mắt đỏ&lt;/text&gt;&lt;text x=\"340\" y=\"92\" text-anchor=\"middle\" font-size=\"11\"&gt;Cánh bình thường&lt;/text&gt;&lt;text x=\"500\" y=\"92\" text-anchor=\"middle\" font-size=\"11\"&gt;Mắt đỏ&lt;/text&gt;&lt;/svg&gt;]",
+       "lv": 1,
+       "k": "tt",
+       "st": [
+        [
+         "Tần số hoán vị gene giữa gene quy định màu sắc thân và kích thước cánh là 48,5%.",
+         0,
+         "Khoảng cách giữa gene màu sắc thân (48,5 cM) và gene kích thước cánh (67,0 cM) là 67,0 - 48,5 = 18,5 cM tương ứng tần số hoán vị 18,5%."
+        ],
+        [
+         "Tần số hoán vị gene giữa gene quy định anten và kích thước cánh là 67%.",
+         0,
+         "Khoảng cách bản đồ giữa hai gene này là 67 cM nhưng tần số hoán vị gene giữa hai gene bất kì không bao giờ vượt quá 50%."
+        ],
+        [
+         "Gene quy định màu sắc thân, màu sắc mắt thuộc cùng nhóm gene liên kết.",
+         1,
+         "Các gene này đều cùng nằm trên NST số 2 của ruồi giấm nên thuộc cùng một nhóm gene liên kết."
+        ],
+        [
+         "Dựa vào bản đồ di truyền có thể dự đoán trước kết quả các phép lai liên quan.",
+         1,
+         "Bản đồ di truyền cho biết vị trí tương đối và tần số hoán vị giữa các gene, giúp dự đoán tỉ lệ các loại giao tử và kiểu hình đời con."
+        ]
+       ],
+       "n": 21
+      },
+      {
+       "t": "tf",
+       "s": "Ở một loài thực vật, hai gene A/a và B/b cùng nằm trên một NST. Một cây dị hợp có kiểu gene AB/ab. Các nhà nghiên cứu sử dụng chỉ thị DNA để xác định trực tiếp kiểu gene của 1000 hạt phấn do cây này tạo ra, thu được kết quả:<br>[table: Số lượng các loại hạt phấn của cây dị hợp AB/ab ;; Loại hạt phấn | AB | ab | Ab | aB ;; Số lượng | 425 | 425 | 75 | 75]<br>Dựa vào dữ liệu trên, mỗi nhận định sau đây là Đúng hay Sai?",
+       "lv": 1,
+       "k": "tt",
+       "st": [
+        [
+         "AB và ab là hai loại giao tử liên kết, còn Ab và aB là hai loại giao tử hoán vị.",
+         1,
+         "Cây có kiểu gene AB/ab nên hai giao tử mang tổ hợp ban đầu là AB, ab (chiếm tỉ lệ lớn 85%) và hai giao tử hoán vị là Ab, aB (15%)."
+        ],
+        [
+         "Tần số hoán vị giữa hai gene A và B là 15%.",
+         1,
+         "Tần số hoán vị f = (75 + 75) / 1000 = 150 / 1000 = 15%."
+        ],
+        [
+         "Kết quả cho thấy các giao tử duy trì tổ hợp allele ban đầu được tạo ra nhiều hơn các giao tử tái tổ hợp.",
+         1,
+         "Tổng số giao tử liên kết là 850 hạt phấn, nhiều hơn hẳn 150 hạt phấn tái tổ hợp."
+        ],
+        [
+         "Có thể xác định tần số hoán vị gene từ dữ liệu kiểu gene của giao tử mà không nhất thiết phải thực hiện phép lai phân tích.",
+         1,
+         "Việc phân tích trực tiếp kiểu gene của số lượng lớn giao tử bằng chỉ thị phân tử DNA cho phép tính trực tiếp tần số hoán vị gene."
+        ]
+       ],
+       "n": 22
+      },
+      {
+       "t": "tf",
+       "s": "Trong chương trình chọn giống ngô, hai gene R/r và S/s nằm trên cùng một NST. Các nhà giống theo dõi sự di truyền của hai gene này bằng chỉ thị DNA. Một cây dị hợp được lai tích, sau đó cây con của ba lô thí nghiệm độc lập được kiểm tra. Kết quả như sau:<br>[table: Kết quả theo dõi sự di truyền của hai gene R/r và S/s ở ba lô thí nghiệm ;; Lô thí nghiệm | Tổng số cây con | Cây giữ tổ hợp allele giống cây bố mẹ | Cây có tổ hợp allele tái tổ hợp ;; I | 250 | 212 | 38 ;; II | 250 | 208 | 42 ;; III | 250 | 210 | 40]<br>Biết các lô được thực hiện trong cùng điều kiện và không xảy ra đột biến. Mỗi nhận định sau đây là Đúng hay Sai?",
+       "lv": 1,
+       "k": "tt",
+       "st": [
+        [
+         "Ở cả ba lô, nhóm cây giữ tổ hợp allele của bố mẹ chiếm ưu thế, phù hợp với hiện tượng liên kết gene.",
+         1,
+         "Ở cả ba lô, tỉ lệ cây mang tổ hợp allele giống bố mẹ đều lớn hơn 83%, chứng tỏ hai gene R và S liên kết trên cùng một NST."
+        ],
+        [
+         "Tính trên toàn bộ 750 cây con, tần số tái tổ hợp giữa hai gene R và S là 16%.",
+         1,
+         "Tổng số cây tái tổ hợp trên cả 3 lô là 38 + 42 + 40 = 120 cây, nên tần số hoán vị f = 120 / 750 = 16%."
+        ],
+        [
+         "Kết quả thí nghiệm cho thấy hai gene R và S có xu hướng di truyền cùng nhau nhiều hơn so với việc tạo ra các tổ hợp allele mới.",
+         1,
+         "Tỉ lệ giao tử liên kết đạt 84%, cao hơn nhiều so với tỉ lệ giao tử hoán vị 16%."
+        ],
+        [
+         "Có thể kết luận rằng 16% số tế bào giảm phân đã xảy ra trao đổi chéo giữa hai gene R và S.",
+         0,
+         "Vì mỗi tế bào giảm phân có trao đổi chéo chỉ tạo ra 50% giao tử hoán vị nên tỉ lệ tế bào xảy ra trao đổi chéo là 2 × 16% = 32%."
+        ]
+       ],
+       "n": 23
+      },
+      {
+       "t": "tf",
+       "s": "Ở một loài thực vật, cho cây thân cao, quả ngọt (P) tự thụ phấn, thu được F<sub>1</sub> gồm 4 loại kiểu hình, trong đó số cây thân thấp, quả chua chiếm 4%. Biết rằng mỗi gene quy định một tính trạng, các allele trội là hoàn toàn; không xảy ra đột biến nhưng xảy ra hoán vị gene ở cả quá trình phát sinh giao tử đực và giao tử cái với tần số bằng nhau. Theo lí thuyết, các nhận định sau là Đúng hay Sai?",
+       "lv": 2,
+       "k": "tt",
+       "st": [
+        [
+         "F<sub>1</sub> có 10 loại kiểu gene.",
+         1,
+         "Cây P dị hợp 2 cặp gene cùng nằm trên một cặp NST có hoán vị gene ở cả hai giới sẽ tạo ra đời F<sub>1</sub> có đầy đủ 10 loại kiểu gene."
+        ],
+        [
+         "Trong quá trình giảm phân của cây P đã xảy ra hoán vị gene với tần số 40%.",
+         1,
+         "Tỉ lệ kiểu hình đồng hợp lặn aabb = 4% = 0,04 nên mỗi bên P cho giao tử lặn ab = 0,2 &lt; 0,25, suy ra tần số hoán vị f = 2 × 0,2 = 40%."
+        ],
+        [
+         "Hai cặp gene đang xét cùng nằm trên một cặp NST.",
+         1,
+         "Vì tỉ lệ kiểu hình đồng hợp lặn aabb = 4% khác với 6,25% của phân li độc lập nên hai cặp gene cùng nằm trên một cặp NST."
+        ],
+        [
+         "Trong tổng số cây thân cao, quả chua ở F<sub>1</sub>, số cây có kiểu gene đồng hợp tử chiếm tỉ lệ 4/7.",
+         0,
+         "Tỉ lệ thân cao, quả chua (A-bb) là 0,25 - 0,04 = 0,21, trong đó kiểu gene đồng hợp AAbb = 0,3 × 0,3 = 0,09, chiếm tỉ lệ 0,09 / 0,21 = 3/7."
+        ]
+       ],
+       "n": 24
+      },
+      {
+       "t": "tf",
+       "s": "Ở ruồi giấm, gene B quy định thân xám trội hoàn toàn so với allele b quy định thân đen; gene V quy định cánh dài trội hoàn toàn so với allele v quy định cánh cụt. Hai cặp gene này cùng nằm trên một cặp NST thường và cách nhau 20cM. Lai hai cá thể ruồi giấm thuần chủng (P) thân xám, cánh dài với thân đen, cánh cụt thu được F<sub>1</sub>. Cho các ruồi giấm F<sub>1</sub> giao phối ngẫu nhiên với nhau. Hãy cho biết các nhận định sau là Đúng hay Sai?",
+       "lv": 2,
+       "k": "tt",
+       "st": [
+        [
+         "Ruồi giấm cái F<sub>1</sub> khi giảm phân tạo giao tử BV chiếm 40%.",
+         1,
+         "Ruồi giấm cái F<sub>1</sub> có kiểu gene BV/bv với tần số hoán vị f = 20% nên tạo giao tử liên kết BV = (1 - 0,2) / 2 = 40%."
+        ],
+        [
+         "Tỉ lệ ruồi thân xám, cánh cụt ở F<sub>2</sub> là 5%.",
+         1,
+         "Ruồi đực F<sub>1</sub> không có hoán vị tạo 0,5 BV : 0,5 bv, ruồi cái F<sub>1</sub> tạo 0,1 Bv nên tỉ lệ thân xám, cánh cụt (Bv/bv) ở F<sub>2</sub> là 0,5 × 0,1 = 0,05 = 5%."
+        ],
+        [
+         "Trong số ruồi thân xám, cánh dài, số ruồi có kiểu gene đồng hợp chiếm 20%.",
+         0,
+         "Tỉ lệ ruồi thân xám, cánh dài (B-V-) ở F<sub>2</sub> là 0,5 + 0,5 × 0,4 = 0,70, trong đó kiểu gene đồng hợp BV/BV chiếm 0,5 × 0,4 = 0,20, tương ứng tỉ lệ 0,20 / 0,70 = 2/7."
+        ],
+        [
+         "Khi lai phân tích ruồi cái F<sub>1</sub> và ruồi đực F<sub>1</sub> đều cho kết quả giống nhau.",
+         0,
+         "Lai phân tích ruồi cái F<sub>1</sub> cho 4 kiểu hình tỉ lệ 4 : 4 : 1 : 1, trong khi lai phân tích ruồi đực F<sub>1</sub> chỉ cho 2 kiểu hình tỉ lệ 1 : 1."
+        ]
+       ],
+       "n": 25
+      },
+      {
+       "t": "sa",
+       "s": "Ở một ruồi giấm cái có kiểu gene BV/bv, khi theo dõi 2000 tế bào sinh trứng trong điều kiện thí nghiệm, người ta phát hiện 360 tế bào có xảy ra hoán vị gene giữa V và v. Như vậy khoảng cách giữa B và V là bao nhiêu centiMorgan?",
+       "lv": 1,
+       "k": "tt",
+       "a": "0009",
+       "e": "Tần số hoán vị gene bằng một nửa tỉ lệ tế bào sinh trứng có xảy ra trao đổi chéo: f = 360 / (2 × 2000) = 0,09 = 9%, tương ứng khoảng cách 9 cM.",
+       "n": 26
+      },
+      {
+       "t": "sa",
+       "s": "Cơ thể có kiểu gene AB/ab DdEe khi giảm phân xảy ra hoán vị với tần số 20%. Giao tử AB DE chiếm tỉ lệ bao nhiêu?",
+       "lv": 1,
+       "k": "tt",
+       "a": "0,1",
+       "e": "Cơ thể AB/ab giảm phân với f = 20% tạo giao tử liên kết AB = (1 - 0,2) / 2 = 0,4; cặp DdEe tạo giao tử DE = 1/4 = 0,25, nên tỉ lệ giao tử AB DE là 0,4 × 0,25 = 0,1.",
+       "n": 27
+      },
+      {
+       "t": "sa",
+       "s": "Ở một loài thực vật, A: thân cao, a: thân thấp; B: quả đỏ, b: quả vàng. Cho cá thể AB/ab tự thụ phấn. Biết quá trình giảm phân hình thành hạt phấn và noãn đều xảy ra hoán vị gene với tần số 16%. Tỉ lệ kiểu hình cây thấp, quả vàng ở thế hệ sau là bao nhiêu?",
+       "lv": 1,
+       "k": "tt",
+       "a": "0,18",
+       "e": "Cơ thể AB/ab giảm phân với f = 16% tạo giao tử liên kết ab = (1 - 0,16) / 2 = 0,42; tỉ lệ cây thấp, quả vàng (ab/ab) là 0,42 × 0,42 = 0,1764, làm tròn hai chữ số thập phân được 0,18.",
+       "n": 28
+      },
+      {
+       "t": "sa",
+       "s": "Lai phân tích cây F<sub>1</sub> cao, vàng dị hợp 2 cặp gene, thế hệ con lai thu được: 175 cây cao, vàng : 175 cây thấp, trắng : 75 cây cao, trắng : 75 cây thấp, vàng. Tần số hoán vị gene trong phép lai trên là bao nhiêu?",
+       "lv": 1,
+       "k": "tt",
+       "a": "0,3",
+       "e": "Hai kiểu hình tái tổ hợp là cao, trắng (75) và thấp, vàng (75), nên tần số hoán vị gene f = (75 + 75) / (175 + 175 + 75 + 75) = 150 / 500 = 0,3.",
+       "n": 29
+      },
+      {
+       "t": "sa",
+       "s": "Trong một nghiên cứu lập bản đồ gene ở ngô, người ta phân tích 1 000 giao tử của một cây dị hợp về hai gene liên kết và thu được 860 giao tử mang tổ hợp allele giống bố mẹ, 140 giao tử mang tổ hợp allele tái tổ hợp. Theo lí thuyết, khoảng cách di truyền giữa hai gene đang xét là bao nhiêu cM?",
+       "lv": 1,
+       "k": "tt",
+       "a": "0014",
+       "e": "Tần số hoán vị gene f = 140 / 1000 = 0,14 = 14%, tương ứng khoảng cách di truyền giữa hai gene là 14 cM.",
+       "n": 30
+      },
+      {
+       "t": "sa",
+       "s": "Trong chương trình chọn giống, hai allele có lợi A và B nằm trên cùng một NST nhưng ở cây đang chọn chúng nằm trên hai NST tương đồng khác nhau, có kiểu sắp xếp là Ab/aB. Tần số hoán vị giữa hai gene A và B là 20%. Nhà chọn giống cần giao tử mang đồng thời hai allele có lợi AB để tạo tổ hợp mong muốn. Theo lí thuyết, trong 100 giao tử do cây trên tạo ra, có bao nhiêu giao tử mang tổ hợp AB?",
+       "lv": 1,
+       "k": "tt",
+       "a": "0010",
+       "e": "Ở cơ thể có kiểu gene Ab/aB, giao tử AB là giao tử hoán vị chiếm tỉ lệ f / 2 = 20% / 2 = 10%, nên trong 100 giao tử có 100 × 10% = 10 giao tử AB.",
+       "n": 31
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
