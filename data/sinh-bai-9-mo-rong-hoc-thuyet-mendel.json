@@ -1,0 +1,453 @@
+{
+ "id": "sinh-bai-9-mo-rong-hoc-thuyet-mendel",
+ "subject": "Sinh học",
+ "name": "Bài 9: Mở rộng học thuyết Mendel",
+ "chapters": [
+  {
+   "name": "Chung",
+   "lessons": [
+    {
+     "id": "bai-9-mo-rong-hoc-thuyet-mendel",
+     "name": "Bài 9: Mở rộng học thuyết Mendel",
+     "qs": [
+      {
+       "t": "mc",
+       "s": "Ở một loài hoa, khi lai cây hoa đỏ thuần chủng với cây hoa trắng thuần chủng, F<sub>1</sub> thu được 100% cây hoa hồng. Cho F<sub>1</sub> tự thụ phấn, F<sub>2</sub> xuất hiện cả hoa đỏ, hoa hồng và hoa trắng. Kết quả trên phù hợp nhất với hiện tượng",
+       "k": "lt",
+       "o": [
+        "trội hoàn toàn.",
+        "trội không hoàn toàn.",
+        "đồng trội.",
+        "tương tác gene."
+       ],
+       "a": 1,
+       "e": "Lai hai dòng thuần chủng hoa đỏ và hoa trắng thu được F<sub>1</sub> biểu hiện tính trạng trung gian (hoa hồng) và F<sub>2</sub> phân li 3 kiểu hình nên đây là hiện tượng trội không hoàn toàn.",
+       "n": 1
+      },
+      {
+       "t": "mc",
+       "s": "Ở một loài thực vật, màu hoa do hai gene A/a và B/b cùng tham gia một con đường tạo sắc tố. Cây chỉ có hoa tím khi kiểu gene có mặt đồng thời allele trội ở cả hai locus (A-B-), các kiểu gene còn lại đều cho hoa trắng. Kết quả trên cho thấy",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "một gene có nhiều allele.",
+        "nhiều gene không allele cùng chi phối một tính trạng.",
+        "một gene đồng thời chi phối nhiều tính trạng.",
+        "mỗi gene quy định hoàn toàn độc lập một tính trạng."
+       ],
+       "a": 1,
+       "e": "Hai gene không allele (A/a và B/b) cùng tương tác với nhau để quy định một tính trạng màu hoa.",
+       "n": 2
+      },
+      {
+       "t": "mc",
+       "s": "Ở người, hệ nhóm máu ABO do một gene có ba allele I<sup>A</sup>, I<sup>B</sup> và i tồn tại trong quần thể. Mỗi người bình thường chỉ mang tối đa hai allele của gene này. Hiện tượng trên minh họa cho qui luật nào sau đây?",
+       "k": "lt",
+       "o": [
+        "Gene đa hiệu.",
+        "Tương tác gene.",
+        "Đa allele.",
+        "Liên kết gene."
+       ],
+       "a": 2,
+       "e": "Một gene có từ ba allele trở lên (I<sup>A</sup>, I<sup>B</sup>, i) tồn tại trong quần thể được gọi là hiện tượng đa allele.",
+       "n": 3
+      },
+      {
+       "t": "mc",
+       "s": "Ở một giống cây, cường độ màu hạt do ba cặp gene A/a, B/b và D/d phân li độc lập cùng quy định. Mỗi allele trội làm tăng thêm một mức sắc tố; các allele lặn không làm tăng sắc tố. Điều kiện môi trường như nhau. Cây có kiểu gene nào sau đây dự kiến tạo hạt có lượng sắc tố thấp nhất?",
+       "k": "tt",
+       "o": [
+        "AaBbDd.",
+        "AABbDd.",
+        "aaBbDd.",
+        "aabbdd."
+       ],
+       "a": 3,
+       "e": "Vì mỗi allele trội làm tăng một mức sắc tố nên kiểu gene đồng hợp lặn aabbdd không có allele trội nào sẽ tạo hạt có lượng sắc tố thấp nhất.",
+       "n": 4
+      },
+      {
+       "t": "mc",
+       "s": "Tính trạng số lượng thường bị chi phối bởi kiểu di truyền?",
+       "k": "lt",
+       "o": [
+        "Tương tác bổ sung.",
+        "Tương tác cộng gộp.",
+        "Tương tác trội lặn.",
+        "Tương tác át chế."
+       ],
+       "a": 1,
+       "e": "Các tính trạng số lượng (chiều cao, sản lượng sữa, khối lượng hạt...) thường do nhiều gene cùng quy định theo kiểu tương tác cộng gộp.",
+       "n": 5
+      },
+      {
+       "t": "mc",
+       "s": "Trong một chương trình chọn giống lúa, các nhà nghiên cứu nhận thấy khối lượng hạt chịu ảnh hưởng của nhiều gene. Mỗi allele có lợi ở các locus khác nhau đều làm khối lượng hạt tăng thêm một mức nhất định và tác động của chúng có thể cộng lại. Kiểu tương tác gene nào phù hợp nhất với hiện tượng trên?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Tương tác bổ sung.",
+        "Tương tác át chế.",
+        "Tương tác cộng gộp.",
+        "Trội không hoàn toàn."
+       ],
+       "a": 2,
+       "e": "Các allele có lợi thuộc các locus khác nhau cùng đóng góp một phần giá trị ngang nhau làm tăng mức độ biểu hiện của tính trạng là đặc trưng của tương tác cộng gộp.",
+       "n": 6
+      },
+      {
+       "t": "mc",
+       "s": "Ở người, allele Hb<sup>S</sup> của gene mã hóa chuỗi β-globin làm hồng cầu biến dạng, gây thiếu máu và ảnh hưởng đến nhiều cơ quan. Hiện tượng này thể hiện tính đa hiệu của gene như thế nào?",
+       "k": "lt",
+       "o": [
+        "Một gene có thể tồn tại dưới nhiều allele khác nhau trong quần thể.",
+        "Một gene có thể quy định trực tiếp nhiều loại protein khác nhau.",
+        "Sản phẩm của một gene có thể gây ảnh hưởng đến nhiều tính trạng của cơ thể.",
+        "Nhiều gene khác nhau cùng tham gia quy định một tính trạng."
+       ],
+       "a": 2,
+       "e": "Tính đa hiệu của gene là hiện tượng sản phẩm của một gene (chuỗi β-globin biến đổi) đồng thời tác động đến sự biểu hiện của nhiều tính trạng khác nhau trên cơ thể.",
+       "n": 7
+      },
+      {
+       "t": "mc",
+       "s": "Ở một loài thực vật, khi gene X bị mất chức năng, các cây đột biến đồng thời có thân thấp hơn, ra hoa muộn hơn và khối lượng hạt giảm so với cây bình thường. Các điều kiện môi trường của hai nhóm cây giống nhau. Kết quả trên là bằng chứng phù hợp nhất cho hiện tượng nào?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Đa allele.",
+        "Gene đa hiệu.",
+        "Tương tác cộng gộp.",
+        "Trội không hoàn toàn."
+       ],
+       "a": 1,
+       "e": "Sự biến đổi của một gene X duy nhất dẫn đến sự thay đổi đồng loạt nhiều tính trạng (chiều cao thân, thời gian ra hoa, khối lượng hạt) là biểu hiện của gene đa hiệu.",
+       "n": 8
+      },
+      {
+       "t": "mc",
+       "s": "Ở một giống lúa mì, màu sắc hạt do nhiều cặp gene phân li độc lập cùng tác động theo kiểu cộng gộp. Mỗi allele trội làm tăng thêm một lượng sắc tố như nhau. Khi số cặp gene cùng tham gia quy định màu hạt tăng lên, đặc điểm phân bố kiểu hình ở đời con có xu hướng thay đổi như thế nào?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Số mức kiểu hình tăng và sự khác biệt giữa các mức kiểu hình liền kề giảm.",
+        "Số mức kiểu hình giảm và mỗi kiểu gene tạo ra một kiểu hình hoàn toàn khác biệt.",
+        "Chỉ còn hai kiểu hình tương ứng với hai kiểu hình của bố và mẹ.",
+        "Các cá thể có cùng kiểu gene luôn tạo ra những kiểu hình rất khác nhau."
+       ],
+       "a": 0,
+       "e": "Khi số lượng cặp gene cộng gộp tăng lên, số tổ hợp allele trội tăng tạo ra nhiều mức kiểu hình hơn và khoảng cách giữa các mức liền kề thu hẹp dần, tạo thành phổ biến dị liên tục.",
+       "n": 9
+      },
+      {
+       "t": "mc",
+       "s": "Ở một loài thực vật, cường độ màu hạt do hai gene A/a và B/b phân li độc lập quy định theo kiểu cộng gộp. Mỗi allele trội A hoặc B làm tăng thêm một mức sắc tố và các allele trội có tác động như nhau. Cho cây AaBb tự thụ phấn. Theo lí thuyết, tỉ lệ các nhóm cây con được phân loại theo số allele trội trong kiểu gene là bao nhiêu?",
+       "lv": 1,
+       "k": "tt",
+       "o": [
+        "9 : 3 : 3 : 1.",
+        "1 : 4 : 6 : 4 : 1.",
+        "9 : 6 : 1.",
+        "15 : 1."
+       ],
+       "a": 1,
+       "e": "Phép lai AaBb × AaBb tạo ra 16 tổ hợp giao tử với số lượng allele trội phân bố theo hệ số nhị thức: 1 (4 trội) : 4 (3 trội) : 6 (2 trội) : 4 (1 trội) : 1 (0 trội).",
+       "n": 10
+      },
+      {
+       "t": "mc",
+       "s": "Ở một loài hoa, khi lai hai dòng thuần chủng hoa đỏ × hoa trắng, F<sub>1</sub> thu được 100% cây hoa hồng. Cho các cây F<sub>1</sub> tự thụ phấn, thu được F<sub>2</sub>:<br>[table: Kết quả phân li kiểu hình ở thế hệ F2 ;; Kiểu hình | Hoa đỏ | Hoa hồng | Hoa trắng ;; Số cây | 51 | 98 | 49]<br>Nhận định nào sau đây không phù hợp với kết quả thí nghiệm?",
+       "lv": 1,
+       "k": "tt",
+       "o": [
+        "Kiểu hình hoa hồng ở F<sub>1</sub> cho thấy allele quy định hoa đỏ không trội hoàn toàn so với allele quy định hoa trắng.",
+        "Tỉ lệ kiểu hình ở F<sub>2</sub> xấp xỉ 1 : 2 : 1, phù hợp với quy luật phân li trong trường hợp trội không hoàn toàn.",
+        "Cây hoa hồng có kiểu gene dị hợp và biểu hiện kiểu hình trung gian giữa hai dạng đồng hợp.",
+        "Ở F<sub>1</sub>, allele quy định hoa đỏ át chế hoàn toàn allele quy định hoa trắng nên tất cả cây đều biểu hiện tính trạng trội."
+       ],
+       "a": 3,
+       "e": "F<sub>1</sub> biểu hiện kiểu hình trung gian (hoa hồng) chứ không biểu hiện tính trạng trội hoàn toàn (hoa đỏ), nên allele quy định hoa đỏ không át chế hoàn toàn allele quy định hoa trắng.",
+       "n": 11
+      },
+      {
+       "t": "mc",
+       "s": "Khi nghiên cứu sự biểu hiện của gene ở một số sinh vật, người ta ghi nhận các trường hợp sau:<br>[table: Các trường hợp biểu hiện của gene ở một số sinh vật ;; Trường hợp | Kết quả quan sát ;; I | Lai hoa đỏ thuần chủng với hoa trắng thuần chủng, F_{1} có 100% hoa hồng. ;; II | Một gene quy định nhóm máu ABO ở người tồn tại với ba allele I^{A}, I^{B} và i trong quần thể. ;; III | Khi một gene X bị biến đổi, cây đồng thời thay đổi chiều cao, thời gian ra hoa và khối lượng hạt. ;; IV | Hai gene A/a và B/b cùng tham gia một con đường tạo sắc tố; kiểu hình của cơ thể phụ thuộc vào sự phối hợp sản phẩm của cả hai gene.]<br>Các trường hợp I, II, III và IV lần lượt minh họa cho những hiện tượng di truyền nào?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Trội không hoàn toàn – đa allele – gene đa hiệu – tương tác gene.",
+        "Đồng trội – gene đa hiệu – đa allele – tương tác gene.",
+        "Trội không hoàn toàn – tương tác gene – gene đa hiệu – đa allele.",
+        "Tương tác gene – đa allele – trội không hoàn toàn – gene đa hiệu."
+       ],
+       "a": 0,
+       "e": "Trường hợp I là trội không hoàn toàn (hoa hồng trung gian), II là đa allele (3 allele I<sup>A</sup>, I<sup>B</sup>, i), III là gene đa hiệu (1 gene ảnh hưởng 3 tính trạng), IV là tương tác gene (2 gene phối hợp tạo sắc tố).",
+       "n": 12
+      },
+      {
+       "t": "mc",
+       "s": "Ở người, đột biến ở gene mã hóa protein fibrillin có thể gây hội chứng Marfan. Người mắc hội chứng này có thể đồng thời biểu hiện nhiều đặc điểm như tay chân dài bất thường, lệch thủy tinh thể ở mắt và một số bất thường ở hệ tim mạch. Từ thông tin trên, kết luận nào sau đây phù hợp nhất?",
+       "k": "lt",
+       "o": [
+        "Một gene bị đột biến có thể ảnh hưởng đến nhiều tính trạng khác nhau của cơ thể.",
+        "Nhiều gene không allele cùng phối hợp để quy định một tính trạng.",
+        "Hai allele của cùng một gene đều biểu hiện hoàn toàn ở cơ thể dị hợp.",
+        "Các gene quy định các tính trạng trên luôn nằm gần nhau trên cùng một NST."
+       ],
+       "a": 0,
+       "e": "Hội chứng Marfan là ví dụ về gene đa hiệu, khi một gene mã hóa fibrillin bị đột biến làm ảnh hưởng đồng thời đến hệ xương, mắt và tim mạch.",
+       "n": 13
+      },
+      {
+       "t": "mc",
+       "s": "Ví dụ nào sau đây thể hiện hiện tượng đồng trội?",
+       "k": "lt",
+       "o": [
+        "Ở cây hoa mõm sói, kiểu gene AA: hoa màu đỏ, aa: màu trắng, Aa: màu hồng.",
+        "Ở cây đậu Hà Lan, kiểu gene AA và Aa cùng quy định hoa tím, aa quy định hoa trắng.",
+        "Ở người, kiểu gene MM quy định máu M, NN quy định máu N, MN quy định máu MN.",
+        "Ở ruồi giấm, kiểu gene X<sup>W</sup>X<sup>W</sup>, X<sup>W</sup>X<sup>w</sup> cùng quy định mắt đỏ, X<sup>w</sup>X<sup>w</sup> quy định mắt trắng."
+       ],
+       "a": 2,
+       "e": "Hiện tượng đồng trội xảy ra khi cả hai allele khác nhau của cùng một gene đều biểu hiện kiểu hình riêng rẽ ở thể dị hợp, như kiểu gene MN quy định nhóm máu MN.",
+       "n": 14
+      },
+      {
+       "t": "mc",
+       "s": "Ở người, đột biến ở gene CFTR nằm trên NST số 7 có thể làm dịch nhầy trở nên đặc hơn bình thường. Người bệnh u xơ nang có thể đồng thời gặp các biểu hiện như viêm phổi tái diễn, rối loạn tiêu hóa và sụt cân. Thông tin trên là bằng chứng phù hợp nhất cho hiện tượng nào?",
+       "k": "lt",
+       "o": [
+        "Một gene có thể ảnh hưởng đến nhiều tính trạng khác nhau của cơ thể.",
+        "Một gene tồn tại dưới nhiều allele khác nhau trong quần thể.",
+        "Nhiều gene không allele cùng phối hợp quy định một tính trạng.",
+        "Các gene nằm gần nhau trên cùng một NST thường di truyền cùng nhau."
+       ],
+       "a": 0,
+       "e": "Đột biến ở một gene CFTR duy nhất gây ra đồng loạt các triệu chứng ở phổi, hệ tiêu hóa và cân nặng, minh họa cho tính đa hiệu của gene.",
+       "n": 15
+      },
+      {
+       "t": "mc",
+       "s": "Ở một loài hoa, gene A mã hóa enzyme 1 xúc tác phản ứng chuyển chất không màu X thành chất Y; gene B mã hóa enzyme 2 chuyển Y thành sắc tố tím. Các allele a và b không tạo enzyme có chức năng. Cây có kiểu gene nào sau đây tạo được sắc tố tím?<br>[svg: &lt;svg viewBox=\"0 0 420 70\" width=\"420\" height=\"70\"&gt;&lt;defs&gt;&lt;marker id=\"arr16\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"&gt;&lt;path d=\"M0,0 L8,4 L0,8 z\" fill=\"#333\"/&gt;&lt;/marker&gt;&lt;/defs&gt;&lt;rect x=\"5\" y=\"15\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"#333\"/&gt;&lt;text x=\"25\" y=\"40\" text-anchor=\"middle\" font-size=\"14\"&gt;X&lt;/text&gt;&lt;line x1=\"45\" y1=\"35\" x2=\"145\" y2=\"35\" stroke=\"#333\" marker-end=\"url(#arr16)\"/&gt;&lt;text x=\"95\" y=\"25\" text-anchor=\"middle\" font-size=\"13\"&gt;enzyme 1&lt;/text&gt;&lt;rect x=\"145\" y=\"15\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"#333\"/&gt;&lt;text x=\"165\" y=\"40\" text-anchor=\"middle\" font-size=\"14\"&gt;Y&lt;/text&gt;&lt;line x1=\"185\" y1=\"35\" x2=\"285\" y2=\"35\" stroke=\"#333\" marker-end=\"url(#arr16)\"/&gt;&lt;text x=\"235\" y=\"25\" text-anchor=\"middle\" font-size=\"13\"&gt;enzyme 2&lt;/text&gt;&lt;rect x=\"285\" y=\"15\" width=\"125\" height=\"40\" fill=\"none\" stroke=\"#333\"/&gt;&lt;text x=\"347\" y=\"40\" text-anchor=\"middle\" font-size=\"14\"&gt;sắc tố tím&lt;/text&gt;&lt;/svg&gt;]",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "AABB.",
+        "AAbb.",
+        "aaBB.",
+        "aabb."
+       ],
+       "a": 0,
+       "e": "Để chuyển hóa chất X qua chất Y thành sắc tố tím cần có đồng thời cả enzyme 1 (do allele A quy định) và enzyme 2 (do allele B quy định), do đó cây phải có kiểu gene AABB.",
+       "n": 16
+      },
+      {
+       "t": "mc",
+       "s": "Ở người, kiểu gene quy định nhóm máu như bảng bên. Tại một nhà hộ sinh, người ta nhầm lẫn 2 đứa trẻ sơ sinh với nhau. Trường hợp nào sau đây không cần biết nhóm máu của người cha mà vẫn có thể xác định được đứa trẻ nào là con của người mẹ nào?<br>[table: Quy định kiểu gene và nhóm máu ABO ở người ;; Kiểu gene | Nhóm máu ;; I^{A}I^{A}, I^{A}I^{O} | A ;; I^{B}I^{B}, I^{B}I^{O} | B ;; I^{A}I^{B} | AB ;; I^{O}I^{O} | O]",
+       "lv": 2,
+       "k": "tt",
+       "o": [
+        "Hai người mẹ có nhóm máu AB và O, hai đứa trẻ có nhóm máu O và máu AB.",
+        "Hai người mẹ có nhóm máu A và máu O, hai đứa trẻ có nhóm máu O và máu A.",
+        "Hai người mẹ có nhóm máu A và máu B, hai đứa trẻ có nhóm máu B và máu A.",
+        "Hai người mẹ có nhóm máu B và máu O, hai đứa trẻ có nhóm máu B và máu O."
+       ],
+       "a": 0,
+       "e": "Người mẹ nhóm máu AB (I<sup>A</sup>I<sup>B</sup>) không thể sinh con nhóm máu O (I<sup>O</sup>I<sup>O</sup>) và người mẹ nhóm máu O (I<sup>O</sup>I<sup>O</sup>) không thể sinh con nhóm máu AB (I<sup>A</sup>I<sup>B</sup>), nên đứa trẻ máu AB là con mẹ AB và đứa trẻ máu O là con mẹ O.",
+       "n": 17
+      },
+      {
+       "t": "tf",
+       "s": "Ở một loài thực vật, hai gene A và B nằm trên hai cặp NST khác nhau. Sản phẩm của gene A xúc tác bước 1 và sản phẩm của gene B xúc tác bước 2 trong con đường tạo sắc tố tím. Chỉ kiểu gene A-B- tạo được sắc tố tím. Theo lí thuyết, mỗi phát biểu sau đây về tính trạng là Đúng hay Sai?",
+       "lv": 1,
+       "k": "lt",
+       "st": [
+        [
+         "Sản phẩm của hai gene cùng tham gia hình thành một tính trạng.",
+         1,
+         "Hai gene không allele A và B cùng tham gia vào một con đường chuyển hóa để hình thành tính trạng màu sắc hoa."
+        ],
+        [
+         "Cây aaBB không tạo được sắc tố tím dù gene B hoạt động bình thường.",
+         1,
+         "Cây aaBB thiếu sản phẩm của allele A nên bước 1 bị chặn, không tạo ra cơ chất cho bước 2 hoạt động để tổng hợp sắc tố tím."
+        ],
+        [
+         "Cây AAbb vẫn tạo được sắc tố tím vì có gene A.",
+         0,
+         "Cây AAbb chỉ thực hiện được bước 1 nhưng thiếu enzyme của allele B cho bước 2 nên không thể tạo ra sắc tố tím hoàn chỉnh."
+        ],
+        [
+         "Nếu lai AaBb × AaBb, kiểu hình tím có thể xuất hiện ở đời con.",
+         1,
+         "Phép lai AaBb × AaBb tạo ra đời con có 9/16 tổ hợp mang kiểu gene A-B- biểu hiện kiểu hình hoa tím."
+        ]
+       ],
+       "n": 18
+      },
+      {
+       "t": "tf",
+       "s": "Ở một loài thực vật, sự hình thành màu hoa do các 2 cặp gene A, a và B, b phân li độc lập, tác động qua lại cùng quy định theo sơ đồ bên. Mỗi phát biểu sau đây về tính trạng này là Đúng hay Sai?<br>[svg: &lt;svg viewBox=\"0 0 510 120\" width=\"510\" height=\"120\"&gt;&lt;defs&gt;&lt;marker id=\"arr19\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"&gt;&lt;path d=\"M0,0 L8,4 L0,8 z\" fill=\"#333\"/&gt;&lt;/marker&gt;&lt;/defs&gt;&lt;rect x=\"5\" y=\"42\" width=\"130\" height=\"36\" fill=\"none\" stroke=\"#333\"/&gt;&lt;text x=\"70\" y=\"65\" text-anchor=\"middle\" font-size=\"13\"&gt;Tiền chất không màu&lt;/text&gt;&lt;rect x=\"145\" y=\"5\" width=\"120\" height=\"28\" fill=\"none\" stroke=\"#333\"/&gt;&lt;text x=\"205\" y=\"23\" text-anchor=\"middle\" font-size=\"13\"&gt;Gene A → Enzyme A&lt;/text&gt;&lt;rect x=\"145\" y=\"87\" width=\"120\" height=\"28\" fill=\"none\" stroke=\"#333\"/&gt;&lt;text x=\"205\" y=\"105\" text-anchor=\"middle\" font-size=\"13\"&gt;Gene B → Enzyme B&lt;/text&gt;&lt;line x1=\"135\" y1=\"52\" x2=\"275\" y2=\"25\" stroke=\"#333\" marker-end=\"url(#arr19)\"/&gt;&lt;line x1=\"135\" y1=\"68\" x2=\"275\" y2=\"95\" stroke=\"#333\" marker-end=\"url(#arr19)\"/&gt;&lt;rect x=\"275\" y=\"8\" width=\"125\" height=\"32\" fill=\"none\" stroke=\"#333\"/&gt;&lt;text x=\"337\" y=\"28\" text-anchor=\"middle\" font-size=\"13\"&gt;Sắc tố đỏ → hoa đỏ&lt;/text&gt;&lt;rect x=\"275\" y=\"80\" width=\"125\" height=\"32\" fill=\"none\" stroke=\"#333\"/&gt;&lt;text x=\"337\" y=\"100\" text-anchor=\"middle\" font-size=\"13\"&gt;Sắc tố xanh → hoa xanh&lt;/text&gt;&lt;line x1=\"400\" y1=\"24\" x2=\"435\" y2=\"52\" stroke=\"#333\" marker-end=\"url(#arr19)\"/&gt;&lt;line x1=\"400\" y1=\"96\" x2=\"435\" y2=\"68\" stroke=\"#333\" marker-end=\"url(#arr19)\"/&gt;&lt;rect x=\"435\" y=\"42\" width=\"70\" height=\"36\" fill=\"none\" stroke=\"#333\"/&gt;&lt;text x=\"470\" y=\"65\" text-anchor=\"middle\" font-size=\"13\"&gt;Hoa tím&lt;/text&gt;&lt;/svg&gt;]",
+       "lv": 1,
+       "k": "tt",
+       "st": [
+        [
+         "Tính trạng màu hoa tuân theo quy định tương tác gene.",
+         1,
+         "Hai cặp gene không allele A/a và B/b cùng quy định sự hình thành một tính trạng màu hoa theo cơ chế tương tác bổ sung."
+        ],
+        [
+         "Quần thể có tối đa 9 kiểu gene khác nhau quy định tính trạng màu hoa.",
+         1,
+         "Với 2 cặp gene nằm trên 2 cặp NST khác nhau, mỗi cặp có 3 kiểu gene nên quần thể có tối đa 3 × 3 = 9 kiểu gene."
+        ],
+        [
+         "Đời con thu được 4 loại kiểu hình thì kiểu hình của 2 cây bố mẹ phải khác nhau.",
+         0,
+         "Hai cây bố mẹ có cùng kiểu hình hoa tím mang kiểu gene AaBb giao phấn với nhau vẫn cho đời con phân li đủ 4 loại kiểu hình (tím, đỏ, xanh, trắng)."
+        ],
+        [
+         "Phép lai giữa 2 cây thuần chủng có kiểu hình khác nhau, đời con tạo ra đồng loạt hoa tím thì P có thể có 2 phép lai.",
+         0,
+         "Có tới 4 phép lai giữa hai dòng thuần chủng khác kiểu hình cho đời con đồng loạt hoa tím là AABB × aabb, AAbb × aaBB, AABB × AAbb và AABB × aaBB."
+        ]
+       ],
+       "n": 19
+      },
+      {
+       "t": "tf",
+       "s": "Ở ruồi giấm, tính trạng màu mắt là kết quả tác động của ba gene trội quy định ba loại enzyme 1, 2, 3 như sơ đồ. Biết mỗi gene có hai allele trội, lặn hoàn toàn, nằm trên các NST thường khác nhau. Theo lí thuyết, các nhận định sau đây là Đúng hay Sai?<br>[svg: &lt;svg viewBox=\"0 0 490 120\" width=\"490\" height=\"120\"&gt;&lt;defs&gt;&lt;marker id=\"arr20\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"&gt;&lt;path d=\"M0,0 L8,4 L0,8 z\" fill=\"#333\"/&gt;&lt;/marker&gt;&lt;/defs&gt;&lt;rect x=\"5\" y=\"42\" width=\"75\" height=\"36\" fill=\"none\" stroke=\"#333\"/&gt;&lt;text x=\"42\" y=\"57\" text-anchor=\"middle\" font-size=\"13\"&gt;Chất không&lt;/text&gt;&lt;text x=\"42\" y=\"72\" text-anchor=\"middle\" font-size=\"13\"&gt;màu&lt;/text&gt;&lt;line x1=\"80\" y1=\"60\" x2=\"155\" y2=\"60\" stroke=\"#333\" marker-end=\"url(#arr20)\"/&gt;&lt;text x=\"117\" y=\"50\" text-anchor=\"middle\" font-size=\"13\"&gt;Enzyme 1&lt;/text&gt;&lt;rect x=\"155\" y=\"42\" width=\"80\" height=\"36\" fill=\"none\" stroke=\"#333\"/&gt;&lt;text x=\"195\" y=\"57\" text-anchor=\"middle\" font-size=\"13\"&gt;Hợp chất&lt;/text&gt;&lt;text x=\"195\" y=\"72\" text-anchor=\"middle\" font-size=\"13\"&gt;trung gian&lt;/text&gt;&lt;line x1=\"235\" y1=\"52\" x2=\"310\" y2=\"24\" stroke=\"#333\" marker-end=\"url(#arr20)\"/&gt;&lt;text x=\"268\" y=\"30\" text-anchor=\"middle\" font-size=\"13\"&gt;Enzyme 2&lt;/text&gt;&lt;line x1=\"235\" y1=\"68\" x2=\"310\" y2=\"96\" stroke=\"#333\" marker-end=\"url(#arr20)\"/&gt;&lt;text x=\"268\" y=\"95\" text-anchor=\"middle\" font-size=\"13\"&gt;Enzyme 3&lt;/text&gt;&lt;rect x=\"310\" y=\"6\" width=\"75\" height=\"36\" fill=\"none\" stroke=\"#333\"/&gt;&lt;text x=\"347\" y=\"21\" text-anchor=\"middle\" font-size=\"13\"&gt;Sắc tố&lt;/text&gt;&lt;text x=\"347\" y=\"36\" text-anchor=\"middle\" font-size=\"13\"&gt;đỏ tươi&lt;/text&gt;&lt;rect x=\"310\" y=\"78\" width=\"75\" height=\"36\" fill=\"none\" stroke=\"#333\"/&gt;&lt;text x=\"347\" y=\"93\" text-anchor=\"middle\" font-size=\"13\"&gt;Sắc tố&lt;/text&gt;&lt;text x=\"347\" y=\"108\" text-anchor=\"middle\" font-size=\"13\"&gt;đỏ nâu&lt;/text&gt;&lt;line x1=\"385\" y1=\"24\" x2=\"420\" y2=\"52\" stroke=\"#333\" marker-end=\"url(#arr20)\"/&gt;&lt;line x1=\"385\" y1=\"96\" x2=\"420\" y2=\"68\" stroke=\"#333\" marker-end=\"url(#arr20)\"/&gt;&lt;rect x=\"420\" y=\"42\" width=\"65\" height=\"36\" fill=\"none\" stroke=\"#333\"/&gt;&lt;text x=\"452\" y=\"65\" text-anchor=\"middle\" font-size=\"13\"&gt;Mắt đỏ&lt;/text&gt;&lt;/svg&gt;]",
+       "lv": 1,
+       "k": "tt",
+       "st": [
+        [
+         "Ruồi mắt đỏ chứa các sắc tố đỏ và sắc tố đỏ nâu.",
+         1,
+         "Kiểu hình mắt đỏ (A-B-D-) được hình thành do sự kết hợp đồng thời của cả sắc tố đỏ tươi và sắc tố đỏ nâu."
+        ],
+        [
+         "Trong quần thể, số loại kiểu gene quy định mắt trắng nhiều hơn mắt đỏ là ba loại.",
+         1,
+         "Quần thể có 11 kiểu gene quy định mắt trắng (9 kiểu gene aa---- và 2 kiểu gene A-bbdd) nhiều hơn 8 kiểu gene quy định mắt đỏ (A-B-D-) đúng 3 loại."
+        ],
+        [
+         "Nếu enzyme 1 không thực hiện chức năng, các enzyme còn lại thực hiện chức năng bình thường thì cá thể ruồi này có kiểu hình mắt trắng.",
+         1,
+         "Khi thiếu enzyme 1 (kiểu gene aa----), chất không màu không chuyển hóa thành hợp chất trung gian nên không tạo được sắc tố, ruồi có mắt trắng."
+        ],
+        [
+         "Nếu gene quy định enzyme 2 bị đột biến, các gene còn lại bình thường thì ruồi có kiểu gene này có kiểu hình mắt đỏ tươi.",
+         0,
+         "Khi gene quy định enzyme 2 mất chức năng (A-bbD-), chỉ enzyme 3 hoạt động tạo ra sắc tố đỏ nâu nên ruồi có kiểu hình mắt đỏ nâu."
+        ]
+       ],
+       "n": 20
+      },
+      {
+       "t": "tf",
+       "s": "Một nhóm nghiên cứu khảo sát hai gene A và B cùng tham gia tổng hợp sắc tố. Kết quả thể hiện ở bảng sau:<br>[table: Kết quả khảo sát hoạt động enzyme và sự tạo sắc tố của hai gene A và B ;; Kiểu gene | Hoạt động enzyme A | Hoạt động enzyme B | Sắc tố cuối ;; AABB | Có | Có | Có ;; AAbb | Có | Không | Không ;; aaBB | Không | Có | Không ;; aabb | Không | Không | Không]<br>Theo lí thuyết, các nhận định sau đây là Đúng hay Sai?",
+       "lv": 1,
+       "k": "lt",
+       "st": [
+        [
+         "Cả hai sản phẩm gene đều cần thiết để tạo sắc tố cuối.",
+         1,
+         "Sắc tố cuối chỉ được tạo thành khi cả enzyme A và enzyme B đều hoạt động (kiểu gene AABB)."
+        ],
+        [
+         "Chỉ cần một trong hai gene hoạt động là đủ tạo sắc tố.",
+         0,
+         "Ở kiểu gene AAbb hoặc aaBB chỉ có một enzyme hoạt động đều không tạo ra sắc tố cuối."
+        ],
+        [
+         "Dữ liệu phù hợp với việc sản phẩm các gene khác nhau cùng tham gia một con đường chuyển hóa.",
+         1,
+         "Hai enzyme A và B xúc tác các bước nối tiếp nhau trong cùng một chuỗi chuyển hóa để hình thành sắc tố cuối."
+        ],
+        [
+         "Từ bảng trên có thể kết luận A và B là hai allele của cùng một gene.",
+         0,
+         "Hai locus A/a và B/b biểu diễn hai cặp nhân tố di truyền riêng biệt cùng tương tác tạo một tính trạng nên là hai gene không allele."
+        ]
+       ],
+       "n": 21
+      },
+      {
+       "t": "tf",
+       "s": "Ở một giống lúa mì, hai cặp gene phân li độc lập cùng ảnh hưởng màu hạt. Mỗi allele trội đóng góp một đơn vị sắc tố. Theo lí thuyết, các nhận định sau đây là Đúng hay Sai?<br>[table: Mức sắc tố hạt theo tổng số allele trội ;; Tổng số allele trội | 0 | 1 | 2 | 3 | [?) ;; Mức sắc tố | 0 | 1 | 2 | 3 | [?)]",
+       "lv": 1,
+       "k": "tt",
+       "st": [
+        [
+         "Tính trạng được quy định theo cơ chế cộng gộp.",
+         1,
+         "Mỗi allele trội đều đóng góp một đơn vị sắc tố như nhau và cộng dồn lại tạo nên màu sắc hạt."
+        ],
+        [
+         "AABB có mức sắc tố cao hơn AaBb.",
+         1,
+         "Kiểu gene AABB mang 4 allele trội nên có mức sắc tố cao hơn kiểu gene AaBb chỉ mang 2 allele trội."
+        ],
+        [
+         "AAbb và aaBB có thể có mức sắc tố tương đương nhau.",
+         1,
+         "Cả hai kiểu gene AAbb và aaBB đều mang 2 allele trội nên đóng góp lượng sắc tố như nhau."
+        ],
+        [
+         "Kiểu hình chỉ phụ thuộc allele trội có nguồn gốc từ gene A hay gene B, không phụ thuộc tổng số allele trội.",
+         0,
+         "Trong tương tác cộng gộp, mức độ biểu hiện kiểu hình phụ thuộc vào tổng số allele trội có trong kiểu gene chứ không phân biệt nguồn gốc từ gene A hay gene B."
+        ]
+       ],
+       "n": 22
+      },
+      {
+       "t": "sa",
+       "s": "Ở cây Dạ lan hương, một phép lai giữa hai cây hoa hồng Rr×Rr thu được 400 cây. Biết RR hoa đỏ, Rr hoa hồng, rr hoa trắng. Theo lí thuyết, có bao nhiêu cây hoa hồng?",
+       "k": "tt",
+       "a": "0200",
+       "e": "Phép lai Rr × Rr cho đời con có tỉ lệ 1/4 RR : 2/4 Rr : 1/4 rr, nên số cây hoa hồng (Rr) là 2/4 × 400 = 200 cây.",
+       "n": 23
+      },
+      {
+       "t": "sa",
+       "s": "Người mẹ có kiểu gene I<sup>A</sup>I<sup>O</sup>, người cha có kiểu gene I<sup>B</sup>I<sup>O</sup>. Theo lí thuyết, con của họ có thể thuộc bao nhiêu nhóm máu ABO khác nhau?",
+       "k": "tt",
+       "a": "0004",
+       "e": "Phép lai I<sup>A</sup>I<sup>O</sup> × I<sup>B</sup>I<sup>O</sup> tạo ra 4 tổ hợp kiểu gene ở đời con là I<sup>A</sup>I<sup>B</sup> (máu AB), I<sup>A</sup>I<sup>O</sup> (máu A), I<sup>B</sup>I<sup>O</sup> (máu B) và I<sup>O</sup>I<sup>O</sup> (máu O), tương ứng 4 nhóm máu.",
+       "n": 24
+      },
+      {
+       "t": "sa",
+       "s": "Ở người nhóm máu A được quy định bởi các kiểu gene: I<sup>A</sup>I<sup>A</sup>, I<sup>A</sup>I<sup>O</sup>; nhóm máu B được quy định bởi các kiểu gene: I<sup>B</sup>I<sup>B</sup>, I<sup>B</sup>I<sup>O</sup>; nhóm máu AB được quy định bởi kiểu gene I<sup>A</sup>I<sup>B</sup>; nhóm máu O được quy định bởi kiểu gene I<sup>O</sup>I<sup>O</sup>. Mẹ có nhóm máu A sinh con có nhóm máu O. Trong số các nhóm máu A, B, AB và O, số nhóm máu của bố có thể có là bao nhiêu?",
+       "lv": 1,
+       "k": "tt",
+       "a": "0003",
+       "e": "Con có nhóm máu O (I<sup>O</sup>I<sup>O</sup>) phải nhận một allele I<sup>O</sup> từ bố nên kiểu gene của bố có thể là I<sup>A</sup>I<sup>O</sup> (máu A), I<sup>B</sup>I<sup>O</sup> (máu B) hoặc I<sup>O</sup>I<sup>O</sup> (máu O), tương ứng 3 nhóm máu.",
+       "n": 25
+      },
+      {
+       "t": "sa",
+       "s": "Ở một giống cây, ba cặp gene A/a, B/b, D/d phân li độc lập. Mỗi allele trội làm tăng chiều cao thêm 4 cm. Cây aabbdd cao 80 cm. Cây có kiểu gene AaBBDd dự kiến cao bao nhiêu cm?",
+       "lv": 1,
+       "k": "tt",
+       "a": "0096",
+       "e": "Cây AaBBDd có 4 allele trội nên chiều cao dự kiến là 80 + 4 × 4 = 96 cm.",
+       "n": 26
+      },
+      {
+       "t": "sa",
+       "s": "Một nhóm nghiên cứu khảo sát con đường tổng hợp sắc tố ở một loài hoa. Gene A mã hóa enzyme 1, gene B mã hóa enzyme 2. Kết quả đo lượng sắc tố ở một số kiểu gene như sau:<br>[table: Kết quả đo lượng sắc tố tương đối ở một số kiểu gene ;; Kiểu gene | AABB | AAbb | aaBB | aabb ;; Lượng sắc tố tương đối | 100 | 0 | 0 | 0]<br>Biết các allele a và b không tạo enzyme có chức năng. Có bao nhiêu sản phẩm gene khác nhau tối thiểu phải hoạt động để tế bào tổng hợp được sắc tố?",
+       "lv": 1,
+       "k": "tt",
+       "a": "0002",
+       "e": "Tế bào chỉ tổng hợp được sắc tố khi cả enzyme 1 (gene A) và enzyme 2 (gene B) cùng hoạt động (AABB), nên cần tối thiểu 2 sản phẩm gene khác nhau.",
+       "n": 27
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
