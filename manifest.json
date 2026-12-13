@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": "20261213060514996",
+ "version": "20261213062327863",
  "collections": [
   {
    "path": "data/sinh12-tkn-2627.json",
@@ -177,6 +177,10 @@
   {
    "path": "data/sinh-bai-3-dieu-hoa-bieu-hien-gene.json",
    "v": "20261213060514996"
+  },
+  {
+   "path": "data/sinh-bai-12-dot-bien-nhiem-sac-the.json",
+   "v": "20261213062327863"
   }
  ],
  "figures": {
