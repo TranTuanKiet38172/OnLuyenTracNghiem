@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": "20261213082316222",
+ "version": "20261213082815719",
  "collections": [
   {
    "path": "data/sinh12-tkn-2627.json",
@@ -185,6 +185,10 @@
   {
    "path": "data/sinh-bai-8-hoc-thuyet-di-truyen-mendel.json",
    "v": "20261213082316222"
+  },
+  {
+   "path": "data/sinh-bai-9-mo-rong-hoc-thuyet-mendel.json",
+   "v": "20261213082815719"
   }
  ],
  "figures": {
