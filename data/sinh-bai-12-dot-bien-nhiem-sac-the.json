@@ -1,0 +1,917 @@
+{
+ "id": "sinh-bai-12-dot-bien-nhiem-sac-the",
+ "subject": "Sinh học",
+ "name": "Bài 12: Đột biến nhiễm sắc thể",
+ "chapters": [
+  {
+   "name": "Chung",
+   "lessons": [
+    {
+     "id": "bai-12-dot-bien-nhiem-sac-the",
+     "name": "Bài 12: Đột biến nhiễm sắc thể",
+     "qs": [
+      {
+       "t": "mc",
+       "s": "Một đoạn nhiễm sắc chất được quan sát ở bốn mức độ đóng gói khác nhau: DNA mạch kép → chuỗi nucleosome → sợi nhiễm sắc → cấu trúc cuộn xoắn bậc cao → chromatid<br>Khi mức độ đóng xoắn tăng dần, nhận định nào sau đây đúng?",
+       "k": "lt",
+       "o": [
+        "Đường kính cấu trúc giảm dần và DNA ngày càng dễ phiên mã.",
+        "Đường kính cấu trúc tăng dần và DNA được đóng gói ngày càng chặt.",
+        "Số lượng nucleotide của DNA giảm dần theo mức độ đóng xoắn.",
+        "Thành phần base của DNA thay đổi theo mức độ đóng gói."
+       ],
+       "a": 1,
+       "e": "Khi nhiễm sắc chất cuộn xoắn qua các bậc cấu trúc từ phân tử DNA kép đến chromatid, đường kính tăng dần (từ 2 nm lên 700 nm) giúp phân tử DNA được xếp gọn và đóng gói ngày càng chặt chẽ.",
+       "n": 1
+      },
+      {
+       "t": "mc",
+       "s": "Quan sát một NST ở kì giữa của quá trình phân bào thấy NST gồm hai cấu trúc giống nhau gắn với nhau ở tâm động. Mỗi cấu trúc đó có đường kính khoảng 700 nm. Mỗi cấu trúc được gọi là",
+       "k": "lt",
+       "o": [
+        "một nucleosome.",
+        "một sợi cơ bản.",
+        "một chromatid.",
+        "một sợi nhiễm sắc."
+       ],
+       "a": 2,
+       "e": "Ở kì giữa phân bào, mỗi NST kép gồm hai nhiễm sắc tử chị em (chromatid) giống hệt nhau dính nhau ở tâm động, mỗi chromatid có đường kính khoảng 700 nm.",
+       "n": 2
+      },
+      {
+       "t": "mc",
+       "s": "Trong tế bào nhân thực, DNA liên kết với protein histone và được đóng gói thành nhiễm sắc chất. Ý nghĩa chủ yếu của sự đóng gói này là",
+       "k": "lt",
+       "o": [
+        "làm thay đổi trình tự nucleotide của DNA.",
+        "giúp DNA được tổ chức gọn trong nhân và góp phần điều hòa khả năng tiếp cận gene.",
+        "giúp DNA trực tiếp tổng hợp protein.",
+        "làm tăng số lượng gene trong tế bào."
+       ],
+       "a": 1,
+       "e": "Việc DNA liên kết với protein histone tạo thành các bậc cấu trúc nhiễm sắc chất giúp thu gọn chiều dài phân tử DNA khổng lồ vào trong nhân tế bào, đồng thời điều hòa mức độ tháo xoắn để kiểm soát sự phiên mã của gene.",
+       "n": 3
+      },
+      {
+       "t": "mc",
+       "s": "Quan sát một NST kép ở kì giữa, học sinh nhận thấy hai chromatid chị em gắn với nhau tại một vị trí đặc biệt. Vị trí này có vai trò quan trọng trong quá trình phân li NST và được gọi là",
+       "k": "lt",
+       "o": [
+        "telomere.",
+        "nucleosome.",
+        "centromere.",
+        "promoter."
+       ],
+       "a": 2,
+       "e": "Tâm động (centromere) là vị trí liên kết hai chromatid chị em và là nơi gắn của dây tơ vô sắc (vi ống thoi phân bào) giúp NST di chuyển về các cực tế bào khi phân bào.",
+       "n": 4
+      },
+      {
+       "t": "mc",
+       "s": "Trong quá trình phân bào, nhiễm sắc chất co xoắn mạnh thành NST quan sát rõ dưới kính hiển vi. Ý nghĩa phù hợp nhất của hiện tượng này là",
+       "k": "lt",
+       "o": [
+        "giúp NST di chuyển và phân li chính xác hơn về các tế bào con.",
+        "giúp tất cả gene được phiên mã mạnh hơn.",
+        "làm tăng số lượng DNA trong tế bào.",
+        "làm thay đổi thành phần nucleotide của NST."
+       ],
+       "a": 0,
+       "e": "Sự đóng xoắn tối đa của NST trong phân bào giúp các NST không bị rối, đứt gãy và dễ dàng phân li đồng đều về hai cực của tế bào.",
+       "n": 5
+      },
+      {
+       "t": "mc",
+       "s": "Sơ đồ sau minh họa cho các dạng đột biến cấu trúc NST nào?<br>[svg: &lt;svg viewBox=\"0 0 540 135\" width=\"540\" height=\"135\" xmlns=\"http://www.w3.org/2000/svg\"&gt;&lt;defs&gt;&lt;marker id=\"arr6\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"&gt;&lt;path d=\"M0,0 L8,4 L0,8 z\" fill=\"#333\"/&gt;&lt;/marker&gt;&lt;/defs&gt;&lt;rect x=\"20\" y=\"28\" width=\"135\" height=\"18\" rx=\"8\" fill=\"#e6e6e6\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;text x=\"87\" y=\"21\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#111\"&gt;A B C D E&lt;/text&gt;&lt;rect x=\"180\" y=\"28\" width=\"75\" height=\"18\" rx=\"8\" fill=\"#f2f2f2\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;text x=\"217\" y=\"21\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#111\"&gt;F G H&lt;/text&gt;&lt;line x1=\"275\" y1=\"37\" x2=\"320\" y2=\"37\" stroke=\"#333\" stroke-width=\"1.8\" marker-end=\"url(#arr6)\"/&gt;&lt;rect x=\"335\" y=\"28\" width=\"160\" height=\"18\" rx=\"8\" fill=\"#e6e6e6\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;text x=\"415\" y=\"21\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#111\"&gt;A B C D E H&lt;/text&gt;&lt;rect x=\"20\" y=\"92\" width=\"215\" height=\"18\" rx=\"8\" fill=\"#e6e6e6\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;text x=\"127\" y=\"85\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#111\"&gt;A B C D E F G H&lt;/text&gt;&lt;path d=\"M160,38 Q195,62 180,88\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.3\" stroke-dasharray=\"3,2\" marker-end=\"url(#arr6)\"/&gt;&lt;line x1=\"275\" y1=\"101\" x2=\"320\" y2=\"101\" stroke=\"#333\" stroke-width=\"1.8\" marker-end=\"url(#arr6)\"/&gt;&lt;rect x=\"335\" y=\"92\" width=\"195\" height=\"18\" rx=\"8\" fill=\"#e6e6e6\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;text x=\"432\" y=\"85\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#111\"&gt;A B C D E F G F G H&lt;/text&gt;&lt;/svg&gt;]",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Mất đoạn và chuyển đoạn tương hỗ.",
+        "Mất đoạn và lặp đoạn.",
+        "Chuyển đoạn không tương hỗ và đảo đoạn.",
+        "Đảo đoạn và lặp đoạn."
+       ],
+       "a": 1,
+       "e": "Sơ đồ trên cho thấy NST mất đi một đoạn (mất đoạn FG) và NST kia nhận thêm chính đoạn đó (lặp đoạn FG), minh họa cho đột biến mất đoạn và lặp đoạn NST.",
+       "n": 6
+      },
+      {
+       "t": "mc",
+       "s": "Một đoạn NST của ruồi giấm có trình tự các gene như sau: ABCDE*GHIK (dấu * là tâm động). Do xảy ra đột biến mất đoạn ABC, trình tự các gene trên NST sau đột biến là",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "DE*GHIK.",
+        "DE*GHABCIK.",
+        "E*GHIK.",
+        "CBADE*GHIK."
+       ],
+       "a": 0,
+       "e": "Khi NST ban đầu ABCDE*GHIK bị mất đoạn ABC ở đầu mút trái thì trình tự các gene còn lại trên NST là DE*GHIK.",
+       "n": 7
+      },
+      {
+       "t": "mc",
+       "s": "Một đoạn NST ở lúa đại mạch có trình tự các gene như sau: ABCDE*GHIK (dấu * là tâm động). Do xảy ra đột biến lặp đoạn, trình tự các gene trên NST sau đột biến là",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "ABCDE*GK",
+        "HIABCDE*GK",
+        "ADCBE*GHIHIK",
+        "ABCDE*GIHIK"
+       ],
+       "a": 3,
+       "e": "Ở phương án d, đoạn HI được lặp lại thêm một lần trên cánh phải của NST tạo thành trình tự ABCDE*GIHIK; các phương án còn lại đều làm mất đoạn hoặc chuyển đoạn.",
+       "n": 8
+      },
+      {
+       "t": "mc",
+       "s": "Một đoạn NST ở lúa mì có trình tự các gene như sau: ABCDE*GHIK (dấu * là tâm động). Do xảy ra đột biến đảo đoạn BCD, trình tự các gene trên NST sau đột biến là",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "AE*GHIK",
+        "DBCAE*GHIK",
+        "AE*GBCDHIK",
+        "ADCBE*GHIK"
+       ],
+       "a": 3,
+       "e": "Khi đoạn BCD trên NST ABCDE*GHIK đứt ra, quay ngược 180° thành DCB rồi nối lại thì trình tự mới trên NST là ADCBE*GHIK.",
+       "n": 9
+      },
+      {
+       "t": "mc",
+       "s": "Loại đột biến NST nào sau đây luôn làm tăng lượng vật chất di truyền trong tế bào?",
+       "k": "lt",
+       "o": [
+        "Mất đoạn.",
+        "Đảo đoạn.",
+        "Lệch bội.",
+        "Đa bội."
+       ],
+       "a": 3,
+       "e": "Đột biến đa bội làm tăng một số nguyên lần bộ NST đơn bội của loài (3n, 4n, 5n…) nên luôn làm tăng hàm lượng DNA và vật chất di truyền trong tế bào.",
+       "n": 10
+      },
+      {
+       "t": "mc",
+       "s": "Khi phân tích số bản sao của ba vùng liên tiếp trên một NST ở một người, thu được:<br>[table: Số bản sao các vùng trên NST ;; Vùng NST | I | II | III ;; Người bình thường | 2 | 2 | 2 ;; Cá thể được khảo sát | 2 | 1 | 2]<br>Giả sử không có đột biến khác, kết quả phù hợp nhất với",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "mất một bản sao của vùng II.",
+        "lặp đoạn vùng II.",
+        "đảo đoạn vùng II.",
+        "đa bội hóa toàn bộ hệ gene."
+       ],
+       "a": 0,
+       "e": "Ở người bình thường mỗi vùng có 2 bản sao trên cặp NST tương đồng; cá thể khảo sát chỉ có 1 bản sao ở vùng II (trong khi vùng I và III vẫn có 2 bản sao) chứng tỏ một chiếc NST đã bị mất đoạn chứa vùng II.",
+       "n": 11
+      },
+      {
+       "t": "mc",
+       "s": "Trong sản xuất dưa hấu không hạt, cây tứ bội được lai với cây lưỡng bội để tạo cây tam bội. Cây tam bội thường ít tạo hạt vì",
+       "k": "lt",
+       "o": [
+        "ba bộ NST khó phân li cân bằng trong giảm phân.",
+        "hoàn toàn không thể nguyên phân.",
+        "không có DNA trong tế bào sinh dục.",
+        "tất cả các gene sinh sản đều bị mất."
+       ],
+       "a": 0,
+       "e": "Cơ thể tam bội (3n) có bộ NST lẻ nên trong giảm phân các NST tương đồng khó tiếp hợp và phân li đồng đều, tạo ra hầu hết giao tử lệch bội không có sức sống (bất thụ), dẫn đến quả không hạt.",
+       "n": 12
+      },
+      {
+       "t": "mc",
+       "s": "Dạng đột biến nào sau đây làm thay đổi trình tự phân bố các gene nhưng không làm thay đổi chiều dài của NST?",
+       "k": "lt",
+       "o": [
+        "Mất đoạn.",
+        "Chuyển đoạn trong cùng một NST.",
+        "Lặp đoạn.",
+        "Đảo đoạn."
+       ],
+       "a": 3,
+       "e": "Đột biến đảo đoạn làm một đoạn NST đứt ra, quay ngược 180° và nối lại vị trí cũ nên chỉ làm thay đổi trật tự sắp xếp các gene mà không làm mất hay thêm vật chất di truyền, giữ nguyên chiều dài NST.",
+       "n": 13
+      },
+      {
+       "t": "mc",
+       "s": "Dạng đột biến nào sau đây làm thay đổi nhóm gene liên kết của loài?",
+       "k": "lt",
+       "o": [
+        "Lệch bội",
+        "Tự đa bội",
+        "Dị đa bội",
+        "Chuyển đoạn"
+       ],
+       "a": 3,
+       "e": "Đột biến chuyển đoạn giữa hai NST không tương đồng đưa các gene từ NST này sang NST khác nên làm thay đổi thành phần các gene trong nhóm gene liên kết.",
+       "n": 14
+      },
+      {
+       "t": "mc",
+       "s": "Đậu Hà Lan có bộ NST lưỡng bội 2n = 14. Tế bào sinh dưỡng của thể ba thuộc loài này có bao nhiêu NST?",
+       "k": "tt",
+       "o": [
+        "13",
+        "42",
+        "15",
+        "21"
+       ],
+       "a": 2,
+       "e": "Bộ NST lưỡng bội 2n = 14 nên số lượng NST trong tế bào sinh dưỡng của thể ba là 2n + 1 = 14 + 1 = 15 NST.",
+       "n": 15
+      },
+      {
+       "t": "mc",
+       "s": "Dạng đột biến cấu trúc NST nào sau đây có thể dẫn đến lặp gene tạo nên các gene mới trong quá trình tiến hóa?",
+       "k": "lt",
+       "o": [
+        "Mất đoạn.",
+        "Lặp đoạn.",
+        "Chuyển đoạn.",
+        "Đảo đoạn."
+       ],
+       "a": 1,
+       "e": "Đột biến lặp đoạn làm tăng số lượng bản sao của gene trên NST; các bản sao dư thừa có thể tích lũy đột biến qua tiến hóa để hình thành các gene mới mang chức năng mới.",
+       "n": 16
+      },
+      {
+       "t": "mc",
+       "s": "Thể đột biến nào sau đây có thể được hình thành do sự không phân li của tất cả các NST trong lần nguyên phân đầu tiên của hợp tử lưỡng bội?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Thể một.",
+        "Thể tam bội.",
+        "Thể tứ bội.",
+        "Thể ba."
+       ],
+       "a": 2,
+       "e": "Hợp tử lưỡng bội (2n) nhân đôi NST thành 4n nhưng toàn bộ bộ NST không phân li trong lần nguyên phân đầu tiên sẽ tạo thành tế bào tứ bội (4n), phát triển thành thể tứ bội.",
+       "n": 17
+      },
+      {
+       "t": "mc",
+       "s": "Mô tả nào sau đây đúng với cơ chế gây đột biến đảo đoạn NST?",
+       "k": "lt",
+       "o": [
+        "Một đoạn NST nào đó đứt ra rồi đảo ngược 180° và nối lại.",
+        "Các đoạn không tương đồng của cặp NST tương đồng đứt ra và trao đổi đoạn cho nhau.",
+        "Hai cặp NST tương đồng khác nhau trao đổi cho nhau những đoạn không tương đồng.",
+        "Một đoạn của NST nào đó đứt ra rồi gắn vào NST của cặp tương đồng khác."
+       ],
+       "a": 0,
+       "e": "Cơ chế phát sinh đột biến đảo đoạn NST là một đoạn NST bị đứt ra, quay ngược một góc 180° rồi gắn trở lại vào NST đó.",
+       "n": 18
+      },
+      {
+       "t": "mc",
+       "s": "Khi phân tích bốn dòng tế bào, người ta ghi nhận các biến đổi cấu trúc NST:<br>[table: Biến đổi cấu trúc NST ở bốn dòng tế bào ;; Dòng tế bào | Biến đổi quan sát được ;; I | Mất một đoạn NST chứa nhiều gene ;; II | Một đoạn NST được lặp thêm một lần ;; III | Một đoạn NST bị đảo chiều nhưng không làm mất hay tăng lượng DNA ;; IV | Một đoạn NST chuyển sang NST khác làm mất cân bằng vật chất di truyền]<br>Giả sử các điểm gãy không làm hỏng gene, biến đổi nào sau đây có khả năng ít làm thay đổi liều lượng gene nhất?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Dòng I.",
+        "Dòng II.",
+        "Dòng III.",
+        "Dòng IV."
+       ],
+       "a": 2,
+       "e": "Dòng III là đột biến đảo đoạn NST, không làm tăng thêm hay mất đi bản sao nào của gene (không làm mất hay tăng lượng DNA) nên ít làm thay đổi liều lượng gene nhất.",
+       "n": 19
+      },
+      {
+       "t": "mc",
+       "s": "Loại đột biến cấu trúc NST nào sau đây có thể làm cho một gene từ nhóm liên kết này chuyển sang nhóm liên kết khác?",
+       "k": "lt",
+       "o": [
+        "Chuyển đoạn trong một NST.",
+        "Lặp đoạn NST.",
+        "Chuyển đoạn giữa hai NST không tương đồng.",
+        "Đảo đoạn NST."
+       ],
+       "a": 2,
+       "e": "Chuyển đoạn giữa hai NST không tương đồng chuyển đoạn NST mang gene từ NST của cặp này sang NST của cặp khác, làm thay đổi nhóm gene liên kết.",
+       "n": 20
+      },
+      {
+       "t": "mc",
+       "s": "Sự trao đổi chéo không cân giữa hai chromatid khác nguồn trong cặp NST kép tương đồng ở kì đầu của giảm phân I có thể làm phát sinh các loại đột biến nào sau đây?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Lặp đoạn và chuyển đoạn NST.",
+        "Mất đoạn và đảo đoạn NST.",
+        "Mất đoạn và lặp đoạn NST.",
+        "Lặp đoạn và đảo đoạn NST."
+       ],
+       "a": 2,
+       "e": "Sự trao đổi chéo không cân giữa hai chromatid khác nguồn trong cặp NST tương đồng làm một chromatid mất đi một đoạn và chromatid kia nhận thêm đoạn đó, phát sinh đột biến mất đoạn và lặp đoạn NST.",
+       "n": 21
+      },
+      {
+       "t": "mc",
+       "s": "Ở người, dạng đột biến nào sau đây gây hội chứng Down?",
+       "k": "lt",
+       "o": [
+        "Thể một NST giới tính X.",
+        "Thể ba NST giới tính X.",
+        "Thể ba NST số 21.",
+        "Thể một NST số 21."
+       ],
+       "a": 2,
+       "e": "Hội chứng Down ở người là dạng đột biến lệch bội thể ba ở cặp nhiễm sắc thể số 21 (có 3 NST số 21, tổng 47 NST).",
+       "n": 22
+      },
+      {
+       "t": "mc",
+       "s": "Một loài thực vật lưỡng bội có 2n = 8. Khi phân tích bộ NST của một cây bất thường, người ta thu được kết quả:<br>[table: Số NST quan sát được ở các nhóm tương đồng ;; Nhóm NST tương đồng | I | II | III | IV ;; Số NST quan sát được | 2 | 2 | 2 | 1]<br>Nhận định nào sau đây phù hợp nhất với cây này?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Cây thuộc thể tam nhiễm, có bộ NST 2n + 1.",
+        "Cây thuộc thể một, bị thiếu một NST ở nhóm IV.",
+        "Cây thuộc thể tam bội, có ba bộ NST đơn bội.",
+        "Cây bị đột biến mất đoạn ở một NST thuộc nhóm IV."
+       ],
+       "a": 1,
+       "e": "Các nhóm NST I, II, III đều có đủ 2 chiếc bình thường, riêng nhóm IV chỉ có 1 chiếc (tổng 2n - 1 = 7 NST), nên cây này là thể một ở cặp NST số IV.",
+       "n": 23
+      },
+      {
+       "t": "mc",
+       "s": "Hợp tử được hình thành trong trường hợp nào sau đây có thể phát triển thành thể đa bội lẻ?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Giao tử (n) kết hợp với giao tử (n + 1).",
+        "Giao tử (n - 1) kết hợp với giao tử (n + 1).",
+        "Giao tử (2n) kết hợp với giao tử (2n).",
+        "Giao tử (n) kết hợp với giao tử (2n)."
+       ],
+       "a": 3,
+       "e": "Sự thụ tinh giữa giao tử đơn bội bình thường (n) với giao tử lưỡng bội không giảm nhiễm (2n) tạo ra hợp tử tam bội (3n), phát triển thành thể đa bội lẻ.",
+       "n": 24
+      },
+      {
+       "t": "mc",
+       "s": "Cơ thể lai ở hình bên có bộ NST gồm 2 bộ NST của 2 loài khác nhau được gọi là<br>[svg: &lt;svg viewBox=\"0 0 380 230\" width=\"380\" height=\"230\" xmlns=\"http://www.w3.org/2000/svg\"&gt;&lt;defs&gt;&lt;marker id=\"arr25\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"&gt;&lt;path d=\"M0,0 L8,4 L0,8 z\" fill=\"#333\"/&gt;&lt;/marker&gt;&lt;/defs&gt;&lt;text x=\"85\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\"&gt;Cá thể lưỡng bội (Loài A)&lt;/text&gt;&lt;text x=\"295\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\"&gt;Cá thể lưỡng bội (Loài B)&lt;/text&gt;&lt;circle cx=\"85\" cy=\"46\" r=\"20\" fill=\"#f2f2f2\" stroke=\"#333\" stroke-width=\"1.6\"/&gt;&lt;text x=\"85\" y=\"51\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#111\"&gt;AA&lt;/text&gt;&lt;text x=\"190\" y=\"51\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#111\"&gt;x&lt;/text&gt;&lt;circle cx=\"295\" cy=\"46\" r=\"20\" fill=\"#f2f2f2\" stroke=\"#333\" stroke-width=\"1.6\"/&gt;&lt;text x=\"295\" y=\"51\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#111\"&gt;BB&lt;/text&gt;&lt;text x=\"190\" y=\"88\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\"&gt;Giảm phân&lt;/text&gt;&lt;line x1=\"85\" y1=\"68\" x2=\"85\" y2=\"105\" stroke=\"#333\" stroke-width=\"1.6\" marker-end=\"url(#arr25)\"/&gt;&lt;line x1=\"295\" y1=\"68\" x2=\"295\" y2=\"105\" stroke=\"#333\" stroke-width=\"1.6\" marker-end=\"url(#arr25)\"/&gt;&lt;circle cx=\"85\" cy=\"126\" r=\"18\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.6\"/&gt;&lt;text x=\"85\" y=\"131\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#111\"&gt;A&lt;/text&gt;&lt;circle cx=\"295\" cy=\"126\" r=\"18\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.6\"/&gt;&lt;text x=\"295\" y=\"131\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#111\"&gt;B&lt;/text&gt;&lt;text x=\"85\" y=\"158\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\"&gt;Giao tử đơn bội (n)&lt;/text&gt;&lt;text x=\"295\" y=\"158\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\"&gt;Giao tử đơn bội (n)&lt;/text&gt;&lt;line x1=\"103\" y1=\"166\" x2=\"168\" y2=\"188\" stroke=\"#333\" stroke-width=\"1.6\" marker-end=\"url(#arr25)\"/&gt;&lt;line x1=\"277\" y1=\"166\" x2=\"212\" y2=\"188\" stroke=\"#333\" stroke-width=\"1.6\" marker-end=\"url(#arr25)\"/&gt;&lt;circle cx=\"190\" cy=\"196\" r=\"20\" fill=\"#e6e6e6\" stroke=\"#333\" stroke-width=\"1.6\"/&gt;&lt;text x=\"190\" y=\"201\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#111\"&gt;AB&lt;/text&gt;&lt;text x=\"190\" y=\"227\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\"&gt;Cá thể lai (Thường bất thụ)&lt;/text&gt;&lt;/svg&gt;]",
+       "k": "lt",
+       "o": [
+        "thể tam bội.",
+        "thể một.",
+        "thể dị đa bội.",
+        "thể ba."
+       ],
+       "a": 2,
+       "e": "Cơ thể lai mang bộ NST của hai loài khác nhau (AA và BB) kết hợp lại trong cùng một tế bào được gọi là thể dị đa bội (song nhị bội khi được đa bội hóa thành AABB).",
+       "n": 25
+      },
+      {
+       "t": "mc",
+       "s": "Trường hợp nào sau đây không phải là thể lệch bội?",
+       "k": "lt",
+       "o": [
+        "Cá thể có bộ NST 2n + 1.",
+        "Người mắc hội chứng Down do có ba NST số 21.",
+        "Người mắc hội chứng Turner có bộ NST 44 + X.",
+        "Cá thể bị mất một đoạn trên một NST."
+       ],
+       "a": 3,
+       "e": "Cá thể bị mất một đoạn trên một NST là đột biến cấu trúc NST, không làm thay đổi số lượng NST trong tế bào nên không phải thể lệch bội.",
+       "n": 26
+      },
+      {
+       "t": "mc",
+       "s": "Hợp tử mang bộ NST ở hình bên có thể phát triển thành thể đột biến nào?<br>[svg: &lt;svg viewBox=\"0 0 380 230\" width=\"380\" height=\"230\" xmlns=\"http://www.w3.org/2000/svg\"&gt;&lt;defs&gt;&lt;marker id=\"arr27\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"&gt;&lt;path d=\"M0,0 L8,4 L0,8 z\" fill=\"#333\"/&gt;&lt;/marker&gt;&lt;/defs&gt;&lt;text x=\"85\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\"&gt;Cá thể lưỡng bội (Loài A)&lt;/text&gt;&lt;text x=\"295\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\"&gt;Cá thể lưỡng bội (Loài A)&lt;/text&gt;&lt;circle cx=\"85\" cy=\"46\" r=\"20\" fill=\"#f2f2f2\" stroke=\"#333\" stroke-width=\"1.6\"/&gt;&lt;text x=\"85\" y=\"51\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#111\"&gt;AA&lt;/text&gt;&lt;text x=\"190\" y=\"51\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#111\"&gt;x&lt;/text&gt;&lt;circle cx=\"295\" cy=\"46\" r=\"20\" fill=\"#f2f2f2\" stroke=\"#333\" stroke-width=\"1.6\"/&gt;&lt;text x=\"295\" y=\"51\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#111\"&gt;AA&lt;/text&gt;&lt;text x=\"190\" y=\"88\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\"&gt;Giảm phân&lt;/text&gt;&lt;line x1=\"85\" y1=\"68\" x2=\"85\" y2=\"105\" stroke=\"#333\" stroke-width=\"1.6\" marker-end=\"url(#arr27)\"/&gt;&lt;line x1=\"295\" y1=\"68\" x2=\"295\" y2=\"105\" stroke=\"#333\" stroke-width=\"1.6\" marker-end=\"url(#arr27)\"/&gt;&lt;circle cx=\"85\" cy=\"126\" r=\"18\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.6\"/&gt;&lt;text x=\"85\" y=\"131\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#111\"&gt;A&lt;/text&gt;&lt;circle cx=\"295\" cy=\"126\" r=\"18\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.6\"/&gt;&lt;text x=\"295\" y=\"131\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#111\"&gt;AA&lt;/text&gt;&lt;text x=\"85\" y=\"158\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\"&gt;Giao tử đơn bội (n)&lt;/text&gt;&lt;text x=\"295\" y=\"158\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\"&gt;Giao tử lưỡng bội (2n)&lt;/text&gt;&lt;line x1=\"103\" y1=\"166\" x2=\"168\" y2=\"188\" stroke=\"#333\" stroke-width=\"1.6\" marker-end=\"url(#arr27)\"/&gt;&lt;line x1=\"277\" y1=\"166\" x2=\"212\" y2=\"188\" stroke=\"#333\" stroke-width=\"1.6\" marker-end=\"url(#arr27)\"/&gt;&lt;circle cx=\"190\" cy=\"196\" r=\"20\" fill=\"#e6e6e6\" stroke=\"#333\" stroke-width=\"1.6\"/&gt;&lt;text x=\"190\" y=\"201\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#111\"&gt;?&lt;/text&gt;&lt;text x=\"190\" y=\"227\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\"&gt;Hợp tử&lt;/text&gt;&lt;/svg&gt;]",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Thể tam bội.",
+        "Thể tứ bội.",
+        "Thể một.",
+        "Thể ba."
+       ],
+       "a": 0,
+       "e": "Giao tử đơn bội A (n) kết hợp với giao tử lưỡng bội AA (2n) của cùng một loài tạo thành hợp tử AAA (3n), phát triển thành thể tam bội.",
+       "n": 27
+      },
+      {
+       "t": "mc",
+       "s": "Một loài thực vật lưỡng bội có 6 nhóm gene liên kết. Do đột biến, ở một quần thể thuộc loài này đã xuất hiện hai thể đột biến khác nhau là thể một và thể tam bội. Số lượng NST có trong một tế bào sinh dưỡng của thể một và thể tam bội này lần lượt là",
+       "lv": 1,
+       "k": "tt",
+       "o": [
+        "6 và 12.",
+        "11 và 18.",
+        "12 và 36.",
+        "6 và 13."
+       ],
+       "a": 1,
+       "e": "Loài có 6 nhóm gene liên kết nên bộ NST đơn bội n = 6 và lưỡng bội 2n = 12; do đó thể một có 2n - 1 = 11 NST và thể tam bội có 3n = 18 NST.",
+       "n": 28
+      },
+      {
+       "t": "mc",
+       "s": "Ở người, NST Philadelphia liên quan đến bệnh bạch cầu mạn dòng tủy được hình thành do dạng đột biến nào sau đây?",
+       "k": "lt",
+       "o": [
+        "Chuyển đoạn tương hỗ giữa NST 9 và NST 22.",
+        "Mất đoạn NST 22.",
+        "Lặp đoạn NST 22.",
+        "Thể ba NST 21."
+       ],
+       "a": 0,
+       "e": "NST Philadelphia hình thành do đột biến chuyển đoạn tương hỗ giữa nhiễm sắc thể số 9 và nhiễm sắc thể số 22, tạo ra gene dung hợp BCR-ABL gây bệnh ung thư máu (bạch cầu mạn dòng tủy).",
+       "n": 29
+      },
+      {
+       "t": "mc",
+       "s": "Ở một loài thực vật, một cá thể mang đột biến chuyển đoạn tương hỗ giữa hai NST không tương đồng. Cá thể này vẫn sinh trưởng gần như bình thường nhưng khi giảm phân tạo ra một tỉ lệ đáng kể giao tử bị thừa hoặc thiếu một số đoạn NST. Hiện tượng nào sau đây giải thích phù hợp nhất việc cá thể này có khả năng sinh sản giảm?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Chuyển đoạn làm toàn bộ các gene trên NST bị mất chức năng.",
+        "Một số giao tử nhận vật chất di truyền không cân bằng nên giảm khả năng sống hoặc tạo hợp tử kém phát triển.",
+        "Chuyển đoạn luôn làm tăng số lượng NST trong mọi giao tử.",
+        "Các NST chuyển đoạn không thể nhân đôi trước khi giảm phân."
+       ],
+       "a": 1,
+       "e": "Cá thể dị hợp về chuyển đoạn tương hỗ tạo ra nhiều giao tử mang bộ gene mất cân bằng (thừa đoạn này nhưng thiếu đoạn kia), làm giảm sức sống giao tử và hợp tử nên khả năng sinh sản (độ hữu thụ) bị giảm.",
+       "n": 30
+      },
+      {
+       "t": "mc",
+       "s": "Ở một giống lúa mạch, người ta phát hiện một dòng đột biến có số bản sao của gene mã hóa enzyme amylase tăng so với dòng bình thường. Kết quả phân tích như sau:<br>[table: So sánh dòng lúa mạch bình thường và dòng đột biến ;; Chỉ tiêu | Dòng bình thường | Dòng đột biến ;; Số bản sao gene amylase | 1 | 3 ;; Lượng mRNA tương đối | 100% | 260% ;; Hoạt tính amylase tương đối | 100% | 240%]<br>Biến đổi nào sau đây phù hợp nhất với kết quả trên?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Mất đoạn NST chứa gene amylase.",
+        "Lặp đoạn NST chứa gene amylase.",
+        "Đảo đoạn NST chứa gene amylase.",
+        "Chuyển đoạn làm mất gene amylase."
+       ],
+       "a": 1,
+       "e": "Số bản sao gene amylase tăng từ 1 lên 3 kèm theo lượng mRNA và hoạt tính enzyme tăng mạnh (260% và 240%) chứng tỏ đoạn NST chứa gene amylase đã bị lặp đoạn.",
+       "n": 31
+      },
+      {
+       "t": "tf",
+       "s": "Một xét nghiệm xác định số bản sao của bốn vùng liên tiếp trên NST cho kết quả ở hình dưới. Mỗi nhận định sau là Đúng hay Sai?<br>[table: Số bản sao bốn vùng liên tiếp trên NST ;; Vùng | A | B | C | D ;; Bình thường | 2 | 2 | 2 | 2 ;; Cá thể X | 2 | 1 | 1 | 2]",
+       "lv": 1,
+       "k": "lt",
+       "st": [
+        [
+         "Cá thể X có thể bị mất đoạn chứa vùng B–C trên một NST.",
+         1,
+         "Ở cá thể X, vùng B và vùng C đều giảm từ 2 bản sao xuống còn 1 bản sao trong khi hai vùng kề bên A và D vẫn giữ nguyên 2 bản sao, phù hợp với đột biến mất đoạn B–C trên một NST."
+        ],
+        [
+         "Tổng số bản sao của B và C ở X thấp hơn bình thường.",
+         1,
+         "Ở người bình thường tổng số bản sao của B và C là 2 + 2 = 4, còn ở cá thể X chỉ là 1 + 1 = 2."
+        ],
+        [
+         "Dữ liệu phù hợp với lặp đoạn B–C.",
+         0,
+         "Nếu xảy ra lặp đoạn B–C thì số bản sao của vùng B và C phải tăng lên (lớn hơn 2) chứ không giảm xuống còn 1."
+        ],
+        [
+         "Đột biến này có thể làm thay đổi liều lượng một số gene.",
+         1,
+         "Mất đoạn NST làm mất đi các gene nằm trên đoạn B–C của một chiếc NST nên làm giảm số bản sao (liều lượng) của các gene đó trong tế bào."
+        ]
+       ],
+       "n": 32
+      },
+      {
+       "t": "tf",
+       "s": "Khi nói về đột biến lặp đoạn NST, mỗi nhận định dưới đây là đúng hay sai?",
+       "lv": 1,
+       "k": "lt",
+       "st": [
+        [
+         "Đột biến lặp đoạn làm tăng số lượng gene trên 1 NST.",
+         1,
+         "Đột biến lặp đoạn làm một đoạn NST được lặp lại một hay nhiều lần, dẫn đến gia tăng số lượng bản sao của các gene trên NST đó."
+        ],
+        [
+         "Đột biến lặp đoạn luôn có lợi cho thể đột biến.",
+         0,
+         "Đột biến lặp đoạn có thể làm mất cân bằng hệ gene và gây hại cho sinh vật (ví dụ lặp đoạn Bar ở ruồi giấm làm mắt dẹt), chỉ một số ít trường hợp có lợi."
+        ],
+        [
+         "Đột biến lặp đoạn có thể làm cho 2 allele của 1 gene cùng nằm trên 1 NST.",
+         1,
+         "Nếu đoạn lặp mang locus gene đó thì trên cùng một chiếc NST sẽ xuất hiện hai vị trí (hai bản sao/allele) của cùng một gene."
+        ],
+        [
+         "Đột biến lặp đoạn có thể dẫn đến lặp gene, tạo điều kiện cho đột biến gene xảy ra.",
+         1,
+         "Các bản sao gene dư thừa từ đột biến lặp đoạn có thể tự do tích lũy đột biến gene qua các thế hệ mà không làm mất chức năng của bản sao gốc, tạo ra gene mới."
+        ]
+       ],
+       "n": 33
+      },
+      {
+       "t": "tf",
+       "s": "Khi xét đột biến số lượng NST, mỗi nhận định dưới đây là đúng hay sai?",
+       "lv": 1,
+       "k": "lt",
+       "st": [
+        [
+         "Không phân li một cặp NST trong giảm phân có thể tạo giao tử thừa hoặc thiếu một NST.",
+         1,
+         "Khi một cặp NST tương đồng không phân li ở giảm phân I (hoặc chromatid không phân li ở giảm phân II) sẽ tạo ra giao tử lệch bội (n + 1) hoặc (n - 1)."
+        ],
+        [
+         "Không phân li toàn bộ NST có thể tạo giao tử không giảm nhiễm.",
+         1,
+         "Nếu toàn bộ bộ NST nhân đôi nhưng không phân li trong giảm phân sẽ tạo ra giao tử lưỡng bội (2n) không giảm nhiễm."
+        ],
+        [
+         "Colchicine có thể cản trở sự hình thành thoi phân bào và được dùng gây đa bội ở thực vật.",
+         1,
+         "Colchicine ức chế sự trùng hợp tubulin tạo vi ống thoi phân bào, khiến bộ NST đã nhân đôi không phân li và tạo ra tế bào đa bội ở thực vật."
+        ],
+        [
+         "Tất cả thể đa bội đều bất thụ hoàn toàn.",
+         0,
+         "Thể đa bội chẵn (4n, 6n…) có các cặp NST tương đồng phân li bình thường trong giảm phân nên vẫn hữu thụ và sinh sản hữu tính bình thường."
+        ]
+       ],
+       "n": 34
+      },
+      {
+       "t": "tf",
+       "s": "Ở một loài thực vật, trên NST số 1 các gene phân bố theo thứ tự A – B – C – D – E – F, còn trên NST số 2 là M – N – P – Q – R. Khi phân tích bốn dòng đột biến, người ta thu được:<br>[table: Cấu trúc NST của bốn dòng đột biến ;; Dòng | Cấu trúc NST sau đột biến ;; I | A – B – C – E – F ;; II | A – B – C – D – D – E – F ;; III | A – B – E – D – C – F ;; IV | Một đoạn của NST số 1 và một đoạn của NST số 2 trao đổi cho nhau]<br>Dựa vào thông tin trên, mỗi nhận định sau đây là Đúng hay Sai?",
+       "lv": 1,
+       "k": "lt",
+       "st": [
+        [
+         "Dòng I mang đột biến mất đoạn, có thể làm giảm số lượng gene trên NST số 1.",
+         1,
+         "Ở dòng I, NST số 1 bị mất đoạn mang gene D nên làm giảm số lượng gene trên NST này."
+        ],
+        [
+         "Dòng II mang đột biến lặp đoạn; việc tăng số bản sao gene D có thể làm thay đổi mức biểu hiện của gene này.",
+         1,
+         "Ở dòng II, đoạn mang gene D lặp lại 2 lần làm tăng liều lượng gene D, có thể làm tăng lượng sản phẩm hoặc gây mất cân bằng biểu hiện gene."
+        ],
+        [
+         "Ở dòng III, gene C đã chuyển sang một nhóm gene liên kết khác vì vị trí của nó trên NST thay đổi.",
+         0,
+         "Dòng III là đột biến đảo đoạn C – D – E thành E – D – C ngay trên NST số 1 nên gene C vẫn nằm trong cùng nhóm gene liên kết số 1."
+        ],
+        [
+         "Ở dòng IV, nếu sự trao đổi đoạn giữa hai NST không tương đồng là cân bằng thì tổng vật chất di truyền của tế bào có thể không thay đổi, nhưng vị trí của một số gene bị thay đổi.",
+         1,
+         "Chuyển đoạn tương hỗ cân bằng giữa NST số 1 và NST số 2 chỉ làm đổi chỗ các đoạn NST giữa hai nhóm liên kết mà không làm mất hay thêm DNA."
+        ]
+       ],
+       "n": 35
+      },
+      {
+       "t": "tf",
+       "s": "Tại một cơ sở tư vấn di truyền, kết quả phân tích NST của ba trường hợp cho thấy:<br>- Một trẻ sơ sinh bị mất một đoạn của NST số 5 và có nhiều biểu hiện bất thường về phát triển.<br>- Một người trưởng thành mang chuyển đoạn tương hỗ giữa hai NST không tương đồng.<br>- Một bệnh nhân mắc bệnh bạch cầu được phát hiện có chuyển đoạn giữa NST số 9 và NST số 22 trong các tế bào tủy xương.<br>Dựa vào thông tin trên và kiến thức về đột biến NST, mỗi nhận định sau đây là Đúng hay Sai?",
+       "lv": 1,
+       "k": "lt",
+       "st": [
+        [
+         "Trường hợp trẻ sơ sinh cho thấy mất đoạn NST có thể gây hậu quả nghiêm trọng do làm mất đồng thời nhiều gene.",
+         1,
+         "Mất đoạn vai ngắn NST số 5 (hội chứng tiếng mèo kêu) làm mất đồng thời nhiều gene quan trọng, gây dị tật và chậm phát triển nghiêm trọng."
+        ],
+        [
+         "Người mang chuyển đoạn tương hỗ sẽ biểu hiện bệnh vì cấu trúc NST đã bị thay đổi.",
+         0,
+         "Người mang chuyển đoạn tương hỗ cân bằng thường không mất vật chất di truyền và các gene vẫn hoạt động bình thường nên kiểu hình hoàn toàn khỏe mạnh."
+        ],
+        [
+         "Người mang chuyển đoạn tương hỗ có thể vẫn khỏe mạnh nhưng có nguy cơ tạo một số giao tử mang lượng vật chất di truyền không cân bằng.",
+         1,
+         "Khi giảm phân, sự phân li của các NST trong cặp chuyển đoạn tương hỗ tạo ra tỉ lệ lớn giao tử thừa/thiếu đoạn NST, dễ gây sảy thai hoặc sinh con dị tật."
+        ],
+        [
+         "Trường hợp bệnh nhân bạch cầu cho thấy đột biến cấu trúc NST xảy ra ở tế bào soma cũng có thể liên quan đến sự phát sinh bệnh.",
+         1,
+         "Đột biến chuyển đoạn giữa NST 9 và NST 22 phát sinh ở tế bào sinh dưỡng (tế bào gốc tạo máu tủy xương) tạo nên NST Philadelphia gây bệnh bạch cầu mạn dòng tủy."
+        ]
+       ],
+       "n": 36
+      },
+      {
+       "t": "tf",
+       "s": "Khi nói về thể đa bội ở thực vật, mỗi phát biểu sau đây là đúng hay sai?",
+       "lv": 1,
+       "k": "lt",
+       "st": [
+        [
+         "Thể đa bội lẻ thường không có khả năng sinh sản hữu tính bình thường.",
+         1,
+         "Thể đa bội lẻ (3n, 5n…) gặp trở ngại trong tiếp hợp và phân li NST ở giảm phân nên tạo ra phần lớn giao tử bất thụ, hầu như không sinh sản hữu tính được."
+        ],
+        [
+         "Thể dị đa bội có thể được hình thành nhờ lai xa kèm đa bội hóa.",
+         1,
+         "Lai xa giữa hai loài khác nhau tạo con lai bất thụ (n<sub>A</sub> + n<sub>B</sub>), sau đó đa bội hóa nhân đôi bộ NST tạo thành thể dị đa bội (2n<sub>A</sub> + 2n<sub>B</sub>) hữu thụ."
+        ],
+        [
+         "Thể tự đa bội có thể được hình thành do sự không phân li của tất cả các NST trong lần nguyên phân đầu tiên của hợp tử.",
+         1,
+         "Khi hợp tử 2n nhân đôi NST thành 4n nhưng thoi phân bào không hình thành ở lần nguyên phân đầu tiên sẽ tạo thành thể tự tứ bội (4n)."
+        ],
+        [
+         "Thể dị đa bội chứa các bộ NST có nguồn gốc từ những loài khác nhau.",
+         1,
+         "Thể dị đa bội mang đồng thời bộ NST lưỡng bội của hai hay nhiều loài khác nhau trong cùng một tế bào."
+        ]
+       ],
+       "n": 37
+      },
+      {
+       "t": "tf",
+       "s": "Ở một loài cây trồng lưỡng bội có 2n = 6, ba cặp NST được kí hiệu I, II và III. Các gene A, B, D lần lượt nằm trên ba cặp NST này và được dùng làm dấu chuẩn để xác định số bản sao NST. Trong quá trình chọn giống bằng nuôi cấy mô, người ta phát hiện một số cây có kiểu hình bất thường. Kết quả đếm NST và xác định số bản sao các gene như sau:<br>[table: Kết quả đếm NST và số bản sao gene ở các cây khảo sát ;; Cây | Số NST trong tế bào | Số bản sao gene A | Số bản sao gene B | Số bản sao gene D ;; P | 7 | 3 | 2 | 2 ;; Q | 7 | 2 | 3 | 2 ;; R | 9 | 3 | 3 | 3 ;; S | 6 | 2 | 2 | 2]<br>Biết mỗi gene chỉ có một vị trí trên cặp NST tương ứng. Mỗi nhận định sau đây là Đúng hay Sai?",
+       "lv": 2,
+       "k": "lt",
+       "st": [
+        [
+         "Cây P và cây Q đều là thể ba nhưng NST thừa thuộc hai cặp NST khác nhau.",
+         1,
+         "Cả cây P và Q đều có 2n + 1 = 7 NST (thể ba), trong đó cây P thừa 1 NST ở cặp I (gene A có 3 bản sao) còn cây Q thừa 1 NST ở cặp II (gene B có 3 bản sao)."
+        ],
+        [
+         "Cây R là thể ba vì mỗi loại NST đều có thêm một chiếc so với cây bình thường.",
+         0,
+         "Cây R có 9 NST và mỗi gene A, B, D đều có 3 bản sao chứng tỏ tế bào có 3n = 9 NST (thể tam bội, mỗi cặp NST có 3 chiếc, tăng thêm 1 chiếc so với dạng lưỡng bội 2n = 6)."
+        ],
+        [
+         "Ở cây P, sự tăng số bản sao gene A là bằng chứng phù hợp với việc cây này thừa một NST thuộc cặp I.",
+         1,
+         "Gene A nằm trên cặp NST I nên việc tế bào có 7 NST và 3 bản sao gene A khẳng định cây P bị lệch bội thể ba ở cặp NST I."
+        ],
+        [
+         "Nếu phát hiện một cây có 7 NST, số bản sao A = 2, B = 2 và D = 3 thì cây đó có thể được xác định là thể ba ở cặp NST III.",
+         1,
+         "Cây có 2n + 1 = 7 NST với số bản sao gene D (nằm trên cặp NST III) tăng lên 3 trong khi A và B vẫn là 2 chứng tỏ cây thừa một NST thuộc cặp III."
+        ]
+       ],
+       "n": 38
+      },
+      {
+       "t": "tf",
+       "s": "Khi nói về thể dị đa bội, mỗi phát biểu sau đây là đúng hay sai?",
+       "lv": 1,
+       "k": "lt",
+       "st": [
+        [
+         "Thể dị đa bội có vai trò quan trọng trong quá trình hình thành loài mới.",
+         1,
+         "Lai xa kèm đa bội hóa tạo ra thể dị đa bội có bộ NST mới cách li sinh sản với cả hai loài bố mẹ, là con đường hình thành loài mới phổ biến ở thực vật."
+        ],
+        [
+         "Thể dị đa bội không thể sinh trưởng, phát triển và sinh sản hữu tính bình thường.",
+         0,
+         "Thể dị đa bội (song nhị bội) có đầy đủ các cặp NST tương đồng của cả hai loài nên sinh trưởng khỏe mạnh và giảm phân sinh sản hữu tính bình thường."
+        ],
+        [
+         "Thể dị đa bội thường gặp ở động vật, ít gặp ở thực vật.",
+         0,
+         "Ở động vật cơ chế xác định giới tính phức tạp và cấu tạo cơ thể chặt chẽ nên đa bội rất hiếm gặp, trái lại thể dị đa bội rất phổ biến ở thực vật."
+        ],
+        [
+         "Thể dị đa bội được hình thành do lai xa kết hợp với đa bội hóa.",
+         1,
+         "Thể dị đa bội phát sinh thông qua phép lai xa giữa hai loài khác nhau kết hợp với sự đa bội hóa nhân đôi toàn bộ bộ NST của con lai."
+        ]
+       ],
+       "n": 39
+      },
+      {
+       "t": "tf",
+       "s": "Quan sát hình ảnh sau và hãy cho biết các nhận xét dưới đây là đúng hay sai?<br>[svg: &lt;svg viewBox=\"0 0 520 135\" width=\"520\" height=\"135\" xmlns=\"http://www.w3.org/2000/svg\"&gt;&lt;rect x=\"12\" y=\"15\" width=\"76\" height=\"85\" rx=\"14\" fill=\"#f9f9f9\" stroke=\"#333\" stroke-width=\"1.6\"/&gt;&lt;circle cx=\"50\" cy=\"57\" r=\"26\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.2\"/&gt;&lt;line x1=\"38\" y1=\"44\" x2=\"62\" y2=\"44\" stroke=\"#111\" stroke-width=\"2.2\"/&gt;&lt;line x1=\"38\" y1=\"53\" x2=\"62\" y2=\"53\" stroke=\"#111\" stroke-width=\"2.2\"/&gt;&lt;line x1=\"42\" y1=\"62\" x2=\"58\" y2=\"62\" stroke=\"#111\" stroke-width=\"2.2\"/&gt;&lt;line x1=\"42\" y1=\"71\" x2=\"58\" y2=\"71\" stroke=\"#111\" stroke-width=\"2.2\"/&gt;&lt;text x=\"50\" y=\"120\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\"&gt;2n = 4&lt;/text&gt;&lt;rect x=\"108\" y=\"15\" width=\"76\" height=\"85\" rx=\"14\" fill=\"#f9f9f9\" stroke=\"#333\" stroke-width=\"1.6\"/&gt;&lt;circle cx=\"146\" cy=\"57\" r=\"26\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.2\"/&gt;&lt;line x1=\"134\" y1=\"44\" x2=\"158\" y2=\"44\" stroke=\"#111\" stroke-width=\"3\"/&gt;&lt;line x1=\"134\" y1=\"53\" x2=\"158\" y2=\"53\" stroke=\"#111\" stroke-width=\"3\"/&gt;&lt;line x1=\"138\" y1=\"62\" x2=\"154\" y2=\"62\" stroke=\"#111\" stroke-width=\"3\"/&gt;&lt;line x1=\"138\" y1=\"71\" x2=\"154\" y2=\"71\" stroke=\"#111\" stroke-width=\"3\"/&gt;&lt;rect x=\"204\" y=\"15\" width=\"76\" height=\"85\" rx=\"14\" fill=\"#f9f9f9\" stroke=\"#333\" stroke-width=\"1.6\"/&gt;&lt;line x1=\"242\" y1=\"22\" x2=\"242\" y2=\"92\" stroke=\"#777\" stroke-dasharray=\"3,2\"/&gt;&lt;text x=\"242\" y=\"42\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#111\"&gt;X&lt;/text&gt;&lt;text x=\"242\" y=\"56\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#111\"&gt;X&lt;/text&gt;&lt;text x=\"242\" y=\"70\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#111\"&gt;x&lt;/text&gt;&lt;text x=\"242\" y=\"83\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#111\"&gt;x&lt;/text&gt;&lt;rect x=\"300\" y=\"15\" width=\"76\" height=\"85\" rx=\"14\" fill=\"#f9f9f9\" stroke=\"#333\" stroke-width=\"1.6\"/&gt;&lt;text x=\"320\" y=\"42\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\"&gt;&amp;lt;&lt;/text&gt;&lt;text x=\"320\" y=\"56\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\"&gt;&amp;lt;&lt;/text&gt;&lt;text x=\"320\" y=\"70\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\"&gt;&amp;lt;&lt;/text&gt;&lt;text x=\"320\" y=\"84\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#111\"&gt;x&lt;/text&gt;&lt;text x=\"356\" y=\"42\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\"&gt;&amp;gt;&lt;/text&gt;&lt;text x=\"356\" y=\"56\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\"&gt;&amp;gt;&lt;/text&gt;&lt;text x=\"356\" y=\"70\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\"&gt;&amp;gt;&lt;/text&gt;&lt;rect x=\"396\" y=\"15\" width=\"112\" height=\"85\" rx=\"18\" fill=\"#f9f9f9\" stroke=\"#333\" stroke-width=\"1.6\"/&gt;&lt;line x1=\"452\" y1=\"15\" x2=\"452\" y2=\"100\" stroke=\"#333\" stroke-width=\"1.6\"/&gt;&lt;circle cx=\"424\" cy=\"57\" r=\"20\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.2\"/&gt;&lt;line x1=\"415\" y1=\"46\" x2=\"433\" y2=\"46\" stroke=\"#111\" stroke-width=\"2\"/&gt;&lt;line x1=\"415\" y1=\"53\" x2=\"433\" y2=\"53\" stroke=\"#111\" stroke-width=\"2\"/&gt;&lt;line x1=\"417\" y1=\"60\" x2=\"431\" y2=\"60\" stroke=\"#111\" stroke-width=\"2\"/&gt;&lt;line x1=\"417\" y1=\"66\" x2=\"431\" y2=\"66\" stroke=\"#111\" stroke-width=\"2\"/&gt;&lt;line x1=\"417\" y1=\"72\" x2=\"431\" y2=\"72\" stroke=\"#111\" stroke-width=\"2\"/&gt;&lt;circle cx=\"480\" cy=\"57\" r=\"20\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.2\"/&gt;&lt;line x1=\"471\" y1=\"50\" x2=\"489\" y2=\"50\" stroke=\"#111\" stroke-width=\"2\"/&gt;&lt;line x1=\"471\" y1=\"58\" x2=\"489\" y2=\"58\" stroke=\"#111\" stroke-width=\"2\"/&gt;&lt;line x1=\"473\" y1=\"66\" x2=\"487\" y2=\"66\" stroke=\"#111\" stroke-width=\"2\"/&gt;&lt;text x=\"424\" y=\"120\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\"&gt;2n + 1 = 5&lt;/text&gt;&lt;text x=\"484\" y=\"120\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\"&gt;2n - 1 = 3&lt;/text&gt;&lt;/svg&gt;]",
+       "lv": 1,
+       "k": "lt",
+       "st": [
+        [
+         "Có thể hình thành các dòng tế bào có bộ NST khác nhau trong cùng cơ thể.",
+         1,
+         "Đột biến không phân li NST trong nguyên phân của tế bào sinh dưỡng tạo ra các tế bào con lệch bội (2n + 1 và 2n - 1) cùng tồn tại song song với các tế bào bình thường (2n) trong một cơ thể."
+        ],
+        [
+         "Hiện tượng này có thể tạo thể khảm.",
+         1,
+         "Cơ thể mang đồng thời cả dòng tế bào bình thường (2n) và dòng tế bào đột biến lệch bội (2n + 1, 2n - 1) phát sinh từ nguyên phân được gọi là thể khảm."
+        ],
+        [
+         "Đột biến xảy ra trong nguyên phân luôn được truyền cho mọi tế bào của cơ thể.",
+         0,
+         "Chỉ những tế bào con cháu được sinh ra từ tế bào bị đột biến mới mang bộ NST đột biến, các dòng tế bào khác của cơ thể vẫn mang bộ NST 2n bình thường."
+        ],
+        [
+         "Hậu quả phụ thuộc thời điểm và dòng tế bào xảy ra không phân li.",
+         1,
+         "Đột biến xảy ra càng sớm trong quá trình phát triển phôi thì tỉ lệ tế bào đột biến càng lớn và ảnh hưởng kiểu hình càng rõ rệt."
+        ]
+       ],
+       "n": 40
+      },
+      {
+       "t": "tf",
+       "s": "Một nhóm nghiên cứu xử lí mô phân sinh cây lưỡng bội bằng colchicine. Sau xử lí, một số tế bào có bộ NST tăng từ 2n lên 4n, mỗi phát biểu sau đây là đúng hay sai?<br>[svg: &lt;svg viewBox=\"0 0 490 140\" width=\"490\" height=\"140\" xmlns=\"http://www.w3.org/2000/svg\"&gt;&lt;defs&gt;&lt;marker id=\"arr10\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"&gt;&lt;path d=\"M0,0 L8,4 L0,8 z\" fill=\"#333\"/&gt;&lt;/marker&gt;&lt;/defs&gt;&lt;text x=\"70\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#111\"&gt;Tế bào 2n kép&lt;/text&gt;&lt;circle cx=\"70\" cy=\"75\" r=\"46\" fill=\"#f9f9f9\" stroke=\"#333\" stroke-width=\"1.6\"/&gt;&lt;circle cx=\"70\" cy=\"75\" r=\"32\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.2\"/&gt;&lt;text x=\"58\" y=\"72\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111\"&gt;X&lt;/text&gt;&lt;text x=\"82\" y=\"72\" text-anchor=\"middle\" font-size=\"18\" fill=\"#555\"&gt;X&lt;/text&gt;&lt;text x=\"60\" y=\"94\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#111\"&gt;x&lt;/text&gt;&lt;text x=\"80\" y=\"94\" text-anchor=\"middle\" font-size=\"15\" fill=\"#555\"&gt;x&lt;/text&gt;&lt;line x1=\"122\" y1=\"75\" x2=\"178\" y2=\"75\" stroke=\"#333\" stroke-width=\"1.8\" marker-end=\"url(#arr10)\"/&gt;&lt;circle cx=\"230\" cy=\"75\" r=\"46\" fill=\"#f9f9f9\" stroke=\"#333\" stroke-width=\"1.6\"/&gt;&lt;line x1=\"230\" y1=\"32\" x2=\"230\" y2=\"118\" stroke=\"#777\" stroke-dasharray=\"3,2\"/&gt;&lt;text x=\"206\" y=\"80\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111\"&gt;X&lt;/text&gt;&lt;text x=\"222\" y=\"80\" text-anchor=\"middle\" font-size=\"18\" fill=\"#555\"&gt;X&lt;/text&gt;&lt;text x=\"238\" y=\"80\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#111\"&gt;x&lt;/text&gt;&lt;text x=\"252\" y=\"80\" text-anchor=\"middle\" font-size=\"15\" fill=\"#555\"&gt;x&lt;/text&gt;&lt;line x1=\"282\" y1=\"75\" x2=\"352\" y2=\"75\" stroke=\"#333\" stroke-width=\"1.8\" marker-end=\"url(#arr10)\"/&gt;&lt;text x=\"317\" y=\"65\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#111\"&gt;Colchicine&lt;/text&gt;&lt;circle cx=\"410\" cy=\"75\" r=\"46\" fill=\"#f9f9f9\" stroke=\"#333\" stroke-width=\"1.6\"/&gt;&lt;circle cx=\"410\" cy=\"75\" r=\"34\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.2\"/&gt;&lt;line x1=\"390\" y1=\"54\" x2=\"390\" y2=\"72\" stroke=\"#111\" stroke-width=\"2.2\"/&gt;&lt;line x1=\"402\" y1=\"54\" x2=\"402\" y2=\"72\" stroke=\"#111\" stroke-width=\"2.2\"/&gt;&lt;line x1=\"416\" y1=\"54\" x2=\"416\" y2=\"72\" stroke=\"#666\" stroke-width=\"2.2\"/&gt;&lt;line x1=\"428\" y1=\"54\" x2=\"428\" y2=\"72\" stroke=\"#666\" stroke-width=\"2.2\"/&gt;&lt;line x1=\"392\" y1=\"80\" x2=\"392\" y2=\"96\" stroke=\"#111\" stroke-width=\"2\"/&gt;&lt;line x1=\"403\" y1=\"80\" x2=\"403\" y2=\"96\" stroke=\"#111\" stroke-width=\"2\"/&gt;&lt;line x1=\"416\" y1=\"80\" x2=\"416\" y2=\"96\" stroke=\"#666\" stroke-width=\"2\"/&gt;&lt;line x1=\"427\" y1=\"80\" x2=\"427\" y2=\"96\" stroke=\"#666\" stroke-width=\"2\"/&gt;&lt;text x=\"410\" y=\"136\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#111\"&gt;Tế bào 4n&lt;/text&gt;&lt;/svg&gt;]",
+       "lv": 1,
+       "k": "lt",
+       "st": [
+        [
+         "Colchicine có thể cản trở sự hình thành thoi phân bào.",
+         1,
+         "Colchicine ức chế quá trình hình thành các vi ống của thoi vô sắc trong phân bào."
+        ],
+        [
+         "DNA có thể đã nhân đôi nhưng các NST không phân li bình thường.",
+         1,
+         "Tế bào vẫn trải qua pha S nhân đôi DNA tạo bộ NST kép 4n, nhưng do không có thoi phân bào nên các chromatid không phân li về hai cực."
+        ],
+        [
+         "Các tế bào 4n là thể lệch bội.",
+         0,
+         "Tế bào 4n tăng thêm trọn vẹn hai bộ NST đơn bội (tăng theo bội số của n) nên thuộc thể tự đa bội (tứ bội) chứ không phải thể lệch bội."
+        ],
+        [
+         "Phương pháp này có thể được ứng dụng để tạo cây đa bội.",
+         1,
+         "Xử lí đỉnh sinh trưởng hoặc hạt nảy mầm bằng dung dịch colchicine là phương pháp nhân tạo phổ biến để tạo giống cây trồng đa bội (tứ bội 4n)."
+        ]
+       ],
+       "n": 41
+      },
+      {
+       "t": "tf",
+       "s": "Ở một loài có bộ NST lưỡng bội 2n = 10, một tế bào sinh dục tiến hành giảm phân. Khi quan sát một tế bào ở lần phân bào thứ hai, người ta thu được hình dưới đây. Trong hình, mỗi cấu trúc màu đen đang di chuyển về cực tế bào là một NST đơn. Biết rằng tế bào ban đầu chỉ nhân đôi NST một lần trước khi bước vào giảm phân và không xảy ra đột biến cấu trúc NST. Mỗi nhận định sau đây là Đúng hay Sai?<br>[svg: &lt;svg viewBox=\"0 0 220 140\" width=\"220\" height=\"140\" xmlns=\"http://www.w3.org/2000/svg\"&gt;&lt;ellipse cx=\"110\" cy=\"70\" rx=\"95\" ry=\"56\" fill=\"#f9f9f9\" stroke=\"#333\" stroke-width=\"1.8\"/&gt;&lt;text x=\"68\" y=\"36\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#111\"&gt;&amp;lt;&lt;/text&gt;&lt;text x=\"64\" y=\"50\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#111\"&gt;&amp;lt;&lt;/text&gt;&lt;text x=\"62\" y=\"64\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#111\"&gt;&amp;lt;&lt;/text&gt;&lt;text x=\"62\" y=\"78\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#111\"&gt;&amp;lt;&lt;/text&gt;&lt;text x=\"64\" y=\"92\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#111\"&gt;&amp;lt;&lt;/text&gt;&lt;text x=\"68\" y=\"106\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#111\"&gt;&amp;lt;&lt;/text&gt;&lt;text x=\"152\" y=\"36\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#111\"&gt;&amp;gt;&lt;/text&gt;&lt;text x=\"156\" y=\"50\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#111\"&gt;&amp;gt;&lt;/text&gt;&lt;text x=\"158\" y=\"64\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#111\"&gt;&amp;gt;&lt;/text&gt;&lt;text x=\"158\" y=\"78\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#111\"&gt;&amp;gt;&lt;/text&gt;&lt;text x=\"156\" y=\"92\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#111\"&gt;&amp;gt;&lt;/text&gt;&lt;text x=\"152\" y=\"106\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#111\"&gt;&amp;gt;&lt;/text&gt;&lt;/svg&gt;]",
+       "lv": 2,
+       "k": "lt",
+       "st": [
+        [
+         "Tế bào trong hình đang ở kì sau II của giảm phân.",
+         1,
+         "Các NST đơn (chromatid đã tách tâm động) đang phân li về hai cực của tế bào ở lần phân bào thứ hai chứng tỏ tế bào đang ở kì sau II của giảm phân."
+        ],
+        [
+         "Số NST quan sát được cho thấy tế bào này được hình thành từ một tế bào con có n + 1 NST sau giảm phân I.",
+         1,
+         "Loài có 2n = 10 (n = 5), trong hình có 6 NST đơn đang tiến về mỗi cực chứng tỏ tế bào trước khi bước vào kì sau II có 6 NST kép (n + 1 = 6)."
+        ],
+        [
+         "Hiện tượng trên có thể là hậu quả của 1 cặp NST tương đồng không phân li ở giảm phân I.",
+         1,
+         "Khi 1 cặp NST tương đồng không phân li ở giảm phân I sẽ tạo ra một tế bào con có n + 1 = 6 NST kép và một tế bào con có n - 1 = 4 NST kép."
+        ],
+        [
+         "Nếu cặp NST tương đồng không phân li ở giảm phân I và giảm phân II diễn ra bình thường, bốn giao tử tạo ra từ tế bào sinh dục ban đầu đều có số lượng NST bất thường.",
+         1,
+         "Một tế bào sinh dục 2n = 10 có 1 cặp NST không phân li ở giảm phân I sẽ tạo ra 2 giao tử thừa NST (n + 1 = 6) và 2 giao tử thiếu NST (n - 1 = 4), cả 4 giao tử đều lệch bội."
+        ]
+       ],
+       "n": 42
+      },
+      {
+       "t": "tf",
+       "s": "Bộ NST lưỡng bội của một loài thực vật hạt kín, có 6 cặp NST kí hiệu là I, II, III, IV, V, VI. Khi khảo sát một quần thể của loài này người ta phát hiện có bốn thể đột biến kí hiệu là A, B, C, D. Phân tích tế bào của bốn thể đột biến trên người ta thu được kết quả ở hình bên. Dựa vào thông tin hãy cho biết các nhận định dưới đây đúng hay sai?<br>[table: Số lượng NST đếm được ở từng cặp của bốn thể đột biến ;; Thể đột biến | I | II | III | IV | V | VI ;; A | 3 | 3 | 3 | 3 | 3 | 3 ;; B | 4 | 4 | 4 | 4 | 4 | 4 ;; C | 4 | 2 | 4 | 2 | 2 | 2 ;; D | 2 | 2 | 2 | 3 | 2 | 2]",
+       "lv": 1,
+       "k": "lt",
+       "st": [
+        [
+         "Bộ NST lưỡng bội của loài này là 2n = 12.",
+         1,
+         "Loài có 6 cặp NST tương đồng nên bộ NST lưỡng bội bình thường là 2n = 6 × 2 = 12."
+        ],
+        [
+         "Thể đột biến A là thể tam bội, thể đột biến B là thể tứ bội.",
+         1,
+         "Thể đột biến A có 3 NST ở cả 6 cặp (3n = 18, thể tam bội) còn thể đột biến B có 4 NST ở cả 6 cặp (4n = 24, thể tứ bội)."
+        ],
+        [
+         "Kí hiệu của thể đột biến C là 2n + 2 + 2.",
+         1,
+         "Thể đột biến C có 4 NST ở cặp I và 4 NST ở cặp III trong khi các cặp còn lại đều có 2 NST (thể bốn kép), được kí hiệu là 2n + 2 + 2."
+        ],
+        [
+         "Thể đột biến B có sức sống mạnh hơn thể đột biến A, nhưng yếu hơn thể đột biến C.",
+         0,
+         "Thể tứ bội B (4n) có bộ NST chẵn cân bằng nên sinh trưởng, phát triển mạnh và sức sống cao hơn cả thể tam bội A (3n) lẫn thể lệch bội C (2n + 2 + 2)."
+        ]
+       ],
+       "n": 43
+      },
+      {
+       "t": "tf",
+       "s": "Dưới đây là hình ảnh trạng thái các NST trong cặp tương đồng. Quan sát hình ảnh và cho biết các nhận xét dưới đây là đúng hay sai?<br>[svg: &lt;svg viewBox=\"0 0 420 155\" width=\"420\" height=\"155\" xmlns=\"http://www.w3.org/2000/svg\"&gt;&lt;rect x=\"45\" y=\"15\" width=\"12\" height=\"105\" rx=\"6\" fill=\"#555\" stroke=\"#222\" stroke-width=\"1.4\"/&gt;&lt;circle cx=\"51\" cy=\"65\" r=\"4\" fill=\"#fff\" stroke=\"#222\"/&gt;&lt;rect x=\"75\" y=\"15\" width=\"12\" height=\"105\" rx=\"6\" fill=\"#555\" stroke=\"#222\" stroke-width=\"1.4\"/&gt;&lt;circle cx=\"81\" cy=\"65\" r=\"4\" fill=\"#fff\" stroke=\"#222\"/&gt;&lt;text x=\"66\" y=\"142\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#111\"&gt;a)&lt;/text&gt;&lt;rect x=\"165\" y=\"15\" width=\"12\" height=\"105\" rx=\"6\" fill=\"#555\" stroke=\"#222\" stroke-width=\"1.4\"/&gt;&lt;circle cx=\"171\" cy=\"65\" r=\"4\" fill=\"#fff\" stroke=\"#222\"/&gt;&lt;rect x=\"195\" y=\"15\" width=\"12\" height=\"105\" rx=\"6\" fill=\"#555\" stroke=\"#222\" stroke-width=\"1.4\"/&gt;&lt;circle cx=\"201\" cy=\"65\" r=\"4\" fill=\"#fff\" stroke=\"#222\"/&gt;&lt;rect x=\"225\" y=\"15\" width=\"12\" height=\"105\" rx=\"6\" fill=\"#555\" stroke=\"#222\" stroke-width=\"1.4\"/&gt;&lt;circle cx=\"231\" cy=\"65\" r=\"4\" fill=\"#fff\" stroke=\"#222\"/&gt;&lt;text x=\"201\" y=\"142\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#111\"&gt;b)&lt;/text&gt;&lt;rect x=\"315\" y=\"15\" width=\"12\" height=\"105\" rx=\"6\" fill=\"#555\" stroke=\"#222\" stroke-width=\"1.4\"/&gt;&lt;circle cx=\"321\" cy=\"65\" r=\"4\" fill=\"#fff\" stroke=\"#222\"/&gt;&lt;rect x=\"345\" y=\"25\" width=\"12\" height=\"75\" rx=\"6\" fill=\"#555\" stroke=\"#222\" stroke-width=\"1.4\"/&gt;&lt;circle cx=\"351\" cy=\"65\" r=\"4\" fill=\"#fff\" stroke=\"#222\"/&gt;&lt;text x=\"336\" y=\"142\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#111\"&gt;c)&lt;/text&gt;&lt;/svg&gt;]",
+       "lv": 1,
+       "k": "lt",
+       "st": [
+        [
+         "Hình (b), (c) là đột biến cấu trúc NST.",
+         0,
+         "Hình (b) có 3 NST tương đồng là đột biến số lượng NST (thể ba), chỉ có hình (c) có một NST bị ngắn đi là đột biến cấu trúc NST (mất đoạn)."
+        ],
+        [
+         "Trong tế bào sinh dưỡng của cá thể này NST tồn tại thành cặp tương đồng.",
+         0,
+         "Ở hình (b) NST tồn tại thành bộ ba chiếc tương đồng chứ không phải thành từng cặp hai chiếc."
+        ],
+        [
+         "Đột biến số lượng NST có thể do sự kết hợp giữa giao tử bình thường và giao tử thừa 1 NST.",
+         1,
+         "Sự thụ tinh giữa giao tử bình thường (n) và giao tử lệch bội thừa 1 NST (n + 1) tạo ra hợp tử thể ba (2n + 1) như minh họa ở hình (b)."
+        ],
+        [
+         "Đột biến cấu trúc NST sẽ làm cho NST ngắn hơn bình thường (hình c).",
+         1,
+         "Đột biến mất đoạn làm mất một phần vật chất di truyền trên NST nên làm kích thước NST ngắn lại so với NST bình thường (hình c)."
+        ]
+       ],
+       "n": 44
+      },
+      {
+       "t": "tf",
+       "s": "Trong một chương trình chọn giống cây trồng, các nhà nghiên cứu phát hiện ba dòng đột biến và thu được kết quả sau:<br>[table: Kết quả quan sát ba dòng đột biến cây trồng ;; Dòng | Biến đổi NST | Kết quả quan sát ;; I | Lặp đoạn chứa gene M | Số bản sao gene M tăng, lượng sản phẩm của gene M cao hơn ;; II | Đảo một đoạn NST | Không mất gene nhưng trật tự một số gene bị thay đổi ;; III | Chuyển đoạn tương hỗ giữa hai NST không tương đồng | Cây sinh trưởng bình thường nhưng tỉ lệ hạt hữu thụ giảm]<br>Dựa vào thông tin trên và kiến thức về đột biến cấu trúc NST, mỗi nhận định sau đây là Đúng hay Sai?",
+       "lv": 1,
+       "k": "lt",
+       "st": [
+        [
+         "Ở dòng I, sự tăng số bản sao gene có thể làm thay đổi mức biểu hiện của gene M.",
+         1,
+         "Lặp đoạn làm tăng số lượng bản sao của gene M dẫn đến tăng lượng sản phẩm (mRNA, protein) được tổng hợp."
+        ],
+        [
+         "Ở dòng II, tất cả các gene nằm trong đoạn đảo đều chuyển sang một nhóm gene liên kết khác.",
+         0,
+         "Đột biến đảo đoạn xảy ra trong phạm vi một NST nên các gene vẫn thuộc nhóm gene liên kết ban đầu, không chuyển sang NST khác."
+        ],
+        [
+         "Các bản sao gene được tạo ra do lặp đoạn có thể tích lũy những biến đổi khác nhau qua nhiều thế hệ, qua đó góp phần hình thành gene có chức năng mới trong tiến hóa.",
+         1,
+         "Lặp đoạn tạo ra các bản sao gene dự phòng; đột biến trên bản sao phụ không làm mất chức năng của gene gốc nên dễ tích lũy biến dị và tiến hóa thành gene mới."
+        ],
+        [
+         "Ở dòng III, cây có thể sinh trưởng bình thường vì chuyển đoạn tương hỗ không nhất thiết làm mất vật chất di truyền.",
+         1,
+         "Chuyển đoạn tương hỗ cân bằng chỉ hoán đổi vị trí đoạn NST giữa hai NST không tương đồng mà không làm mất gene nên cây vẫn sinh trưởng bình thường, chỉ giảm độ hữu thụ khi giảm phân."
+        ]
+       ],
+       "n": 45
+      },
+      {
+       "t": "sa",
+       "s": "Ở người xét các bệnh và hội chứng bệnh sau đây<br>(1) Bệnh thiếu máu hồng cầu hình liềm<br>(2) Bệnh phenylketonuria<br>(3) Hội chứng Down<br>(4) Bệnh mù màu đỏ và màu lục<br>(5) Bệnh máu khó đông<br>(6) Bệnh bạch tạng<br>(7) Hội chứng Klinefelter<br>(8) Hội chứng Turner<br>Có bao nhiêu bệnh, hội chứng bệnh liên quan đến đột biến số lượng NST?",
+       "lv": 1,
+       "k": "lt",
+       "a": "0003",
+       "e": "Có 3 hội chứng bệnh liên quan đến đột biến số lượng NST (lệch bội) là (3) Hội chứng Down (thể ba NST 21), (7) Hội chứng Klinefelter (XXY) và (8) Hội chứng Turner (XO); các bệnh còn lại đều do đột biến gene.",
+       "n": 46
+      },
+      {
+       "t": "sa",
+       "s": "Một loài động vật có 4 cặp NST được kí hiệu là Aa, Bb, Dd và E. Trong các cơ thể có bộ NST sau đây, có bao nhiêu thể ba?<br>I. AaaBbDdE.<br>II. ABbDdE.<br>III. AaBBbDdE.<br>IV. AaBbDdE.<br>V. AaBbDdEe.<br>VI. AaBbDddE.",
+       "lv": 1,
+       "k": "lt",
+       "a": "0003",
+       "e": "So với cơ thể lưỡng bội bình thường của đề là IV (AaBbDdE), các thể ba (2n + 1) thừa một NST ở một cặp gồm I (AaaBbDdE thừa a), III (AaBBbDdE thừa B) và VI (AaBbDddE thừa d), tổng cộng có 3 thể ba.",
+       "n": 47
+      },
+      {
+       "t": "sa",
+       "s": "Một loài thực vật lưỡng bội có 12 nhóm gene liên kết. Giả sử có 6 thể đột biến của loài này được kí hiệu từ I đến VI có số lượng NST ở kì giữa trong mỗi tế bào sinh dưỡng như sau:<br>[table: Số NST ở kì giữa trong tế bào sinh dưỡng của các thể đột biến ;; Thể đột biến | I | II | III | IV | V | VI ;; Số NST trong tế bào sinh dưỡng | 48 | 84 | 72 | 36 | 60 | 108]<br>Cho biết số lượng NST trong tất cả các cặp ở mỗi tế bào của mỗi thể đột biến là bằng nhau. Trong các thể đột biến trên, có bao nhiêu thể đột biến đa bội chẵn?",
+       "lv": 1,
+       "k": "tt",
+       "a": "0002",
+       "e": "Loài có 12 nhóm gene liên kết nên n = 12; ở kì giữa mỗi NST gồm 2 chromatid dính ở tâm động nên số NST đếm được vẫn bằng số NST của thể đột biến: I = 48 (4n), II = 84 (7n), III = 72 (6n), IV = 36 (3n), V = 60 (5n), VI = 108 (9n), vậy có 2 thể đa bội chẵn là I (4n) và III (6n).",
+       "n": 48
+      },
+      {
+       "t": "sa",
+       "s": "Ở dưa hấu có 2n = 22, người ta tạo cây tứ bội rồi lai cây tứ bội với cây lưỡng bội. Cây con tam bội được tạo ra có bao nhiêu NST trong một tế bào sinh dưỡng?",
+       "lv": 1,
+       "k": "tt",
+       "a": "0033",
+       "e": "Dưa hấu có bộ NST lưỡng bội 2n = 22 nên bộ NST đơn bội n = 11; cây con tam bội (3n) được tạo ra từ phép lai 4n × 2n có số NST trong tế bào sinh dưỡng là 3 × 11 = 33 NST.",
+       "n": 49
+      },
+      {
+       "t": "sa",
+       "s": "Ở một loài cây trồng lưỡng bội có 2n = 8, bốn cặp NST được kí hiệu I, II, III và IV. Trong quá trình chọn giống, người ta phát hiện 6 cây có biểu hiện bất thường và tiến hành phân tích số lượng NST bằng các dấu chuẩn đặc hiệu cho từng cặp NST.<br>[table: Số lượng NST từng cặp ở 6 cây khảo sát ;; Cây | NST I | NST II | NST III | NST IV ;; 1 | 2 | 2 | 3 | 2 ;; 2 | 2 | 2 | 2 | 2 ;; 3 | 3 | 2 | 2 | 2 ;; 4 | 3 | 3 | 2 | 2 ;; 5 | 2 | 3 | 2 | 2 ;; 6 | 3 | 3 | 3 | 3]<br>Biết mỗi số trong bảng biểu thị số NST thuộc nhóm tương ứng có mặt trong tế bào soma. Theo lí thuyết, trong 6 cây trên có bao nhiêu cây thuộc thể ba 2n + 1?",
+       "lv": 1,
+       "k": "tt",
+       "a": "0003",
+       "e": "Cây thuộc thể ba (2n + 1 = 9) chỉ thừa 1 NST ở duy nhất một cặp trong khi 3 cặp còn lại đều có 2 NST, gồm Cây 1 (thừa ở NST III), Cây 3 (thừa ở NST I) và Cây 5 (thừa ở NST II), tổng cộng có 3 cây.",
+       "n": 50
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
