@@ -1,0 +1,219 @@
+{
+ "id": "su-cac-cau-ngoai-le",
+ "subject": "Lịch sử",
+ "name": "Các câu ngoài lề",
+ "chapters": [
+  {
+   "name": "HỌC KÌ 1",
+   "lessons": [
+    {
+     "id": "cac-cau-ngoai-le",
+     "name": "Các câu ngoài lề",
+     "qs": [
+      {
+       "t": "mc",
+       "s": "Tuyên bố Băng Cốc (1967) đề ra mục tiêu nào sau đây của ASEAN?",
+       "o": [
+        "Xây dựng liên minh quân sự chống lại các nước lớn.",
+        "Xây dựng một cộng đồng thịnh vượng và hoà bình ở Đông Nam Á.",
+        "Thành lập khu vực mậu dịch tự do AFTA.",
+        "Tuyên bố Đông Nam Á là khu vực trung lập vĩnh viễn."
+       ],
+       "a": 1,
+       "e": "Tuyên bố Băng Cốc (1967) nêu mục tiêu xây dựng một cộng đồng thịnh vượng và hoà bình ở Đông Nam Á.",
+       "n": 1
+      },
+      {
+       "t": "mc",
+       "s": "Ý tưởng xây dựng Cộng đồng ASEAN được thể hiện rõ trong văn kiện nào, được thông qua tại Hội nghị không chính thức ở Ma-lai-xi-a (1997)?",
+       "o": [
+        "Hiệp ước Ba-li (1976).",
+        "Tuyên bố Ba-li II (2003).",
+        "Tầm nhìn ASEAN 2020.",
+        "Hiến chương ASEAN (2007)."
+       ],
+       "a": 2,
+       "e": "Tầm nhìn ASEAN 2020 nêu rõ việc xây dựng Cộng đồng ASEAN.",
+       "n": 2
+      },
+      {
+       "t": "mc",
+       "s": "Cộng đồng ASEAN được xây dựng trên ba trụ cột nào?",
+       "o": [
+        "Chính trị – an ninh; kinh tế; khoa học – công nghệ.",
+        "Quân sự; kinh tế; văn hoá.",
+        "Chính trị – an ninh; kinh tế; văn hoá – xã hội.",
+        "Chính trị; văn hoá – giáo dục; môi trường."
+       ],
+       "a": 2,
+       "e": "Ba trụ cột của Cộng đồng ASEAN là Chính trị – An ninh, Kinh tế và Văn hoá – Xã hội.",
+       "n": 3
+      },
+      {
+       "t": "mc",
+       "s": "Cộng đồng ASEAN chính thức được thành lập từ ngày nào?",
+       "lv": 1,
+       "o": [
+        "22-11-2015",
+        "31-12-2015",
+        "8-8-1967",
+        "1-1-2016"
+       ],
+       "a": 1,
+       "e": "Ngày 22-11-2015, các nhà lãnh đạo ký Tuyên bố Cu-a-la Lăm-pơ, và Cộng đồng ASEAN chính thức thành lập từ 31-12-2015. Ngày 22-11 là ngày ký tuyên bố, không phải ngày thành lập.",
+       "n": 4
+      },
+      {
+       "t": "mc",
+       "s": "Tầm nhìn ASEAN sau năm 2025 bổ sung nội dung hợp tác nào sau đây?",
+       "o": [
+        "Hợp tác quân sự chung trong khu vực.",
+        "Chuyển đổi số, phát triển kinh tế số và kinh tế xanh.",
+        "Thành lập liên minh tiền tệ chung.",
+        "Xoá bỏ hoàn toàn biên giới giữa các nước thành viên."
+       ],
+       "a": 1,
+       "e": "Hội nghị cấp cao ASEAN lần thứ 37 (2020) thông qua Tầm nhìn sau năm 2025, bổ sung hợp tác về chuyển đổi số, kinh tế số và kinh tế xanh.",
+       "n": 5
+      },
+      {
+       "t": "mc",
+       "s": "Kế hoạch Tổng thể xây dựng Cộng đồng Văn hoá – Xã hội ASEAN (2009) xác định bao nhiêu nội dung chính?",
+       "lv": 1,
+       "o": [
+        "4",
+        "5",
+        "6",
+        "8"
+       ],
+       "a": 2,
+       "e": "Kế hoạch này xác định sáu nội dung chính, trong đó có phát triển con người, phúc lợi và bảo hiểm xã hội, bền vững về môi trường.",
+       "n": 6
+      },
+      {
+       "t": "mc",
+       "s": "Ngày 13-8-1945, Trung ương Đảng và Tổng bộ Việt Minh đã thành lập tổ chức nào và ban bố văn kiện nào?",
+       "o": [
+        "Đội Việt Nam Tuyên truyền Giải phóng quân; Chỉ thị Toàn dân kháng chiến.",
+        "Uỷ ban Khởi nghĩa toàn quốc; Quân lệnh số 1.",
+        "Mặt trận Liên Việt; Lời kêu gọi toàn quốc kháng chiến.",
+        "Uỷ ban Dân tộc giải phóng Việt Nam; Tuyên ngôn Độc lập."
+       ],
+       "a": 1,
+       "e": "Ngày 13-8-1945, Trung ương Đảng và Tổng bộ Việt Minh thành lập Uỷ ban Khởi nghĩa toàn quốc và ban bố Quân lệnh số 1.",
+       "n": 7
+      },
+      {
+       "t": "mc",
+       "s": "Đại hội Quốc dân họp tại Tân Trào (16-8-1945) đã thông qua chủ trương nào?",
+       "lv": 1,
+       "o": [
+        "Thành lập Mặt trận Liên Việt.",
+        "Thông qua 10 chính sách của Việt Minh.",
+        "Ký Hiệp định Sơ bộ với Chính phủ Pháp.",
+        "Phát động kháng chiến toàn quốc."
+       ],
+       "a": 1,
+       "e": "Đại hội Quốc dân Tân Trào thông qua 10 chính sách của Việt Minh và bầu ra Uỷ ban Dân tộc giải phóng Việt Nam do Hồ Chí Minh làm Chủ tịch.",
+       "n": 8
+      },
+      {
+       "t": "mc",
+       "s": "Trong Cách mạng tháng Tám, sự kiện nào diễn ra sớm nhất?",
+       "lv": 1,
+       "o": [
+        "Khởi nghĩa giành chính quyền ở Hà Nội (19-8-1945).",
+        "Khởi nghĩa giành chính quyền ở Huế (23-8-1945).",
+        "Nhân dân Bắc Giang, Hải Dương, Hà Tĩnh, Quảng Nam giành chính quyền ở tỉnh lị (18-8-1945).",
+        "Khởi nghĩa giành chính quyền ở Sài Gòn (25-8-1945)."
+       ],
+       "a": 2,
+       "e": "Ngày 18-8-1945, nhân dân các tỉnh Bắc Giang, Hải Dương, Hà Tĩnh và Quảng Nam giành chính quyền ở tỉnh lị sớm nhất trong cả nước.",
+       "n": 9
+      },
+      {
+       "t": "mc",
+       "s": "Sự kiện nào diễn ra ngày 30-8-1945?",
+       "o": [
+        "Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập.",
+        "Vua Bảo Đại tuyên bố thoái vị, chế độ phong kiến Việt Nam hoàn toàn sụp đổ.",
+        "Nhật Hoàng tuyên bố đầu hàng Đồng minh không điều kiện.",
+        "Quân Pháp đánh chiếm Nam Bộ."
+       ],
+       "a": 1,
+       "e": "Ngày 30-8-1945, vua Bảo Đại tuyên bố thoái vị, chế độ phong kiến Việt Nam hoàn toàn sụp đổ.",
+       "n": 10
+      },
+      {
+       "t": "mc",
+       "s": "Hiệp định Sơ bộ (6-3-1946) được kí kết giữa Việt Nam Dân chủ Cộng hoà với",
+       "o": [
+        "Liên Xô.",
+        "Chính phủ Pháp.",
+        "Hoa Kì.",
+        "Vương quốc Anh."
+       ],
+       "a": 1,
+       "e": "Ngày 6-3-1946, đại diện Chính phủ Việt Nam Dân chủ Cộng hoà và đại diện Chính phủ Pháp kí Hiệp định Sơ bộ.",
+       "n": 11
+      },
+      {
+       "t": "mc",
+       "s": "Kết quả nổi bật của chiến dịch Biên giới thu – đông năm 1950 là",
+       "lv": 1,
+       "o": [
+        "Giải phóng hoàn toàn miền Nam.",
+        "Giải phóng vùng biên giới rộng lớn, mở thông đường liên lạc quốc tế với các nước xã hội chủ nghĩa.",
+        "Đánh bại hoàn toàn Kế hoạch Na-va.",
+        "Buộc Pháp phải kí Hiệp định Giơ-ne-vơ."
+       ],
+       "a": 1,
+       "e": "Sau khoảng một tháng chiến đấu, quân ta giải phóng vùng biên giới, mở thông đường biên giới Việt – Trung, tạo điều kiện liên lạc với các nước xã hội chủ nghĩa.",
+       "n": 12
+      },
+      {
+       "t": "mc",
+       "s": "Chiến dịch Điện Biên Phủ diễn ra từ ngày nào đến ngày nào?",
+       "o": [
+        "13-3-1954 đến 7-5-1954.",
+        "30-3-1954 đến 26-4-1954.",
+        "21-7-1954 đến 7-5-1954.",
+        "13-3-1954 đến 17-3-1954."
+       ],
+       "a": 0,
+       "e": "Chiến dịch Điện Biên Phủ diễn ra trong 56 ngày đêm, từ 13-3-1954 đến 7-5-1954, gồm ba đợt. Các mốc b và d chỉ là thời gian của một đợt.",
+       "n": 13
+      },
+      {
+       "t": "mc",
+       "s": "Thắng lợi nào đã tạo cơ sở cho việc đàm phán và kí kết Hiệp định Giơ-ne-vơ (21-7-1954)?",
+       "lv": 1,
+       "o": [
+        "Chiến thắng Biên giới thu – đông năm 1950.",
+        "Chiến thắng Việt Bắc thu – đông năm 1947.",
+        "Chiến dịch Hoà Bình (1951–1952).",
+        "Chiến thắng Điện Biên Phủ năm 1954."
+       ],
+       "a": 3,
+       "e": "Thắng lợi ở Điện Biên Phủ đã tạo cơ sở cho việc đàm phán và kí kết Hiệp định Giơ-ne-vơ về chấm dứt chiến tranh, lập lại hoà bình ở Đông Dương.",
+       "n": 14
+      },
+      {
+       "t": "mc",
+       "s": "Lời kêu gọi toàn quốc kháng chiến của Chủ tịch Hồ Chí Minh được đưa ra vào ngày nào?",
+       "o": [
+        "23-9-1945",
+        "6-3-1946",
+        "19-12-1946",
+        "2-9-1945"
+       ],
+       "a": 2,
+       "e": "Ngày 19-12-1946, Chủ tịch Hồ Chí Minh ra Lời kêu gọi toàn quốc kháng chiến, mở đầu cuộc kháng chiến toàn quốc chống thực dân Pháp.",
+       "n": 15
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
