@@ -1,0 +1,623 @@
+{
+ "id": "sinh-bai-2-gene-qua-trinh-truyen-dat-thong-ti",
+ "subject": "Sinh học",
+ "name": "Bài 2: Gene, quá trình truyền đạt thông tin di truyền và hệ gene",
+ "chapters": [
+  {
+   "name": "Chung",
+   "lessons": [
+    {
+     "id": "bai-2-gene-qua-trinh-truyen-dat-thong-ti",
+     "name": "Bài 2: Gene, quá trình truyền đạt thông tin di truyền và hệ gene",
+     "qs": [
+      {
+       "t": "mc",
+       "s": "Cấu trúc của một gene mã hóa protein điển hình gồm các vùng theo trình tự là:",
+       "k": "lt",
+       "o": [
+        "vùng điều hòa, vùng vận hành, vùng mã hóa.",
+        "vùng điều hòa, vùng mã hóa, vùng kết thúc.",
+        "vùng điều hòa, vùng vận hành, vùng kết thúc.",
+        "vùng vận hành, vùng mã hóa, vùng kết thúc."
+       ],
+       "a": 1,
+       "e": "Một gene mã hóa protein điển hình gồm 3 vùng theo chiều 3' → 5' trên mạch khuôn là vùng điều hòa, vùng mã hóa và vùng kết thúc.",
+       "n": 1
+      },
+      {
+       "t": "mc",
+       "s": "Gene mang thông tin mã hóa cho các sản phẩm tạo nên thành phần cấu trúc chức năng của tế bào là:",
+       "k": "lt",
+       "o": [
+        "Gene điều hòa",
+        "Gene mã hóa",
+        "Gene vận hành",
+        "Gene cấu trúc"
+       ],
+       "a": 3,
+       "e": "Gene cấu trúc mang thông tin mã hóa cho các sản phẩm (protein, rRNA, tRNA) tạo nên thành phần cấu trúc hay chức năng của tế bào.",
+       "n": 2
+      },
+      {
+       "t": "mc",
+       "s": "Vùng kết thúc của gene có vai trò gì?",
+       "k": "lt",
+       "o": [
+        "Mang tín hiệu kết thúc quá trình tái bản DNA.",
+        "Mang tín hiệu kết thúc quá trình phiên mã.",
+        "Quy định trình tự sắp xếp các amino acid trong phân tử protein",
+        "Mang tín hiệu kết thúc quá trình dịch mã."
+       ],
+       "a": 1,
+       "e": "Vùng kết thúc nằm ở đầu 5' của mạch khuôn, mang tín hiệu kết thúc quá trình phiên mã.",
+       "n": 3
+      },
+      {
+       "t": "mc",
+       "s": "Trong một thí nghiệm, tế bào nhân thực được cung cấp uracil (U) có đánh dấu phóng xạ. Sau một thời gian ngắn, chất đánh dấu xuất hiện trong các phân tử mới tổng hợp có trình tự bổ sung với một mạch của DNA. Quá trình trực tiếp tạo ra các phân tử này là",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "tái bản DNA.",
+        "phiên mã.",
+        "dịch mã.",
+        "nhân đôi nhiễm sắc thể."
+       ],
+       "a": 1,
+       "e": "Uracil (U) là đơn phân đặc trưng chỉ có ở RNA và phân tử mới được tổng hợp bổ sung với một mạch của DNA nên đây là quá trình phiên mã.",
+       "n": 4
+      },
+      {
+       "t": "mc",
+       "s": "Trong quá trình phiên mã, enzyme RNA polymerase đã di chuyển như thế nào?",
+       "k": "lt",
+       "o": [
+        "Theo chiều từ 3' đến 5' trên mạch khuôn của gene.",
+        "Từ 5' đến 3' trên mạch khuôn của gene.",
+        "Theo chiều ngẫu nhiên tùy vào mạch khuôn.",
+        "Theo chiều từ 3' đến 5' trên cả hai mạch của gene."
+       ],
+       "a": 0,
+       "e": "Enzyme RNA polymerase trượt trên mạch khuôn của gene theo chiều 3' → 5' để tổng hợp mạch mRNA mới theo chiều 5' → 3'.",
+       "n": 5
+      },
+      {
+       "t": "mc",
+       "s": "Phân tử rRNA có chức năng nào sau đây?",
+       "k": "lt",
+       "o": [
+        "Là thành phần cấu tạo nên ribosome.",
+        "Vận chuyển amino acid đến ribosome.",
+        "Bảo quản thông tin di truyền.",
+        "Mang các bộ ba đối mã."
+       ],
+       "a": 0,
+       "e": "rRNA kết hợp với protein để cấu tạo nên ribosome, nơi diễn ra quá trình dịch mã.",
+       "n": 6
+      },
+      {
+       "t": "mc",
+       "s": "RNA polymerase liên kết với trình tự ...(1)... để khởi đầu ...(2)... Nội dung cần điền vào vị trí (1), (2) trong câu trên lần lượt là:",
+       "k": "lt",
+       "o": [
+        "operator, quá trình dịch mã.",
+        "promoter, quá trình phiên mã.",
+        "khởi đầu sao chép, quá trình tái bản.",
+        "mã hóa, quá trình phiên mã."
+       ],
+       "a": 1,
+       "e": "Enzyme RNA polymerase nhận biết và liên kết đặc hiệu với vùng khởi động (promoter) của gene để khởi đầu quá trình phiên mã.",
+       "n": 7
+      },
+      {
+       "t": "mc",
+       "s": "Nguyên tắc bổ sung được thể hiện trong cơ chế phiên mã là:",
+       "k": "lt",
+       "o": [
+        "A = T, G ≡ C.",
+        "A = U, T = A, G ≡ C.",
+        "A = U, G ≡ C.",
+        "A = C, G = T."
+       ],
+       "a": 2,
+       "e": "Trong phiên mã, các nucleotide tự do liên kết bổ sung với mạch khuôn DNA theo nguyên tắc A = U, G ≡ C.",
+       "n": 8
+      },
+      {
+       "t": "mc",
+       "s": "Một đoạn mạch mã hóa của gene ở sinh vật nhân sơ có trình tự nucleotide như sau: 5'AGATTCAAG3'. Trình tự nucleotide nào sau đây tương ứng với đoạn mRNA do gene tổng hợp?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "5'AGAUUCAAG3'.",
+        "5'UCUAAGUUC3'.",
+        "3'AGAUUCAAG5'.",
+        "3'UCUAAGUUC5'."
+       ],
+       "a": 0,
+       "e": "Mạch mã hóa (5'AGATTCAAG3') có cùng chiều và trình tự với phân tử mRNA (5'AGAUUCAAG3'), chỉ thay T bằng U.",
+       "n": 9
+      },
+      {
+       "t": "mc",
+       "s": "Khi nói đến quá trình phiên mã ngược, nhận định nào dưới đây không chính xác?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Phiên mã ngược là quá trình tổng hợp DNA bổ sung (cDNA) dựa trên khuôn RNA.",
+        "Phiên mã ngược được xúc tác bởi enzyme phiên mã ngược (reverse transcriptase).",
+        "Phiên mã ngược cần cho sự nhân lên của một số virus.",
+        "DNA bổ sung (cDNA) được cấu tạo từ 4 loại nucleotide là A, U, G, C."
+       ],
+       "a": 3,
+       "e": "Phân tử DNA bổ sung (cDNA) được cấu tạo từ 4 loại nucleotide là A, T, G, C, không có loại U.",
+       "n": 10
+      },
+      {
+       "t": "mc",
+       "s": "Ở sinh vật nhân thực, một gene gồm các đoạn exon xen kẽ intron. Sau phiên mã, RNA sơ khai được xử lí để tạo mRNA trưởng thành. Nếu quá trình cắt bỏ intron và nối các exon bị cản trở, hệ quả trực tiếp nào sau đây có khả năng xảy ra?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "mRNA trưởng thành vẫn còn một số đoạn intron.",
+        "DNA không thể thực hiện quá trình tái bản.",
+        "Ribosome không thể gắn amino acid vào tRNA.",
+        "Các exon của gene bị loại bỏ khỏi DNA."
+       ],
+       "a": 0,
+       "e": "Khi quá trình cắt bỏ intron và nối exon bị cản trở, các đoạn intron không bị loại bỏ hết nên vẫn còn tồn tại trên phân tử mRNA.",
+       "n": 11
+      },
+      {
+       "t": "mc",
+       "s": "Một trong những điểm giống nhau giữa quá trình tái bản DNA và quá trình phiên mã ở sinh vật nhân thực là:",
+       "k": "lt",
+       "o": [
+        "đều diễn ra trên toàn bộ phân tử DNA.",
+        "đều theo nguyên tắc bổ sung.",
+        "đều có sự xúc tác của enzyme DNA polymerase.",
+        "Hai mạch của DNA đều làm khuôn."
+       ],
+       "a": 1,
+       "e": "Cả quá trình tái bản DNA và phiên mã đều diễn ra dựa trên nguyên tắc bổ sung giữa các nucleotide trên mạch khuôn với các nucleotide tự do.",
+       "n": 12
+      },
+      {
+       "t": "mc",
+       "s": "Một đoạn mạch mã hóa của gene có trình tự: 5'–ATG GGC TTT–3'<br>mRNA được phiên mã từ gene này có đoạn trình tự tương ứng: 5'–AUG GGC UUU–3'<br>Nhận định nào sau đây đúng?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "ATG trên DNA là một codon.",
+        "AUG trên mRNA là một bộ ba nucleotide của gene.",
+        "ATG là một bộ ba nucleotide trên gene, còn AUG là một codon trên mRNA.",
+        "ATG và AUG đều là các amino acid được mã hóa bởi gene."
+       ],
+       "a": 2,
+       "e": "Bộ ba nucleotide trên DNA là mã gốc (triplet), còn bộ ba nucleotide tương ứng trên phân tử mRNA gọi là codon (mã sao).",
+       "n": 13
+      },
+      {
+       "t": "mc",
+       "s": "Codon nào sau đây quy định tín hiệu mở đầu quá trình dịch mã?",
+       "k": "lt",
+       "o": [
+        "5'AGC3'.",
+        "5'GGA3'.",
+        "3'AUG5'.",
+        "5'AUG3'."
+       ],
+       "a": 3,
+       "e": "Codon mở đầu trên mRNA theo chiều 5' → 3' luôn là 5'AUG3'.",
+       "n": 14
+      },
+      {
+       "t": "mc",
+       "s": "Khi phân tích mRNA của một gene ở hai cá thể, người ta phát hiện tại cùng một vị trí: Cá thể 1 có codon 5'-GAA-3', cá thể 2 có codon 5'-GAG-3'. Khi tra bảng mã di truyền cho thấy GAA và GAG đều mã hóa glutamic acid. Nhận định nào sau đây là đúng?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Hai codon giống nhau hoàn toàn vì cùng mã hóa một amino acid.",
+        "Sự thay đổi GAA → GAG chắc chắn làm thay đổi trình tự amino acid của protein.",
+        "Hai codon khác nhau về trình tự nucleotide nhưng có thể cùng mã hóa một amino acid.",
+        "Mỗi amino acid chỉ được mã hóa bởi duy nhất một codon."
+       ],
+       "a": 2,
+       "e": "Hiện tượng nhiều codon khác nhau (5'-GAA-3' và 5'-GAG-3') cùng mã hóa một loại amino acid (glutamic acid) thể hiện tính thoái hóa của mã di truyền.",
+       "n": 15
+      },
+      {
+       "t": "mc",
+       "s": "Các bộ ba trên mRNA có vai trò quy định tín hiệu kết thúc quá trình dịch mã là:",
+       "k": "lt",
+       "o": [
+        "5'-UAG-3'; 5'-UAA-3'; 5'-UGA-3'",
+        "5'-GAU-3'; 5'-AAU-3'; 5'-AGU-3'",
+        "5'-UAG-3'; 5'-UAA-3'; 5'-AGU-3'",
+        "5'-GAU-3'; 5'-AAU-3'; 5'-AUG-3'"
+       ],
+       "a": 0,
+       "e": "Ba codon kết thúc trên mRNA theo chiều 5' → 3' là 5'-UAA-3', 5'-UAG-3' và 5'-UGA-3'.",
+       "n": 16
+      },
+      {
+       "t": "mc",
+       "s": "Tính đặc hiệu của mã di truyền thể hiện ở",
+       "k": "lt",
+       "o": [
+        "mỗi codon mã hóa nhiều loại amino acid.",
+        "một codon chỉ quy định một amino acid hoặc tín hiệu kết thúc dịch mã.",
+        "nhiều codon mã hóa một loại amino acid.",
+        "mỗi loài sinh vật sử dụng một bảng mã di truyền khác nhau."
+       ],
+       "a": 1,
+       "e": "Tính đặc hiệu của mã di truyền nghĩa là một codon chỉ mã hóa cho một loại amino acid duy nhất (hoặc mang tín hiệu kết thúc dịch mã).",
+       "n": 17
+      },
+      {
+       "t": "mc",
+       "s": "Trong một thí nghiệm, cùng một phân tử mRNA nhân tạo được đưa vào hệ thống dịch mã của hai loài sinh vật khác nhau. Kết quả cho thấy tại các codon tương ứng, hai hệ thống đều lắp ráp cùng loại amino acid vào chuỗi polypeptide. Kết quả này phù hợp nhất với đặc điểm nào của mã di truyền?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Mỗi amino acid chỉ được mã hóa bởi một codon duy nhất.",
+        "Mã di truyền có tính phổ biến ở phần lớn các loài sinh vật.",
+        "Một codon có thể mã hóa nhiều amino acid khác nhau tùy từng loài.",
+        "Mã di truyền được đọc đồng thời theo nhiều khung đọc trên cùng một mRNA."
+       ],
+       "a": 1,
+       "e": "Hầu hết các loài sinh vật đều sử dụng chung một bảng mã di truyền, đó là tính phổ biến của mã di truyền.",
+       "n": 18
+      },
+      {
+       "t": "mc",
+       "s": "Giả sử mạch khuôn có bộ ba 5'-TAG-3' thì codon tương ứng trên mRNA là:",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "3'-CUA-5'.",
+        "3'-AUC-5'.",
+        "5'-UGA-3'.",
+        "5'-TAG-3'."
+       ],
+       "a": 1,
+       "n": 19
+      },
+      {
+       "t": "mc",
+       "s": "Ribosome dịch chuyển trên mRNA như thế nào?",
+       "k": "lt",
+       "o": [
+        "Dịch chuyển từng codon theo chiều 3'-5' trên mRNA.",
+        "Dịch chuyển từng codon theo chiều 5'-3' trên mRNA.",
+        "Dịch chuyển qua từng nucleotide theo chiều 5' – 3' trên mRNA.",
+        "Dịch chuyển từ vị trí E sang vị trí A trên mRNA."
+       ],
+       "a": 1,
+       "e": "Trong quá trình dịch mã, ribosome dịch chuyển trên mRNA theo chiều 5' → 3' theo từng codon (3 nucleotide).",
+       "n": 20
+      },
+      {
+       "t": "mc",
+       "s": "Trong giai đoạn kết thúc dịch mã, sự kiện nào trực tiếp tạo tín hiệu để ribosome dừng kéo dài chuỗi polypeptide?",
+       "k": "lt",
+       "o": [
+        "Ribosome gặp tín hiệu kết thúc ở vùng kết thúc của gene.",
+        "Ribosome tách thành hai tiểu phần.",
+        "Ribosome tiếp xúc với một trong các codon UAA, UAG hoặc UGA ở vị trí A.",
+        "tRNA mang amino acid cuối cùng đến ribosome."
+       ],
+       "a": 2,
+       "e": "Khi ribosome dịch chuyển đến một trong các codon kết thúc (UAA, UAG, UGA) tại vị trí A, yếu tố giải phóng gắn vào và quá trình dịch mã kết thúc.",
+       "n": 21
+      },
+      {
+       "t": "mc",
+       "s": "Nếu một codon trên phân tử mRNA có trình tự 5'-AAU-3' thì trình tự nucleotide nào dưới đây là anticodon trên phân tử tRNA tương ứng?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "3'-TTC-5'.",
+        "3'-AAU-5'.",
+        "3'-UUA-5'.",
+        "3'-GGT-5'."
+       ],
+       "a": 2,
+       "e": "Codon trên mRNA là 5'-AAU-3' bắt cặp bổ sung và ngược chiều với anticodon 3'-UUA-5' trên tRNA.",
+       "n": 22
+      },
+      {
+       "t": "mc",
+       "s": "Hình bên mô tả ba vị trí trên ribosome trong quá trình kéo dài chuỗi polypeptide. Tại thời điểm quan sát:<br>[svg: &lt;svg viewBox=\"0 0 460 220\" width=\"460\" height=\"220\" xmlns=\"http://www.w3.org/2000/svg\"&gt;&lt;defs&gt;&lt;marker id=\"arr23\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"&gt;&lt;path d=\"M0,0 L8,4 L0,8 z\" fill=\"#333\"/&gt;&lt;/marker&gt;&lt;/defs&gt;&lt;ellipse cx=\"220\" cy=\"100\" rx=\"135\" ry=\"68\" fill=\"#f4f4f4\" stroke=\"#333\" stroke-width=\"2\"/&gt;&lt;ellipse cx=\"220\" cy=\"168\" rx=\"120\" ry=\"26\" fill=\"#e9e9e9\" stroke=\"#333\" stroke-width=\"2\"/&gt;&lt;rect x=\"125\" y=\"72\" width=\"44\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#666\" stroke-dasharray=\"4,3\"/&gt;&lt;rect x=\"198\" y=\"72\" width=\"44\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#666\" stroke-dasharray=\"4,3\"/&gt;&lt;rect x=\"271\" y=\"72\" width=\"44\" height=\"72\" rx=\"8\" fill=\"#fff\" stroke=\"#666\" stroke-dasharray=\"4,3\"/&gt;&lt;line x1=\"40\" y1=\"152\" x2=\"410\" y2=\"152\" stroke=\"#222\" stroke-width=\"3\"/&gt;&lt;text x=\"45\" y=\"144\" font-size=\"14\" fill=\"#222\"&gt;5'&lt;/text&gt;&lt;text x=\"395\" y=\"144\" font-size=\"14\" fill=\"#222\"&gt;3'&lt;/text&gt;&lt;path d=\"M120,120 L120,90 L135,90\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/&gt;&lt;line x1=\"115\" y1=\"100\" x2=\"80\" y2=\"85\" stroke=\"#333\" stroke-width=\"1.5\" marker-end=\"url(#arr23)\"/&gt;&lt;text x=\"64\" y=\"88\" font-size=\"14\" font-weight=\"bold\" fill=\"#111\"&gt;(5)&lt;/text&gt;&lt;line x1=\"220\" y1=\"145\" x2=\"220\" y2=\"85\" stroke=\"#333\" stroke-width=\"2.5\"/&gt;&lt;circle cx=\"220\" cy=\"75\" r=\"7\" fill=\"#bbb\" stroke=\"#333\"/&gt;&lt;circle cx=\"220\" cy=\"58\" r=\"7\" fill=\"#bbb\" stroke=\"#333\"/&gt;&lt;circle cx=\"220\" cy=\"41\" r=\"7\" fill=\"#bbb\" stroke=\"#333\"/&gt;&lt;circle cx=\"220\" cy=\"24\" r=\"7\" fill=\"#bbb\" stroke=\"#333\"/&gt;&lt;line x1=\"228\" y1=\"35\" x2=\"275\" y2=\"22\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;text x=\"280\" y=\"26\" font-size=\"14\" font-weight=\"bold\" fill=\"#111\"&gt;(1)&lt;/text&gt;&lt;line x1=\"212\" y1=\"105\" x2=\"175\" y2=\"55\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;text x=\"155\" y=\"52\" font-size=\"14\" font-weight=\"bold\" fill=\"#111\"&gt;(4)&lt;/text&gt;&lt;line x1=\"335\" y1=\"78\" x2=\"302\" y2=\"108\" stroke=\"#333\" stroke-width=\"2\" marker-end=\"url(#arr23)\"/&gt;&lt;circle cx=\"342\" cy=\"70\" r=\"8\" fill=\"#ccc\" stroke=\"#333\"/&gt;&lt;text x=\"355\" y=\"75\" font-size=\"14\" font-weight=\"bold\" fill=\"#111\"&gt;(2)&lt;/text&gt;&lt;line x1=\"365\" y1=\"152\" x2=\"395\" y2=\"188\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;text x=\"400\" y=\"194\" font-size=\"14\" font-weight=\"bold\" fill=\"#111\"&gt;(3)&lt;/text&gt;&lt;/svg&gt;]<br>- Vị trí (2) tiếp nhận tRNA mang amino acid mới.<br>- Vị trí (4) giữ tRNA đang mang chuỗi polypeptide.<br>- Vị trí (5) chứa tRNA đã chuyển amino acid và chuẩn bị rời ribosome.<br>Cách xác định các vị trí (2), (4), (5) nào sau đây là đúng?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "(2) A; (4) P; (5) E.",
+        "(2) P; (4) A; (5) E.",
+        "(2) E; (4) P; (5) A.",
+        "(2) A; (4) E; (5) P."
+       ],
+       "a": 0,
+       "e": "Trên ribosome, vị trí tiếp nhận tRNA mang amino acid mới là vị trí A (2), vị trí giữ tRNA mang chuỗi polypeptide là vị trí P (4) và vị trí tRNA rời ribosome là vị trí E (5).",
+       "n": 23
+      },
+      {
+       "t": "mc",
+       "s": "Sự hoạt động đồng thời của nhiều ribosome trên cùng một phân tử mRNA có vai trò",
+       "k": "lt",
+       "o": [
+        "làm tăng năng suất tổng hợp protein cùng loại.",
+        "đảm bảo cho quá trình dịch mã diễn ra chính xác.",
+        "đảm bảo cho quá trình dịch mã diễn ra liên tục.",
+        "làm tăng năng suất tổng hợp protein khác loại."
+       ],
+       "a": 0,
+       "e": "Nhiều ribosome cùng trượt trên một phân tử mRNA (polyribosome) giúp tăng năng suất tổng hợp các chuỗi polypeptide cùng loại.",
+       "n": 24
+      },
+      {
+       "t": "mc",
+       "s": "Cho biết các codon mã hóa các amino acid tương ứng như sau: GGG – Gly; CCC – Pro; GCU – Ala; CGA – Arg; UCG – Ser; AGC – Ser. Một đoạn mạch khuôn của một gene ở vi khuẩn có trình tự các nucleotide là 5'-AGCCGACCCGGG-3'. Nếu đoạn mạch khuôn này mang thông tin mã hóa cho đoạn polypeptide có 4 amino acid thì trình tự của amino acid là",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Ala – Gly – Ser – Pro.",
+        "Pro – Gly – Ser – Ala.",
+        "Pro – Gly – Ala – Ser.",
+        "Gly – Pro – Ser – Ala."
+       ],
+       "a": 1,
+       "e": "Mạch khuôn đọc theo chiều 3' → 5' là 3'-GGG CCC AGC CGA-5', phiên mã ra mRNA theo chiều 5' → 3' là 5'-CCC GGG UCG GCU-3', dịch mã thành chuỗi polypeptide Pro – Gly – Ser – Ala.",
+       "n": 25
+      },
+      {
+       "t": "mc",
+       "s": "Khi một gene tham gia tổng hợp sắc tố ở cánh hoa được hoạt hóa, người ta theo dõi sự thay đổi của mRNA, enzyme do gene quy định và lượng sắc tố theo thời gian:<br>[table:  ;; Thời gian sau hoạt hóa gene | Lượng mRNA | Lượng enzyme | Lượng sắc tố ;; 0 giờ | 10 | 10 | 15 ;; 1 giờ | 70 | 20 | 18 ;; 2 giờ | 95 | 55 | 35 ;; 4 giờ | 60 | 90 | 80]<br>Kết luận nào sau đây phù hợp nhất với kết quả trên?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Sắc tố được tổng hợp trực tiếp từ mRNA nên lượng sắc tố tăng ngay khi mRNA tăng.",
+        "Thông tin trong gene được truyền qua mRNA để tổng hợp protein; protein sau đó tham gia biểu hiện tính trạng.",
+        "Protein được tạo ra trước mRNA và kích thích gene thực hiện phiên mã.",
+        "Tái bản DNA là nguyên nhân trực tiếp làm lượng enzyme và sắc tố tăng."
+       ],
+       "a": 1,
+       "e": "Lượng mRNA tăng trước, sau đó lượng enzyme (protein) tăng và tiếp theo lượng sắc tố tăng mạnh, chứng tỏ thông tin từ gene truyền qua mRNA để tổng hợp protein và biểu hiện tính trạng.",
+       "n": 26
+      },
+      {
+       "t": "mc",
+       "s": "Bản chất của mối quan hệ DNA → RNA → chuỗi polypeptide là gì?",
+       "k": "lt",
+       "o": [
+        "Trình tự các nucleotide trên DNA quy định trình tự các nucleotide trên tRNA, từ đó quy định trình tự các amino acid trên chuỗi polypeptide.",
+        "Trình tự các bộ ba mã sao quy định trình tự các bộ ba đối mã trên tRNA, từ đó quy định trình tự các amino acid.",
+        "Trình tự các nucleotide trên mạch khuôn DNA quy định trình tự các nucleotide trên mRNA, từ đó quy định trình tự các amino acid trên chuỗi polypeptide.",
+        "Trình tự các nucleotide trên mRNA quy định trình tự các nucleotide trên DNA, từ đó quy định trình tự các amino acid trên chuỗi polypeptide."
+       ],
+       "a": 2,
+       "e": "Trình tự các nucleotide trên mạch khuôn DNA quy định trình tự các nucleotide trên mRNA qua phiên mã, từ đó quy định trình tự các amino acid trên chuỗi polypeptide qua dịch mã.",
+       "n": 27
+      },
+      {
+       "t": "tf",
+       "s": "Một gene mã hóa protein ở sinh vật nhân thực được phiên mã tạo tiền mRNA gồm các exon và intron. Sau quá trình xử lí RNA, mRNA trưởng thành được vận chuyển ra tế bào chất để dịch mã. Mỗi nhận định sau là Đúng hay Sai?",
+       "lv": 1,
+       "k": "lt",
+       "st": [
+        [
+         "RNA polymerase sử dụng một mạch của gene làm khuôn để tổng hợp RNA.",
+         1,
+         "Enzyme RNA polymerase trượt trên mạch khuôn của gene theo chiều 3' → 5' để tổng hợp mạch tiền mRNA bổ sung theo chiều 5' → 3'."
+        ],
+        [
+         "Các intron được loại bỏ trong quá trình cắt – nối RNA.",
+         1,
+         "Ở sinh vật nhân thực, tiền mRNA trải qua quá trình xử lí cắt bỏ các đoạn intron không mã hóa và nối các đoạn exon lại với nhau tạo mRNA trưởng thành."
+        ],
+        [
+         "Trình tự các exon trên mRNA trưởng thành luôn giống hoàn toàn trình tự trên mạch khuôn DNA.",
+         0,
+         "Trình tự các exon trên mRNA trưởng thành bổ sung với mạch khuôn DNA và giống với mạch mã hóa của gene (thay T bằng U)."
+        ],
+        [
+         "Một gene có thể tạo ra các mRNA trưởng thành khác nhau nếu xảy ra kiểu cắt – nối khác nhau.",
+         1,
+         "Cơ chế cắt – nối thay thế cho phép từ một tiền mRNA ban đầu tạo ra nhiều loại mRNA trưởng thành khác nhau."
+        ]
+       ],
+       "n": 28
+      },
+      {
+       "t": "tf",
+       "s": "Trong một phương pháp nhận diện DNA, người ta sử dụng một đoạn DNA ngắn gọi là đoạn dò. Đoạn dò chỉ gắn bền với đoạn DNA có trình tự bổ sung và ngược chiều với nó. Đoạn dò được sử dụng có trình tự: 5'–AGTCCGTA–3'<br>Bốn mẫu DNA chứa các đoạn trình tự sau:<br>[table: Bốn mẫu DNA ;; Mẫu | Trình tự một mạch DNA ;; I | 3'–TCAGGCAT–5' ;; II | 5'–TCAGGCAT–3' ;; III | 3'–AGTCCGTA–5' ;; IV | 3'–TCACGCAT–5']<br>Dựa vào thông tin trên, mỗi nhận định sau đây là Đúng hay Sai?",
+       "lv": 2,
+       "k": "lt",
+       "st": [
+        [
+         "Đoạn dò có thể bắt cặp bổ sung hoàn toàn với đoạn DNA ở mẫu I.",
+         1,
+         "Đoạn DNA mẫu I (3'–TCAGGCAT–5') có trình tự bổ sung (A–T, G–C) và ngược chiều với đoạn dò (5'–AGTCCGTA–3')."
+        ],
+        [
+         "Mẫu II có thành phần nucleotide bổ sung với đoạn dò nhưng cách viết chiều của hai mạch cho thấy chúng không thể ghép trực tiếp theo mô hình đã cho.",
+         1,
+         "Hai mạch DNA chỉ bắt cặp bổ sung theo nguyên tắc đối song (một mạch 5' → 3' và một mạch 3' → 5'), trong khi mẫu II có cùng chiều 5' → 3' với đoạn dò."
+        ],
+        [
+         "Nếu đoạn dò gắn với mẫu I, giữa hai đoạn DNA hình thành cả cặp A–T và cặp G–C.",
+         1,
+         "Giữa đoạn dò 5'–AGTCCGTA–3' và mẫu I 3'–TCAGGCAT–5' hình thành 4 cặp base A–T và 4 cặp base G–C."
+        ],
+        [
+         "Việc thay một nucleotide trong trình tự của mẫu I có thể làm giảm mức độ bắt cặp giữa mẫu DNA và đoạn dò.",
+         1,
+         "Thay đổi một nucleotide làm phá vỡ liên kết hydrogen bổ sung tại vị trí đó (như trường hợp mẫu IV), làm giảm độ bền bắt cặp giữa đoạn dò và mẫu DNA."
+        ]
+       ],
+       "n": 29
+      },
+      {
+       "t": "tf",
+       "s": "Quá trình truyền đạt thông tin di truyền cấp phân tử được minh họa như hình. Khi nói về các quá trình trong hình, hãy cho biết các nhận định sau là Đúng hay Sai?<br>[svg: &lt;svg viewBox=\"0 0 460 150\" width=\"460\" height=\"150\" xmlns=\"http://www.w3.org/2000/svg\"&gt;&lt;defs&gt;&lt;marker id=\"arr30\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"&gt;&lt;path d=\"M0,0 L8,4 L0,8 z\" fill=\"#333\"/&gt;&lt;/marker&gt;&lt;/defs&gt;&lt;rect x=\"70\" y=\"45\" width=\"75\" height=\"36\" rx=\"6\" fill=\"#f5f5f5\" stroke=\"#333\" stroke-width=\"1.8\"/&gt;&lt;text x=\"107\" y=\"68\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#111\"&gt;DNA&lt;/text&gt;&lt;rect x=\"215\" y=\"45\" width=\"75\" height=\"36\" rx=\"6\" fill=\"#f5f5f5\" stroke=\"#333\" stroke-width=\"1.8\"/&gt;&lt;text x=\"252\" y=\"68\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#111\"&gt;RNA&lt;/text&gt;&lt;rect x=\"355\" y=\"45\" width=\"85\" height=\"36\" rx=\"6\" fill=\"#f5f5f5\" stroke=\"#333\" stroke-width=\"1.8\"/&gt;&lt;text x=\"397\" y=\"68\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#111\"&gt;Protein&lt;/text&gt;&lt;path d=\"M70,55 C30,30 30,96 68,72\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.8\" marker-end=\"url(#arr30)\"/&gt;&lt;text x=\"22\" y=\"68\" font-size=\"14\" font-weight=\"bold\" fill=\"#111\"&gt;(1)&lt;/text&gt;&lt;line x1=\"145\" y1=\"54\" x2=\"213\" y2=\"54\" stroke=\"#333\" stroke-width=\"1.8\" marker-end=\"url(#arr30)\"/&gt;&lt;text x=\"179\" y=\"44\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#111\"&gt;(2)&lt;/text&gt;&lt;line x1=\"215\" y1=\"72\" x2=\"147\" y2=\"72\" stroke=\"#333\" stroke-width=\"1.8\" marker-end=\"url(#arr30)\"/&gt;&lt;text x=\"179\" y=\"92\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#111\"&gt;(4)&lt;/text&gt;&lt;line x1=\"290\" y1=\"63\" x2=\"353\" y2=\"63\" stroke=\"#333\" stroke-width=\"1.8\" marker-end=\"url(#arr30)\"/&gt;&lt;text x=\"321\" y=\"52\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#111\"&gt;(3)&lt;/text&gt;&lt;/svg&gt;]",
+       "lv": 1,
+       "k": "lt",
+       "st": [
+        [
+         "Nếu hoạt động của RNA polymerase bị ức chế, quá trình (2) bị ảnh hưởng trực tiếp, còn quá trình (1) không bị ức chế trực tiếp bởi nguyên nhân này.",
+         1,
+         "Quá trình (2) là phiên mã cần enzyme RNA polymerase xúc tác, còn quá trình (1) là tái bản DNA do enzyme DNA polymerase thực hiện."
+        ],
+        [
+         "Quá trình (1) và (2) đều sử dụng một mạch nucleic acid làm khuôn và tuân theo nguyên tắc bổ sung, nhưng sản phẩm tạo thành thuộc hai phân tử khác nhau.",
+         1,
+         "Cả tái bản DNA (1) và phiên mã (2) đều tổng hợp mạch mới theo nguyên tắc bổ sung từ mạch khuôn, nhưng (1) tạo ra phân tử DNA còn (2) tạo ra phân tử RNA."
+        ],
+        [
+         "Quá trình (3) chuyển thông tin từ trình tự nucleotide trên mRNA thành trình tự amino acid của chuỗi polypeptide, có sự tham gia của ribosome và tRNA.",
+         1,
+         "Quá trình (3) là dịch mã tổng hợp chuỗi polypeptide từ khuôn mRNA với sự tham gia của ribosome và tRNA."
+        ],
+        [
+         "Quá trình (4) cho thấy ở một số virus, thông tin di truyền có thể được truyền từ RNA sang DNA nhưng không làm thay đổi chiều truyền thông tin chủ yếu trong tế bào là DNA → RNA → protein.",
+         1,
+         "Quá trình (4) là phiên mã ngược xảy ra ở một số virus có vật chất di truyền là RNA, không làm thay đổi dòng truyền thông tin di truyền chủ yếu trong tế bào."
+        ]
+       ],
+       "n": 30
+      },
+      {
+       "t": "tf",
+       "s": "Một gene ở thực vật tham gia quy định màu sắc hoa theo sơ đồ:<br>Gene → mRNA → Enzyme → Sắc tố → Màu hoa<br>Người ta xử lí các tế bào cánh hoa bằng hai chất khác nhau và thu được kết quả:<br>[table: Kết quả xử lí tế bào cánh hoa ;; Điều kiện | Lượng mRNA | Lượng enzyme | Lượng sắc tố ;; Đối chứng | 100% | 100% | 100% ;; Xử lí I | 25% | 30% | 35% ;; Xử lí II | 95% | 20% | 25%]<br>Dựa vào sơ đồ và bảng số liệu, mỗi nhận định sau đây là Đúng hay Sai?",
+       "lv": 2,
+       "k": "lt",
+       "st": [
+        [
+         "Xử lí I có thể đã tác động trực tiếp đến quá trình phiên mã của gene.",
+         1,
+         "Ở xử lí I, lượng mRNA giảm mạnh xuống còn 25% so với đối chứng, chứng tỏ quá trình phiên mã tổng hợp mRNA bị ức chế trực tiếp."
+        ],
+        [
+         "Ở xử lí II, quá trình tạo mRNA vẫn diễn ra gần bình thường nhưng quá trình tổng hợp protein có thể bị cản trở.",
+         1,
+         "Ở xử lí II, lượng mRNA đạt 95% (gần như bình thường) nhưng lượng enzyme (protein) giảm chỉ còn 20%, cho thấy quá trình dịch mã tổng hợp protein bị cản trở."
+        ],
+        [
+         "Kết quả cho thấy lượng protein do gene quy định có thể ảnh hưởng đến mức độ biểu hiện của tính trạng.",
+         1,
+         "Khi lượng enzyme (protein) giảm (xuống 30% hoặc 20%) thì lượng sắc tố tạo thành cũng giảm theo (còn 35% hoặc 25%), làm giảm mức độ biểu hiện màu sắc hoa."
+        ],
+        [
+         "Từ dữ liệu trên có thể kết luận mRNA trực tiếp tạo ra sắc tố mà không cần thông qua sản phẩm protein.",
+         0,
+         "Ở xử lí II, lượng mRNA vẫn cao (95%) nhưng lượng sắc tố giảm mạnh (25%) cùng với lượng enzyme (20%), chứng tỏ sắc tố được tạo ra nhờ enzyme chứ không trực tiếp từ mRNA."
+        ]
+       ],
+       "n": 31
+      },
+      {
+       "t": "tf",
+       "s": "Hình dưới đây mô tả một cơ chế phân tử diễn ra trong tế bào sinh vật. Quan sát hình và cho biết các nhận định dưới đây là Đúng hay Sai?<br>[svg: &lt;svg viewBox=\"0 0 480 155\" width=\"480\" height=\"155\" xmlns=\"http://www.w3.org/2000/svg\"&gt;&lt;defs&gt;&lt;marker id=\"arr32\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"&gt;&lt;path d=\"M0,0 L8,4 L0,8 z\" fill=\"#333\"/&gt;&lt;/marker&gt;&lt;/defs&gt;&lt;path d=\"M25,65 L125,65 Q235,20 345,65 L455,65\" fill=\"none\" stroke=\"#333\" stroke-width=\"2.2\"/&gt;&lt;path d=\"M25,85 L125,85 Q235,130 345,85 L455,85\" fill=\"none\" stroke=\"#333\" stroke-width=\"2.2\"/&gt;&lt;line x1=\"45\" y1=\"65\" x2=\"45\" y2=\"85\" stroke=\"#555\" stroke-width=\"1.5\"/&gt;&lt;line x1=\"70\" y1=\"65\" x2=\"70\" y2=\"85\" stroke=\"#555\" stroke-width=\"1.5\"/&gt;&lt;line x1=\"95\" y1=\"65\" x2=\"95\" y2=\"85\" stroke=\"#555\" stroke-width=\"1.5\"/&gt;&lt;line x1=\"375\" y1=\"65\" x2=\"375\" y2=\"85\" stroke=\"#555\" stroke-width=\"1.5\"/&gt;&lt;line x1=\"400\" y1=\"65\" x2=\"400\" y2=\"85\" stroke=\"#555\" stroke-width=\"1.5\"/&gt;&lt;line x1=\"425\" y1=\"65\" x2=\"425\" y2=\"85\" stroke=\"#555\" stroke-width=\"1.5\"/&gt;&lt;path d=\"M90,115 Q160,115 190,94 L295,94\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.5\"/&gt;&lt;line x1=\"205\" y1=\"94\" x2=\"205\" y2=\"106\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;line x1=\"225\" y1=\"94\" x2=\"225\" y2=\"108\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;line x1=\"245\" y1=\"94\" x2=\"245\" y2=\"108\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;line x1=\"265\" y1=\"94\" x2=\"265\" y2=\"106\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;line x1=\"285\" y1=\"94\" x2=\"285\" y2=\"103\" stroke=\"#333\" stroke-width=\"1.5\"/&gt;&lt;text x=\"65\" y=\"120\" font-size=\"14\" font-weight=\"bold\" fill=\"#111\"&gt;(a)&lt;/text&gt;&lt;text x=\"302\" y=\"99\" font-size=\"14\" font-weight=\"bold\" fill=\"#111\"&gt;(b)&lt;/text&gt;&lt;line x1=\"205\" y1=\"138\" x2=\"275\" y2=\"138\" stroke=\"#333\" stroke-width=\"1.8\" marker-end=\"url(#arr32)\"/&gt;&lt;/svg&gt;]",
+       "lv": 1,
+       "k": "lt",
+       "st": [
+        [
+         "Ở vi khuẩn E. coli, cơ chế này xảy ra trong tế bào chất.",
+         1,
+         "Vi khuẩn E. coli là sinh vật nhân sơ chưa có màng nhân nên quá trình phiên mã diễn ra ngay trong tế bào chất."
+        ],
+        [
+         "Enzyme polymerase tổng hợp mạch mới theo nguyên tắc bổ sung A – T, G – C.",
+         0,
+         "Trong cơ chế phiên mã tổng hợp RNA, các nucleotide tự do bắt cặp bổ sung với mạch khuôn DNA theo nguyên tắc A – U, T – A và G – C chứ không có cặp A – T trên mạch mới."
+        ],
+        [
+         "(a) và (b) lần lượt là đầu 5' và 3'.",
+         1,
+         "Mạch RNA mới luôn được tổng hợp theo chiều từ 5' đến 3' nên đầu tự do (a) là đầu 5' và đầu đang kéo dài (b) là đầu 3'."
+        ],
+        [
+         "Enzyme polymerase trượt theo chiều từ (b) đến (a).",
+         0,
+         "Vì mạch RNA mới được kéo dài theo chiều từ đầu 5' (a) đến đầu 3' (b) nên enzyme RNA polymerase trượt theo chiều từ (a) sang (b)."
+        ]
+       ],
+       "n": 32
+      },
+      {
+       "t": "sa",
+       "s": "Khi theo dõi hoạt động của một gene trong 6 phút, người ta ghi nhận số phân tử mRNA mới được tổng hợp như sau:<br>[table:  ;; Thời gian (phút) | 0 | 2 | 4 | 6 ;; Số mRNA mới được tạo ra | 0 | 4 | 8 | 12]<br>Giả sử mỗi lần phiên mã tạo ra một phân tử mRNA. Tốc độ phiên mã trung bình của gene trong khoảng thời gian trên là bao nhiêu phân tử mRNA/phút?",
+       "lv": 1,
+       "k": "tt",
+       "a": "0002",
+       "e": "Trong 6 phút có 12 phân tử mRNA mới được tạo ra nên tốc độ phiên mã trung bình là 12 / 6 = 2 phân tử mRNA/phút.",
+       "n": 33
+      },
+      {
+       "t": "sa",
+       "s": "Cho các thành phần sau: DNA, mRNA, ribosome, RNA polymerase, tRNA, amino acid. Có bao nhiêu thành phần tham gia trực tiếp vào quá trình dịch mã?",
+       "k": "lt",
+       "a": "0004",
+       "e": "Có 4 thành phần tham gia trực tiếp vào quá trình dịch mã là mRNA, ribosome, tRNA và amino acid (DNA và RNA polymerase tham gia phiên mã).",
+       "n": 34
+      },
+      {
+       "t": "sa",
+       "s": "Một đoạn mạch khuôn của gene ở vi khuẩn có trình tự các nucleotide như sau: 3'TAC GCC AAA GTT ACC TTT CGG ATC 5'. Phân tử protein do đoạn gene đó mã hóa (không tính amino acid mở đầu) có bao nhiêu amino acid?",
+       "lv": 1,
+       "k": "tt",
+       "a": "0006",
+       "e": "Đoạn mạch khuôn có 8 bộ ba, trong đó 3'TAC5' (5'AUG3') là bộ ba mở đầu, 3'ATC5' (5'UAG3') là bộ ba kết thúc, nên có 8 - 2 = 6 amino acid không tính amino acid mở đầu.",
+       "n": 35
+      },
+      {
+       "t": "sa",
+       "s": "Một đoạn mRNA tham gia dịch mã có trình tự: 5'–AUG–GCU–UUU–GGA–UAA–3' Biết AUG là codon mở đầu và UAA là codon kết thúc. Trong quá trình dịch mã đoạn mRNA trên, có bao nhiêu lượt tRNA mang amino acid tham gia vào ribosome?",
+       "lv": 1,
+       "k": "tt",
+       "a": "0004",
+       "e": "Đoạn mRNA có 5 codon gồm codon mở đầu AUG, 3 codon mã hóa kế tiếp (GCU, UUU, GGA) và 1 codon kết thúc UAA không có tRNA tham gia, nên có tổng cộng 4 lượt tRNA mang amino acid đi vào ribosome.",
+       "n": 36
+      },
+      {
+       "t": "sa",
+       "s": "Một phân tử mRNA có thành phần cấu tạo gồm 3 loại nucleotide A, U, G đang tham gia dịch mã. Theo lí thuyết, trong môi trường nội bào có tối đa bao nhiêu loại tRNA trực tiếp tham gia vào quá trình dịch mã của phân tử mRNA trên?",
+       "lv": 2,
+       "k": "tt",
+       "a": "0024",
+       "e": "Từ 3 loại nucleotide A, U, G tạo được tối đa 3<sup>3</sup> = 27 bộ ba, trừ đi 3 bộ ba kết thúc (UAA, UAG, UGA) không có tRNA tương ứng nên có tối đa 27 - 3 = 24 loại tRNA tham gia dịch mã.",
+       "n": 37
+      },
+      {
+       "t": "sa",
+       "s": "Hình bên mô tả các cơ chế di truyền ở cấp độ phân tử. Có bao nhiêu cơ chế di truyền có thể diễn ra trong nhân tế bào?<br>[svg: &lt;svg viewBox=\"0 0 490 155\" width=\"490\" height=\"155\" xmlns=\"http://www.w3.org/2000/svg\"&gt;&lt;defs&gt;&lt;marker id=\"arr38\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"&gt;&lt;path d=\"M0,0 L8,4 L0,8 z\" fill=\"#333\"/&gt;&lt;/marker&gt;&lt;/defs&gt;&lt;rect x=\"85\" y=\"45\" width=\"75\" height=\"36\" rx=\"6\" fill=\"#f5f5f5\" stroke=\"#333\" stroke-width=\"1.8\"/&gt;&lt;text x=\"122\" y=\"68\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#111\"&gt;DNA&lt;/text&gt;&lt;rect x=\"255\" y=\"45\" width=\"75\" height=\"36\" rx=\"6\" fill=\"#f5f5f5\" stroke=\"#333\" stroke-width=\"1.8\"/&gt;&lt;text x=\"292\" y=\"68\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#111\"&gt;RNA&lt;/text&gt;&lt;rect x=\"395\" y=\"45\" width=\"85\" height=\"36\" rx=\"6\" fill=\"#f5f5f5\" stroke=\"#333\" stroke-width=\"1.8\"/&gt;&lt;text x=\"437\" y=\"68\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#111\"&gt;Protein&lt;/text&gt;&lt;path d=\"M85,55 C45,30 45,96 83,72\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.8\" marker-end=\"url(#arr38)\"/&gt;&lt;text x=\"45\" y=\"112\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\"&gt;Tái bản&lt;/text&gt;&lt;line x1=\"160\" y1=\"54\" x2=\"253\" y2=\"54\" stroke=\"#333\" stroke-width=\"1.8\" marker-end=\"url(#arr38)\"/&gt;&lt;text x=\"207\" y=\"44\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\"&gt;Phiên mã&lt;/text&gt;&lt;line x1=\"255\" y1=\"72\" x2=\"162\" y2=\"72\" stroke=\"#333\" stroke-width=\"1.8\" marker-end=\"url(#arr38)\"/&gt;&lt;text x=\"207\" y=\"92\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\"&gt;Phiên mã ngược&lt;/text&gt;&lt;line x1=\"330\" y1=\"63\" x2=\"393\" y2=\"63\" stroke=\"#333\" stroke-width=\"1.8\" marker-end=\"url(#arr38)\"/&gt;&lt;text x=\"362\" y=\"44\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\"&gt;Dịch mã&lt;/text&gt;&lt;/svg&gt;]",
+       "lv": 1,
+       "k": "lt",
+       "a": "0002",
+       "e": "Trong 4 cơ chế trên hình, ở tế bào nhân thực có 2 cơ chế diễn ra trong nhân tế bào là tái bản DNA và phiên mã (dịch mã diễn ra ở tế bào chất, phiên mã ngược xảy ra ở một số virus).",
+       "n": 38
+      },
+      {
+       "t": "sa",
+       "s": "Có bao nhiêu nhận định sau đây đúng về quá trình truyền đạt thông tin di truyền ở vi khuẩn?<br>(1) Phiên mã và dịch mã đều có thể diễn ra trong tế bào chất.<br>(2) RNA polymerase sử dụng một mạch DNA làm khuôn và tổng hợp RNA theo chiều 5'→3'.<br>(3) Do không có màng nhân, ribosome có thể bắt đầu dịch mã khi phân tử mRNA vẫn đang được phiên mã.<br>(4) Ribosome trực tiếp sử dụng DNA làm khuôn để tổng hợp chuỗi polypeptide.",
+       "lv": 1,
+       "k": "lt",
+       "a": "0003",
+       "e": "Có 3 nhận định đúng là (1), (2) và (3); nhận định (4) sai vì ribosome sử dụng mRNA làm khuôn để tổng hợp chuỗi polypeptide.",
+       "n": 39
+      },
+      {
+       "t": "sa",
+       "s": "Có bao nhiêu phát biểu sau đây đúng về mã di truyền?<br>(1) Mã di truyền được đọc trên mRNA theo chiều 5'→3'.<br>(2) Có 61 codon mã hóa amino acid và 3 codon kết thúc.<br>(3) Tính thoái hóa thể hiện ở việc nhiều codon khác nhau có thể cùng mã hóa một amino acid.<br>(4) Một codon có thể mã hóa nhiều amino acid khác nhau tùy loại tế bào.",
+       "lv": 1,
+       "k": "lt",
+       "a": "0003",
+       "e": "Có 3 phát biểu đúng là (1), (2) và (3); phát biểu (4) sai vì mỗi codon chỉ mã hóa cho một loại amino acid duy nhất (tính đặc hiệu).",
+       "n": 40
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
