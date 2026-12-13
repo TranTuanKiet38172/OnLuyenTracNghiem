@@ -1,0 +1,482 @@
+{
+ "id": "sinh-bai-8-hoc-thuyet-di-truyen-mendel",
+ "subject": "Sinh học",
+ "name": "Bài 8: Học thuyết di truyền mendel",
+ "chapters": [
+  {
+   "name": "Chung",
+   "lessons": [
+    {
+     "id": "bai-8-hoc-thuyet-di-truyen-mendel",
+     "name": "Bài 8: Học thuyết di truyền mendel",
+     "qs": [
+      {
+       "t": "mc",
+       "s": "Trong một thí nghiệm về màu hoa ở đậu Hà Lan, Mendel chọn hai dòng thuần chủng khác nhau về màu hoa, cho lai với nhau, sau đó tiếp tục theo dõi và đếm số lượng lớn cây con ở các thế hệ sau. Đặc điểm nào của cách nghiên cứu trên có ý nghĩa quan trọng nhất giúp Mendel phát hiện quy luật di truyền?",
+       "k": "lt",
+       "o": [
+        "Chỉ quan sát những cây có kiểu hình trội.",
+        "Theo dõi riêng từng tính trạng và phân tích tỉ lệ kiểu hình ở số lượng lớn đời con.",
+        "Chỉ sử dụng các cây có cùng kiểu hình.",
+        "Không cần kiểm soát nguồn gốc của cây bố mẹ."
+       ],
+       "a": 1,
+       "e": "Phương pháp độc đáo của Mendel là phân tích riêng rẽ sự di truyền của từng cặp tính trạng trên số lượng lớn cá thể đời con để rút ra quy luật thống kê.",
+       "n": 1
+      },
+      {
+       "t": "mc",
+       "s": "Ở đậu Hà Lan, allele A quy định thân cao trội hoàn toàn so với allele a quy định thân thấp. Một cây thân cao chưa biết kiểu gene được lai với cây thân thấp. Kết quả thu được như bảng bên dưới. Kết luận nào sau đây phù hợp nhất?<br>[table: Kết quả phép lai phân tích cây thân cao ;; Kiểu hình đời con | Số cây ;; Thân cao | 98 ;; Thân thấp | 102]",
+       "lv": 1,
+       "k": "tt",
+       "o": [
+        "Cây thân cao có kiểu gene AA.",
+        "Cây thân cao có kiểu gene Aa.",
+        "Cây thân thấp có kiểu gene Aa.",
+        "Kết quả lai không cho phép xác định kiểu gene cây thân cao."
+       ],
+       "a": 1,
+       "e": "Phép lai phân tích cho tỉ lệ đời con 98 thân cao : 102 thân thấp ≈ 1 : 1 nên cây thân cao đem lai có kiểu gene dị hợp Aa.",
+       "n": 2
+      },
+      {
+       "t": "mc",
+       "s": "Ở một cây đậu Hà Lan, gene quy định màu hoa nằm tại một vị trí xác định trên một cặp NST tương đồng. Trên một NST, gene này mang dạng A quy định hoa đỏ; trên NST tương đồng còn lại, gene tại cùng vị trí mang dạng a quy định hoa trắng. Nhận định nào sau đây là đúng?",
+       "k": "lt",
+       "o": [
+        "A và a là hai gene khác nhau vì quy định hai kiểu hình khác nhau.",
+        "A và a là hai allele của cùng một gene vì nằm ở cùng locus và quy định cùng một tính trạng.",
+        "A và a là hai gene không allele vì nằm trên hai NST khác nhau.",
+        "A và a chỉ được coi là allele khi chúng cùng tạo ra một kiểu hình."
+       ],
+       "a": 1,
+       "e": "Các trạng thái khác nhau của cùng một gene nằm tại cùng một locus trên cặp NST tương đồng được gọi là các allele của gene đó.",
+       "n": 3
+      },
+      {
+       "t": "mc",
+       "s": "Kiểu gene của cơ thể mang tính trạng trội có thể xác định được bằng phép lai",
+       "k": "lt",
+       "o": [
+        "phân tích.",
+        "khác thứ.",
+        "khác dòng.",
+        "thuận nghịch."
+       ],
+       "a": 0,
+       "e": "Lai phân tích (lai giữa cá thể mang tính trạng trội chưa biết kiểu gene với cá thể mang tính trạng lặn) dùng để xác định kiểu gene của cơ thể mang tính trạng trội.",
+       "n": 4
+      },
+      {
+       "t": "mc",
+       "s": "Bản chất quy luật phân li của Mendel là",
+       "k": "lt",
+       "o": [
+        "sự phân li kiểu hình ở F<sub>2</sub> theo tỉ lệ 1 : 1 : 1 : 1.",
+        "sự phân li đồng đều của các allele về các giao tử trong quá trình giảm phân.",
+        "sự phân li kiểu hình ở F<sub>2</sub> theo tỉ lệ 1 : 2 : 1.",
+        "sự phân li kiểu hình ở F<sub>2</sub> theo tỉ lệ 3 : 1."
+       ],
+       "a": 1,
+       "e": "Quy luật phân li phản ánh sự phân li đồng đều của mỗi allele trong cặp về các giao tử khi giảm phân, nên mỗi giao tử chỉ chứa một allele của cặp.",
+       "n": 5
+      },
+      {
+       "t": "mc",
+       "s": "Ở một giống cây, bố có kiểu gene AAbb và mẹ có kiểu gene aaBB. Ở thế hệ con sau quá trình sinh sản hữu tính, xuất hiện các tổ hợp allele mà ở bố và mẹ ban đầu không có. Hiện tượng trên được giải thích chủ yếu bởi",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "tác động trực tiếp của môi trường làm thay đổi kiểu gene của con.",
+        "sự phát sinh đột biến gene mới ở tất cả các cá thể con.",
+        "sự phân li và tổ hợp lại các allele của bố và mẹ trong quá trình sinh sản hữu tính.",
+        "sự thay đổi số lượng NST trong quá trình nguyên phân."
+       ],
+       "a": 2,
+       "e": "Quá trình giảm phân tạo giao tử và thụ tinh làm phân li, tổ hợp lại các allele của bố mẹ, tạo ra biến dị tổ hợp.",
+       "n": 6
+      },
+      {
+       "t": "mc",
+       "s": "Ở một loài thực vật, allele A quy định thân cao trội hoàn toàn so với allele a quy định thân thấp. Biết rằng không xảy ra đột biến. Theo lí thuyết, phép lai nào sau đây cho đời con có cả cây thân cao và cây thân thấp?",
+       "k": "lt",
+       "o": [
+        "Aa × Aa.",
+        "Aa × AA.",
+        "AA × aa.",
+        "aa × aa."
+       ],
+       "a": 0,
+       "e": "Phép lai Aa × Aa tạo đời con có tỉ lệ kiểu hình 3 thân cao (A_) : 1 thân thấp (aa), gồm cả hai loại kiểu hình.",
+       "n": 7
+      },
+      {
+       "t": "mc",
+       "s": "Ở một giống cây, allele A quy định quả đỏ trội hoàn toàn so với allele a quy định quả vàng. Nhà chọn giống cho ba cây quả đỏ tự thụ phấn và thu được kết quả như bảng bên. Nếu cần chọn cây có khả năng là dòng thuần về tính trạng quả đỏ, nên ưu tiên<br>[table: Kết quả tự thụ phấn của ba cây quả đỏ ;; Cây | Quả đỏ ở đời con | Quả vàng ở đời con ;; I | 120 | 0 ;; II | 92 | 28 ;; III | 117 | 0]",
+       "lv": 1,
+       "k": "tt",
+       "o": [
+        "chỉ cây II.",
+        "cây I và III.",
+        "cây I và II.",
+        "cả ba cây."
+       ],
+       "a": 1,
+       "e": "Cây I và III tự thụ phấn cho đời con 100% quả đỏ nên có khả năng thuần chủng (AA), còn cây II phân li tỉ lệ 92 : 28 ≈ 3 : 1 nên có kiểu gene dị hợp Aa.",
+       "n": 8
+      },
+      {
+       "t": "mc",
+       "s": "Ở đậu Hà Lan, allele A quy định hạt vàng trội hoàn toàn so với allele a quy định hạt xanh. Hai cây hạt vàng được lai với nhau, thu được 302 cây hạt vàng và 98 cây hạt xanh. Kết luận nào sau đây phù hợp nhất với kết quả thí nghiệm?",
+       "lv": 1,
+       "k": "tt",
+       "o": [
+        "Cả hai cây bố mẹ đều có kiểu gene AA.",
+        "Một cây có kiểu gene AA, cây còn lại có kiểu gene Aa.",
+        "Cả hai cây bố mẹ đều có kiểu gene Aa.",
+        "Không thể suy luận kiểu gene của bố mẹ từ kết quả trên."
+       ],
+       "a": 2,
+       "e": "Tỉ lệ đời con thu được 302 hạt vàng : 98 hạt xanh ≈ 3 : 1, phù hợp với kết quả của phép lai giữa hai cơ thể dị hợp Aa × Aa.",
+       "n": 9
+      },
+      {
+       "t": "mc",
+       "s": "Một cơ sở sản xuất giống muốn tạo một lô cây có tất cả cá thể con đều biểu hiện tính trạng lặn. Biết tính trạng do một gene có hai allele quy định, allele A trội hoàn toàn so với allele a. Phương án chọn bố mẹ nào sau đây đáp ứng chắc chắn yêu cầu trên?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Hai cây đều có kiểu hình trội nhưng chưa biết kiểu gene.",
+        "Một cây dị hợp và một cây có kiểu hình lặn.",
+        "Hai cây đều có kiểu hình lặn.",
+        "Một cây thuần chủng trội và một cây có kiểu hình lặn."
+       ],
+       "a": 2,
+       "e": "Hai cây có kiểu hình lặn đều mang kiểu gene đồng hợp lặn aa nên khi lai với nhau chắc chắn cho đời con 100% aa biểu hiện tính trạng lặn.",
+       "n": 10
+      },
+      {
+       "t": "mc",
+       "s": "Phương pháp nghiên cứu của Mendel gồm các nội dung sau:<br>(1) Phân tích và giải thích kết quả lai qua ba thế hệ F<sub>1</sub>, F<sub>2</sub>, F<sub>3</sub>.<br>(2) Kiểm chứng giả thuyết.<br>(3) Lai các dòng thuần chủng khác nhau về các cặp tính trạng tương phản.<br>(4) Đề xuất giả thuyết mới.<br>(5) Đề xuất quy luật di truyền.<br>(6) Tạo các dòng thuần chủng bằng cách tự thụ phấn qua nhiều thế hệ.<br>Trình tự các bước thí nghiệm trong nghiên cứu là:",
+       "k": "lt",
+       "o": [
+        "6 → 3 → 1 → 4 → 2 → 5.",
+        "6 → 1 → 2 → 3 → 4 → 5.",
+        "6 → 3 → 2 → 4 → 1 → 5.",
+        "6 → 1 → 2 → 4 → 3 → 5."
+       ],
+       "a": 0,
+       "e": "Trình tự nghiên cứu của Mendel: tạo dòng thuần (6) → lai các dòng thuần (3) → phân tích kết quả F<sub>1</sub>, F<sub>2</sub>, F<sub>3</sub> (1) → đề xuất giả thuyết (4) → kiểm chứng giả thuyết (2) → đề xuất quy luật di truyền (5).",
+       "n": 11
+      },
+      {
+       "t": "mc",
+       "s": "Ở một loài thực vật lưỡng bội, allele A quy định thân cao trội hoàn toàn so với allele a quy định thân thấp; allele B quy định hoa đỏ trội hoàn toàn so với allele b quy định hoa vàng, các gene phân li độc lập. Cho cây thân cao, hoa đỏ (P) tự thụ phấn, thu được F<sub>1</sub> gồm 4 loại kiểu hình. Cho cây P giao phấn với hai cây khác nhau:<br>- Với cây thứ nhất, thu được đời con có kiểu hình phân li theo tỉ lệ 1 : 1 : 1 : 1.<br>- Với cây thứ hai, thu được đời con chỉ có một loại kiểu hình.<br>Biết rằng không xảy ra đột biến và các cá thể con có sức sống như nhau. Kiểu gene của cây P, cây thứ nhất và cây thứ hai lần lượt là:",
+       "lv": 2,
+       "k": "tt",
+       "o": [
+        "AaBb, Aabb, AABB.",
+        "AaBb, aaBb, AABb.",
+        "AaBb, aabb, AABB.",
+        "AaBb, aabb, AaBB."
+       ],
+       "a": 2,
+       "e": "Cây P tự thụ phấn tạo 4 kiểu hình nên P có kiểu gene AaBb; P lai phân tích với cây thứ nhất (aabb) cho tỉ lệ 1 : 1 : 1 : 1; P lai với cây thứ hai đồng hợp trội (AABB) cho 100% thân cao, hoa đỏ.",
+       "n": 12
+      },
+      {
+       "t": "mc",
+       "s": "Một loài thực vật, ba gene A/a, B/b và D/d nằm trên ba cặp NST khác nhau. Sau khi lai hai cây, người ta phân tích kiểu gene của 200 cây con bằng chỉ thị phân tử và thu được kết quả như bảng bên. Phép lai nào sau đây phù hợp nhất với kết quả trên?<br>[table: Kết quả phân tích kiểu gene của 200 cây con ;; Locus | Kiểu gene ở đời con ;; A/a | 102 Aa : 98 aa ;; B/b | 200 Bb ;; D/d | 200 DD]",
+       "lv": 1,
+       "k": "tt",
+       "o": [
+        "AabbDD × aabbDD.",
+        "AabbDD × aaBBDD.",
+        "AaBBDD × aabbDD.",
+        "AabbDd × aaBBDD."
+       ],
+       "a": 1,
+       "e": "Xét riêng từng locus ở đời con: 102 Aa : 98 aa ≈ 1 : 1 (từ Aa × aa), 100% Bb (từ bb × BB) và 100% DD (từ DD × DD), tổ hợp lại được phép lai AabbDD × aaBBDD.",
+       "n": 13
+      },
+      {
+       "t": "mc",
+       "s": "Một nhóm học sinh nghiên cứu sự di truyền màu mắt ở cá mún. Hai dòng thuần chủng mắt đỏ và mắt xanh được sử dụng để thực hiện các phép lai. Kết quả như bảng bên. Giả sử tính trạng do một gene có hai allele quy định. Kết luận nào sau đây phù hợp nhất?<br>[table: Kết quả các phép lai màu mắt ở cá mún ;; Phép lai | Kết quả đời con ;; Mắt đỏ × mắt xanh | 100% mắt đỏ ;; Mắt xanh × mắt đỏ | 100% mắt đỏ ;; F_{1} mắt đỏ × F_{1} mắt đỏ | 148 mắt đỏ : 52 mắt xanh ;; F_{1} mắt đỏ × mắt xanh | 51 mắt đỏ : 49 mắt xanh]",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Allele quy định mắt xanh trội hoàn toàn so với allele quy định mắt đỏ.",
+        "Allele quy định mắt đỏ trội hoàn toàn so với allele quy định mắt xanh.",
+        "Màu mắt di truyền theo dòng mẹ vì hai phép lai thuận nghịch đều cho F<sub>1</sub> mắt đỏ.",
+        "Màu mắt chắc chắn do nhiều gene tương tác quy định."
+       ],
+       "a": 1,
+       "e": "Lai hai dòng thuần chủng mắt đỏ và mắt xanh thu được F<sub>1</sub> 100% mắt đỏ và F<sub>2</sub> phân li tỉ lệ 148 : 52 ≈ 3 : 1 nên allele quy định mắt đỏ trội hoàn toàn so với allele quy định mắt xanh.",
+       "n": 14
+      },
+      {
+       "t": "mc",
+       "s": "Ở một giống cây, hai gene A/a và B/b nằm trên hai cặp NST khác nhau. Nhà chọn giống cần chọn một cây thuần chủng về cả hai tính trạng để làm dòng bố mẹ. Kết quả phân tích kiểu gene của bốn cây như sau. Cây nào phù hợp nhất với yêu cầu?",
+       "k": "lt",
+       "o": [
+        "AABb.",
+        "AaBB.",
+        "AAbb.",
+        "AaBb."
+       ],
+       "a": 2,
+       "e": "Cây thuần chủng về cả hai cặp tính trạng phải có kiểu gene đồng hợp tử ở cả hai cặp gene, do đó kiểu gene AAbb phù hợp.",
+       "n": 15
+      },
+      {
+       "t": "mc",
+       "s": "Một cơ sở chọn giống cho bốn dòng cây tự thụ phấn qua một thế hệ. Kết quả như bảng bên. Giả sử các tính trạng đang xét do các gene có hai allele, trội hoàn toàn và không có đột biến mới. Dòng nào chắc chắn không thuần chủng?<br>[table: Kết quả tự thụ phấn của bốn dòng cây ;; Dòng | Kết quả đời con ;; I | 100% cùng kiểu hình với cây mẹ ;; II | Xuất hiện hai kiểu hình khác nhau ;; III | 100% cùng kiểu hình với cây mẹ ;; IV | 100% cùng kiểu hình với cây mẹ]",
+       "k": "lt",
+       "o": [
+        "Dòng I.",
+        "Dòng II.",
+        "Dòng III.",
+        "Dòng IV."
+       ],
+       "a": 1,
+       "e": "Dòng II khi tự thụ phấn cho đời con phân li thành hai kiểu hình khác nhau nên chắc chắn có kiểu gene dị hợp tử, không thuần chủng.",
+       "n": 16
+      },
+      {
+       "t": "mc",
+       "s": "Ở đậu Hà Lan, xét 2 cặp gene A, a và B, b trên 2 cặp NST. Theo lí thuyết, sự di truyền của 2 cặp gene này tuân theo quy luật nào sau đây?",
+       "k": "lt",
+       "o": [
+        "Phân li độc lập.",
+        "Hoán vị gene.",
+        "Liên kết gene.",
+        "Di truyền liên kết giới tính."
+       ],
+       "a": 0,
+       "e": "Hai cặp gene nằm trên hai cặp NST tương đồng khác nhau nên phân li độc lập với nhau trong quá trình giảm phân hình thành giao tử.",
+       "n": 17
+      },
+      {
+       "t": "mc",
+       "s": "Phép lai hai cặp tính trạng phân li độc lập, F<sub>1</sub> thu được: cặp tính trạng thứ nhất có tỉ lệ kiểu hình là 3 : 1, cặp tính trạng thứ hai là 1 : 1. Tỉ lệ phân li kiểu hình chung của F<sub>1</sub> là:",
+       "lv": 1,
+       "k": "tt",
+       "o": [
+        "1 : 2 : 1.",
+        "3 : 3 : 1 : 1.",
+        "3 : 1 : 2 : 1.",
+        "9 : 3 : 3 : 1."
+       ],
+       "a": 1,
+       "e": "Vì hai cặp tính trạng di truyền phân li độc lập nên tỉ lệ kiểu hình chung ở F<sub>1</sub> bằng tích tỉ lệ từng cặp: (3 : 1) × (1 : 1) = 3 : 3 : 1 : 1.",
+       "n": 18
+      },
+      {
+       "t": "mc",
+       "s": "Theo lí thuyết, quá trình giảm phân ở cơ thể có kiểu gene nào sau đây không tạo giao tử AB?",
+       "k": "lt",
+       "o": [
+        "AABB.",
+        "AaBb.",
+        "aabb.",
+        "AAbb."
+       ],
+       "a": 2,
+       "e": "Cơ thể có kiểu gene aabb chỉ mang các allele lặn a và b nên khi giảm phân chỉ tạo ra một loại giao tử duy nhất là ab, không tạo giao tử AB.",
+       "n": 19
+      },
+      {
+       "t": "mc",
+       "s": "Ở một loài thực vật, allele A quy định thân cao trội hoàn toàn so với allele a quy định thân thấp; allele B quy định quả tròn trội hoàn toàn so với allele b quy định quả dài. Theo lí thuyết, phép lai nào sau đây cho đời con có tỉ lệ kiểu gene giống tỉ lệ kiểu hình?",
+       "lv": 1,
+       "k": "tt",
+       "o": [
+        "AABB × aabb.",
+        "Aabb × aabb.",
+        "AABB × Aabb.",
+        "AaBb × aabb."
+       ],
+       "a": 3,
+       "e": "Phép lai phân tích AaBb × aabb tạo đời con có tỉ lệ kiểu gene 1 AaBb : 1 Aabb : 1 aaBb : 1 aabb (1 : 1 : 1 : 1), trùng với tỉ lệ kiểu hình 1 cao, tròn : 1 cao, dài : 1 thấp, tròn : 1 thấp, dài.",
+       "n": 20
+      },
+      {
+       "t": "tf",
+       "s": "Ở đậu Hà Lan, allele A quy định thân cao trội hoàn toàn so với allele a quy định thân thấp; allele B quy định hoa tím trội hoàn toàn so với allele b quy định hoa trắng, các gene phân li độc lập. Biết rằng không xảy ra đột biến. Theo lí thuyết, phát biểu sau đây là Đúng hay Sai?",
+       "lv": 1,
+       "k": "tt",
+       "st": [
+        [
+         "Ở loài này có tối đa 4 loại kiểu gene quy định kiểu hình thân cao, hoa tím.",
+         1,
+         "Kiểu hình thân cao, hoa tím (A_B_) gồm 4 kiểu gene là AABB, AABb, AaBB và AaBb."
+        ],
+        [
+         "Cho một cây thân cao, hoa trắng tự thụ phấn, có thể thu được đời con có số cây thân cao, hoa trắng chiếm 25%.",
+         0,
+         "Cây thân cao, hoa trắng (AAbb hoặc Aabb) tự thụ phấn cho đời con có tỉ lệ thân cao, hoa trắng là 100% hoặc 75%, không thể đạt 25%."
+        ],
+        [
+         "Cho một cây thân cao, hoa tím tự thụ phấn, nếu thu được đời con có 4 loại kiểu hình thì số cây thân cao, hoa trắng ở đời con chiếm 18,75%.",
+         1,
+         "Đời con có 4 loại kiểu hình chứng tỏ cây đem lai có kiểu gene AaBb, khi tự thụ phấn cho tỉ lệ thân cao, hoa trắng (A_bb) bằng 3/4 × 1/4 = 3/16 = 18,75%."
+        ],
+        [
+         "Cho một cây thân cao, hoa tím giao phấn với cây có kiểu gene đồng hợp tử lặn, có thể thu được đời con có 2 loại kiểu hình.",
+         1,
+         "Khi lai cây AABb hoặc AaBB với cây aabb sẽ thu được đời con phân li kiểu hình theo tỉ lệ 1 : 1 gồm 2 loại kiểu hình."
+        ]
+       ],
+       "n": 21
+      },
+      {
+       "t": "tf",
+       "s": "Ở một giống cây trồng, allele A quy định quả đỏ trội hoàn toàn so với a quy định quả vàng; allele B quy định quả tròn trội hoàn toàn so với b quy định quả dài. Hai gene nằm trên hai cặp NST khác nhau. Cho cây AaBb tự thụ phấn, thu được 320 cây con với kết quả như bảng bên. Dựa vào kết quả trên và kiến thức về quy luật Mendel, mỗi nhận định sau đây là Đúng hay Sai?<br>[table: Kết quả phân li kiểu hình ở đời con ;; Kiểu hình | Số cây ;; Quả đỏ, tròn | 181 ;; Quả đỏ, dài | 59 ;; Quả vàng, tròn | 61 ;; Quả vàng, dài | 19]",
+       "lv": 1,
+       "k": "tt",
+       "st": [
+        [
+         "Kết quả thu được phù hợp với sự phân li độc lập của hai cặp allele.",
+         1,
+         "Tỉ lệ phân li kiểu hình ở đời con là 181 : 59 : 61 : 19 xấp xỉ 9 : 3 : 3 : 1, nghiệm đúng quy luật phân li độc lập."
+        ],
+        [
+         "Trong nhóm cây quả đỏ, tròn có thể có 4 loại kiểu gene khác nhau.",
+         1,
+         "Nhóm kiểu hình trội hai tính trạng (A_B_) bao gồm 4 kiểu gene là AABB, AABb, AaBB và AaBb."
+        ],
+        [
+         "Chọn ngẫu nhiên 1 cây quả đỏ, tròn thì xác suất cây đó thuần chủng về cả hai cặp gene là 1/9.",
+         1,
+         "Trong 9 phần kiểu hình A_B_ ở đời con, kiểu gene đồng hợp trội AABB chiếm 1 phần nên xác suất thu được là 1/9."
+        ],
+        [
+         "Nếu đem một cây quả đỏ, tròn chưa biết kiểu gene lai với cây aabb và đời con xuất hiện 4 kiểu hình theo tỉ lệ 1 : 1 : 1 : 1 thì cây đem lai có kiểu gene AaBb.",
+         1,
+         "Phép lai phân tích cho 4 kiểu hình tỉ lệ 1 : 1 : 1 : 1 chứng tỏ cơ thể đem lai tạo ra 4 loại giao tử với tỉ lệ bằng nhau nên có kiểu gene AaBb."
+        ]
+       ],
+       "n": 22
+      },
+      {
+       "t": "tf",
+       "s": "Một loài thực vật, cho cây thân cao, lá nguyên giao phấn với cây thân thấp, lá xẻ (P), thu được F<sub>1</sub> gồm toàn cây thân cao, lá nguyên. Lai phân tích cây F<sub>1</sub>, thu được F<sub>a</sub> có kiểu hình phân li theo tỉ lệ 1 cây thân cao, lá nguyên : 1 cây thân cao, lá xẻ : 1 cây thân thấp, lá nguyên : 1 cây thân thấp, lá xẻ. Biết mỗi gene quy định 1 tính trạng. Theo lí thuyết, phát biểu sau đây Đúng hay Sai?",
+       "lv": 1,
+       "k": "tt",
+       "st": [
+        [
+         "Cây thân thấp, lá nguyên ở F<sub>a</sub> giảm phân bình thường tạo ra 4 loại giao tử.",
+         0,
+         "Cây thân thấp, lá nguyên ở F<sub>a</sub> có kiểu gene dị hợp một cặp (aaBb) nên giảm phân bình thường chỉ tạo ra 2 loại giao tử là aB và ab."
+        ],
+        [
+         "Cho cây F<sub>1</sub> tự thụ phấn, thu được F<sub>2</sub> có 1/3 số cây thân cao, lá xẻ.",
+         0,
+         "Cây F<sub>1</sub> có kiểu gene AaBb tự thụ phấn cho đời F<sub>2</sub> có tỉ lệ cây thân cao, lá xẻ (A_bb) bằng 3/4 × 1/4 = 3/16."
+        ],
+        [
+         "Cây thân cao, lá xẻ ở F<sub>a</sub> đồng hợp tử về 2 cặp gene.",
+         0,
+         "Cây thân cao, lá xẻ ở F<sub>a</sub> có kiểu gene Aabb, chỉ đồng hợp tử về cặp gene B/b và dị hợp tử về cặp gene A/a."
+        ],
+        [
+         "Cây thân cao, lá nguyên ở F<sub>a</sub> và cây thân cao, lá nguyên ở F<sub>1</sub> có kiểu gene giống nhau.",
+         1,
+         "Cả cây thân cao, lá nguyên ở F<sub>1</sub> và cây thân cao, lá nguyên thu được từ phép lai phân tích F<sub>a</sub> đều có kiểu gene dị hợp hai cặp AaBb."
+        ]
+       ],
+       "n": 23
+      },
+      {
+       "t": "tf",
+       "s": "Tính trạng màu mắt ở cá kiếm do 1 gene có 2 allele quy định. Một nhóm học sinh tiến hành thí nghiệm và ghi lại kết quả ở bảng sau:<br>[table: Kết quả phép lai thuận và phép lai nghịch màu mắt cá kiếm ;; Thế hệ | Phép lai thuận | Phép lai nghịch ;; P | ♀ Cá mắt đen × ♂ Cá mắt đỏ | ♀ Cá mắt đỏ × ♂ Cá mắt đen ;; F_{1} | 100% cá ♀, ♂ mắt đen | 100% cá ♀, ♂ mắt đen ;; F_{2} | 75% cá ♀, ♂ mắt đen : 25% cá ♀, ♂ mắt đỏ | 75% cá ♀, ♂ mắt đen : 25% cá ♀, ♂ mắt đỏ]<br>Trong các kết luận sau đây mà nhóm học sinh rút ra từ kết quả thí nghiệm trên, kết luận nào là đúng, kết luận nào sai?",
+       "lv": 1,
+       "k": "tt",
+       "st": [
+        [
+         "F<sub>2</sub> có tỉ lệ kiểu gene là 1 : 2 : 1.",
+         1,
+         "F<sub>1</sub> dị hợp tử (Aa) giao phối với nhau tạo ra thế hệ F<sub>2</sub> có tỉ lệ kiểu gene 1 AA : 2 Aa : 1 aa."
+        ],
+        [
+         "Gene quy định tính trạng màu mắt nằm trên NST thường.",
+         1,
+         "Kết quả phép lai thuận và phép lai nghịch đều giống nhau và phân bố đồng đều ở cả hai giới đực và cái nên gene nằm trên NST thường."
+        ],
+        [
+         "Trong tổng số cá mắt đen ở F<sub>2</sub>, có 50% số cá có kiểu gene dị hợp.",
+         0,
+         "Trong tổng số cá mắt đen ở F<sub>2</sub> gồm 1 AA và 2 Aa, số cá có kiểu gene dị hợp chiếm tỉ lệ 2/3 (khoảng 66,7%)."
+        ],
+        [
+         "Allele quy định mắt đen trội hoàn toàn so với allele quy định mắt đỏ.",
+         1,
+         "Lai hai dòng thuần chủng mắt đen và mắt đỏ thu được F<sub>1</sub> đồng loạt biểu hiện tính trạng mắt đen."
+        ]
+       ],
+       "n": 24
+      },
+      {
+       "t": "tf",
+       "s": "Một cơ sở chọn giống cà chua có hai dòng thuần:<br>- Dòng I: quả đỏ, mẫn cảm với bệnh héo xanh.<br>- Dòng II: quả vàng, kháng bệnh héo xanh.<br>Biết màu quả do gene A/a quy định, allele A quy định quả đỏ trội hoàn toàn so với a quy định quả vàng; khả năng kháng bệnh do gene B/b quy định, allele B quy định kháng bệnh trội hoàn toàn so với b quy định mẫn cảm. Hai gene nằm trên hai cặp NST khác nhau.<br>Cho hai dòng trên lai với nhau, thu được F<sub>1</sub> 100% quả đỏ, kháng bệnh. Cho F<sub>1</sub> tự thụ phấn tạo F<sub>2</sub> để chọn các cây vừa quả đỏ vừa kháng bệnh làm vật liệu tạo giống mới.<br>Mỗi nhận định sau đây là Đúng hay Sai?",
+       "lv": 1,
+       "k": "lt",
+       "st": [
+        [
+         "Kiểu gene phù hợp của hai dòng bố mẹ là AAbb × aaBB, còn F<sub>1</sub> có kiểu gene AaBb.",
+         1,
+         "Dòng I thuần chủng quả đỏ, mẫn cảm có kiểu gene AAbb và dòng II thuần chủng quả vàng, kháng bệnh có kiểu gene aaBB, lai với nhau tạo F<sub>1</sub> dị hợp AaBb."
+        ],
+        [
+         "Ở F<sub>2</sub>, sự xuất hiện cả cây quả vàng, kháng bệnh và cây quả đỏ, mẫn cảm là kết quả của sự tổ hợp lại các allele từ hai dòng bố mẹ.",
+         0,
+         "Hai kiểu hình quả vàng, kháng bệnh và quả đỏ, mẫn cảm là kiểu hình vốn có của hai dòng bố mẹ ban đầu, còn các biến dị tổ hợp mới xuất hiện ở F<sub>2</sub> là quả đỏ, kháng bệnh và quả vàng, mẫn cảm."
+        ],
+        [
+         "Trong số các cây F<sub>2</sub> có quả đỏ, kháng bệnh, theo lí thuyết chỉ một phần có kiểu gene AABB và có thể truyền ổn định cả hai tính trạng mong muốn cho đời sau.",
+         1,
+         "Trong 9 phần cây quả đỏ, kháng bệnh (A_B_) ở F<sub>2</sub>, chỉ có 1 phần mang kiểu gene đồng hợp AABB có khả năng di truyền ổn định qua các thế hệ."
+        ],
+        [
+         "Chỉ cần chọn tất cả cây F<sub>2</sub> có quả đỏ, kháng bệnh là có thể khẳng định đã tạo được một dòng thuần ổn định về hai tính trạng này.",
+         0,
+         "Phần lớn cây quả đỏ, kháng bệnh ở F<sub>2</sub> có kiểu gene dị hợp (AABb, AaBB, AaBb) nên sẽ tiếp tục phân li tính trạng ở đời sau, cần kiểm tra độ thuần chủng trước khi chọn làm giống."
+        ]
+       ],
+       "n": 25
+      },
+      {
+       "t": "tf",
+       "s": "Ở một loài thực vật, allele A quy định hoa đỏ trội hoàn toàn so với allele a quy định hoa trắng. Một cây hoa đỏ có kiểu gene Aa được cho tự thụ phấn. Các cây con được trồng trong cùng điều kiện và phân tích bằng chỉ thị phân tử, thu được kết quả như bảng bên. Mỗi nhận định sau đây là Đúng hay Sai?<br>[table: Kết quả phân tích kiểu gene đời con của cây hoa đỏ Aa ;; Kiểu gene | AA | Aa | aa ;; Số cây | 24 | 49 | 23]",
+       "lv": 1,
+       "k": "tt",
+       "st": [
+        [
+         "Kết quả trên phù hợp với tỉ lệ kiểu gene xấp xỉ 1AA : 2Aa : 1aa.",
+         1,
+         "Số lượng cây con phân bố là 24 AA : 49 Aa : 23 aa, xấp xỉ đúng tỉ lệ lí thuyết 1 : 2 : 1 của phép lai Aa × Aa."
+        ],
+        [
+         "Trong quần thể cây con, số cây hoa đỏ dự kiến nhiều xấp xỉ ba lần số cây hoa trắng.",
+         1,
+         "Tổng số cây hoa đỏ (AA và Aa) là 24 + 49 = 73 cây, xấp xỉ gấp 3 lần số cây hoa trắng (23 cây)."
+        ],
+        [
+         "Các cây có kiểu gene Aa sẽ đồng thời tạo cả hoa đỏ và hoa trắng trên cùng một cây vì chúng mang cả hai allele A và a.",
+         0,
+         "Do allele A trội hoàn toàn so với allele a nên cơ thể dị hợp Aa chỉ biểu hiện kiểu hình hoa đỏ đồng nhất."
+        ],
+        [
+         "Nếu chỉ quan sát một cây có hoa đỏ thì chưa thể xác định chắc chắn cây đó có kiểu gene AA hay Aa.",
+         1,
+         "Vì cả hai kiểu gene AA và Aa đều biểu hiện kiểu hình hoa đỏ nên không thể phân biệt chỉ bằng quan sát hình thái bên ngoài."
+        ]
+       ],
+       "n": 26
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
