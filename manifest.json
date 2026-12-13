@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": "20261213083105320",
+ "version": "20261213084753416",
  "collections": [
   {
    "path": "data/sinh12-tkn-2627.json",
@@ -193,6 +193,10 @@
   {
    "path": "data/sinh-bai-10-di-truyen-gioi-tinh-va-di-truyen.json",
    "v": "20261213083105320"
+  },
+  {
+   "path": "data/sinh-bai-11-lien-ket-gene-va-hoan-vi-gene.json",
+   "v": "20261213084753416"
   }
  ],
  "figures": {
