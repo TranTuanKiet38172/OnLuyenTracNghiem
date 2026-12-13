@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": "20261213062327863",
+ "version": "20261213082316222",
  "collections": [
   {
    "path": "data/sinh12-tkn-2627.json",
@@ -181,6 +181,10 @@
   {
    "path": "data/sinh-bai-12-dot-bien-nhiem-sac-the.json",
    "v": "20261213062327863"
+  },
+  {
+   "path": "data/sinh-bai-8-hoc-thuyet-di-truyen-mendel.json",
+   "v": "20261213082316222"
   }
  ],
  "figures": {
