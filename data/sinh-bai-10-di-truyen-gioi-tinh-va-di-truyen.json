@@ -1,0 +1,354 @@
+{
+ "id": "sinh-bai-10-di-truyen-gioi-tinh-va-di-truyen",
+ "subject": "Sinh học",
+ "name": "Bài 10: Di truyền giới tính và di truyền liên kết với giới tính",
+ "chapters": [
+  {
+   "name": "Chung",
+   "lessons": [
+    {
+     "id": "bai-10-di-truyen-gioi-tinh-va-di-truyen",
+     "name": "Bài 10: Di truyền giới tính và di truyền liên kết với giới tính",
+     "qs": [
+      {
+       "t": "mc",
+       "s": "Ở người, NST X và Y tham gia xác định giới tính. Trên NST X còn có nhiều gene quy định các tính trạng khác như gene liên quan đến khả năng phân biệt màu sắc hoặc đông máu. Từ thông tin trên, nhận định nào sau đây về NST giới tính là đúng?",
+       "k": "lt",
+       "o": [
+        "NST giới tính chỉ mang các gene quy định giới tính.",
+        "NST giới tính mang gene tham gia xác định giới tính và có thể mang gene quy định các tính trạng khác.",
+        "Mọi gene nằm trên NST giới tính đều chỉ biểu hiện ở một giới.",
+        "Chỉ NST Y mới được coi là NST giới tính."
+       ],
+       "a": 1,
+       "e": "Ngoài các gene quy định giới tính, NST giới tính (đặc biệt là NST X) còn mang nhiều gene quy định các tính trạng thường như đông máu, phân biệt màu sắc.",
+       "n": 1
+      },
+      {
+       "t": "mc",
+       "s": "Ở một loài động vật, con cái có cặp NST giới tính XX, con đực có XY. Con cái chỉ tạo giao tử mang X, còn con đực tạo hai loại giao tử mang X hoặc Y với tỉ lệ xấp xỉ bằng nhau. Cơ chế nào giải thích phù hợp nhất việc đời con thường có tỉ lệ đực : cái xấp xỉ 1 : 1?",
+       "k": "lt",
+       "o": [
+        "NST giới tính tự biến đổi sau khi hợp tử được hình thành.",
+        "Hai loại tinh trùng mang X và Y kết hợp ngẫu nhiên với trứng mang X.",
+        "Cơ thể mẹ điều chỉnh giới tính của phôi sau thụ tinh.",
+        "Môi trường sống quyết định hoàn toàn giới tính của hợp tử."
+       ],
+       "a": 1,
+       "e": "Sự phân li cặp NST XY ở con đực tạo ra hai loại tinh trùng X và Y ngang nhau, khi thụ tinh ngẫu nhiên với trứng X tạo ra tỉ lệ hợp tử 1 XX (cái) : 1 XY (đực).",
+       "n": 2
+      },
+      {
+       "t": "mc",
+       "s": "Một nhóm học sinh nghiên cứu sự di truyền chiều cao ở một loài cây có hoa. Ở phép lai thứ nhất, nhóm cho cây đực thân cao × cây cái thân thấp. Để thực hiện phép lai nghịch nhằm so sánh ảnh hưởng của giới tính bố mẹ đến sự di truyền tính trạng, nhóm cần bố trí phép lai nào?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Cây đực thân cao × cây cái thân cao.",
+        "Cây đực thân thấp × cây cái thân thấp.",
+        "Cây đực thân thấp × cây cái thân cao.",
+        "Cây đực thân cao × cây cái thân thấp."
+       ],
+       "a": 2,
+       "e": "Phép lai nghịch thay đổi vai trò giới tính của bố mẹ mang hai tính trạng tương phản so với phép lai thuận: chuyển thành cây đực thân thấp × cây cái thân cao.",
+       "n": 3
+      },
+      {
+       "t": "mc",
+       "s": "Ở ruồi giấm, allele M quy định mắt đỏ trội hoàn toàn so với allele m quy định mắt trắng; gene nằm trên NST X và không có allele tương ứng trên NST Y. Cho ruồi cái mắt đỏ thuần chủng lai với ruồi đực mắt trắng: X<sup>M</sup>X<sup>M</sup> × X<sup>m</sup>Y. Kết quả nào sau đây được dự đoán đúng cho F<sub>1</sub>?",
+       "lv": 1,
+       "k": "tt",
+       "o": [
+        "Con cái đều X<sup>M</sup>X<sup>m</sup>, con đực đều X<sup>M</sup>Y; tất cả đều mắt đỏ.",
+        "Con cái đều X<sup>M</sup>X<sup>M</sup>, con đực đều X<sup>m</sup>Y; con cái đỏ, con đực trắng.",
+        "Cả con đực và con cái đều phân li mắt đỏ : mắt trắng theo tỉ lệ 1 : 1.",
+        "F<sub>1</sub> có bốn kiểu gene với tỉ lệ bằng nhau."
+       ],
+       "a": 0,
+       "e": "Phép lai X<sup>M</sup>X<sup>M</sup> × X<sup>m</sup>Y tạo đời F<sub>1</sub> gồm 1/2 X<sup>M</sup>X<sup>m</sup> (cái mắt đỏ) và 1/2 X<sup>M</sup>Y (đực mắt đỏ), nên 100% cá thể F<sub>1</sub> đều mắt đỏ.",
+       "n": 4
+      },
+      {
+       "t": "mc",
+       "s": "Khi nói về NST giới tính các loài thú, phát biểu nào sau đây đúng?",
+       "k": "lt",
+       "o": [
+        "NST giới tính chỉ có ở tế bào sinh dục mà không có ở tế bào soma.",
+        "NST giới tính chỉ mang các gene quy định tính trạng giới tính.",
+        "Gene nằm ở vùng không tương đồng trên NST Y được di truyền 100% cho giới XY.",
+        "Các gene nằm trên NST giới tính X chỉ truyền cho giới XX."
+       ],
+       "a": 2,
+       "e": "Ở thú, con đực (XY) luôn truyền NST Y cho toàn bộ con đực đời sau nên gene nằm ở vùng không tương đồng trên NST Y di truyền thẳng 100% cho giới XY.",
+       "n": 5
+      },
+      {
+       "t": "mc",
+       "s": "Các vùng trên mỗi NST của cặp NST giới tính XY ở người được kí hiệu bằng các chữ số từ I đến VI trong hình 3. Trong cặp NST giới tính này, vùng tương đồng giữa NST giới tính X và NST giới tính Y gồm các vùng nào sau đây?<br>[svg: &lt;svg viewBox=\"0 0 320 210\" width=\"320\" height=\"210\"&gt;&lt;rect x=\"75\" y=\"15\" width=\"24\" height=\"35\" rx=\"8\" fill=\"#e8eef5\" stroke=\"#333\"/&gt;&lt;rect x=\"75\" y=\"50\" width=\"24\" height=\"105\" fill=\"#ffffff\" stroke=\"#333\"/&gt;&lt;rect x=\"75\" y=\"155\" width=\"24\" height=\"30\" rx=\"8\" fill=\"#e8eef5\" stroke=\"#333\"/&gt;&lt;text x=\"87\" y=\"37\" text-anchor=\"middle\" font-size=\"13\"&gt;I&lt;/text&gt;&lt;text x=\"87\" y=\"107\" text-anchor=\"middle\" font-size=\"13\"&gt;II&lt;/text&gt;&lt;text x=\"87\" y=\"174\" text-anchor=\"middle\" font-size=\"13\"&gt;III&lt;/text&gt;&lt;text x=\"87\" y=\"203\" text-anchor=\"middle\" font-size=\"13\"&gt;NST X&lt;/text&gt;&lt;rect x=\"195\" y=\"15\" width=\"24\" height=\"35\" rx=\"8\" fill=\"#e8eef5\" stroke=\"#333\"/&gt;&lt;rect x=\"195\" y=\"50\" width=\"24\" height=\"45\" fill=\"#ffffff\" stroke=\"#333\"/&gt;&lt;rect x=\"195\" y=\"95\" width=\"24\" height=\"30\" rx=\"8\" fill=\"#e8eef5\" stroke=\"#333\"/&gt;&lt;text x=\"207\" y=\"37\" text-anchor=\"middle\" font-size=\"13\"&gt;IV&lt;/text&gt;&lt;text x=\"207\" y=\"77\" text-anchor=\"middle\" font-size=\"13\"&gt;V&lt;/text&gt;&lt;text x=\"207\" y=\"114\" text-anchor=\"middle\" font-size=\"13\"&gt;VI&lt;/text&gt;&lt;text x=\"207\" y=\"145\" text-anchor=\"middle\" font-size=\"13\"&gt;NST Y&lt;/text&gt;&lt;line x1=\"99\" y1=\"15\" x2=\"195\" y2=\"15\" stroke=\"#666\" stroke-dasharray=\"4,3\"/&gt;&lt;line x1=\"99\" y1=\"50\" x2=\"195\" y2=\"50\" stroke=\"#666\" stroke-dasharray=\"4,3\"/&gt;&lt;line x1=\"99\" y1=\"155\" x2=\"195\" y2=\"95\" stroke=\"#666\" stroke-dasharray=\"4,3\"/&gt;&lt;line x1=\"99\" y1=\"185\" x2=\"195\" y2=\"125\" stroke=\"#666\" stroke-dasharray=\"4,3\"/&gt;&lt;/svg&gt;]",
+       "k": "lt",
+       "o": [
+        "I và IV; II và V.",
+        "II và IV; III và V.",
+        "I và V; II và VI.",
+        "I và IV; III và VI."
+       ],
+       "a": 3,
+       "e": "Hai đầu mút của NST X (vùng I và III) tương đồng với hai đầu mút của NST Y (vùng IV và VI), còn vùng II và V là các vùng không tương đồng.",
+       "n": 6
+      },
+      {
+       "t": "mc",
+       "s": "Loài nào sau đây có cặp NST giới tính ở giới cái là XX, giới đực là XY?",
+       "k": "lt",
+       "o": [
+        "Châu chấu.",
+        "Bướm.",
+        "Ruồi giấm.",
+        "Chim."
+       ],
+       "a": 2,
+       "e": "Ruồi giấm (cùng với người và động vật có vú) có cơ chế xác định giới tính kiểu XX ở con cái và XY ở con đực.",
+       "n": 7
+      },
+      {
+       "t": "mc",
+       "s": "Theo lí thuyết, khi nói về sự di truyền các gene ở thú, phát biểu nào sau đây sai?",
+       "k": "lt",
+       "o": [
+        "Các gene trong tế bào chất thường di truyền theo dòng mẹ.",
+        "Các gene trên cùng 1 NST thường di truyền cùng nhau tạo thành nhóm gene liên kết.",
+        "Các gene ở vùng không tương đồng trên NST Y chỉ biểu hiện kiểu hình ở giới đực.",
+        "Các gene ở vùng không tương đồng trên NST X chỉ biểu hiện kiểu hình ở giới cái."
+       ],
+       "a": 3,
+       "e": "Cả giới cái (XX) và giới đực (XY) đều mang NST X nên các gene nằm ở vùng không tương đồng trên NST X đều có thể biểu hiện kiểu hình ở cả hai giới.",
+       "n": 8
+      },
+      {
+       "t": "mc",
+       "s": "Ở người, bệnh mù màu đỏ-xanh lục do allele lặn nằm ở vùng không tương đồng trên NST giới tính X quy định, allele trội tương ứng quy định không bị bệnh này. Một người phụ nữ nhìn màu bình thường lấy chồng bị mù màu đỏ-xanh lục, họ sinh một con trai bị mù màu. Biết rằng không xảy ra đột biến mới xảy ra. Người con trai nhận allele gây bệnh này từ ai?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Bà nội.",
+        "Bố.",
+        "Ông nội.",
+        "Mẹ."
+       ],
+       "a": 3,
+       "e": "Người con trai (XY) nhận NST Y từ bố và nhận NST X mang allele lặn gây bệnh mù màu từ người mẹ dị hợp tử.",
+       "n": 9
+      },
+      {
+       "t": "mc",
+       "s": "Ở người, gene SRY có vai trò khởi phát quá trình biệt hóa tuyến sinh dục theo hướng tạo tinh hoàn. Gene này nằm trên",
+       "k": "lt",
+       "o": [
+        "Vùng không tương đồng của NST X.",
+        "Vùng tương đồng giữa NST X và NST Y.",
+        "Vùng không tương đồng của NST Y.",
+        "Một NST thường."
+       ],
+       "a": 2,
+       "e": "Gene SRY quy định tính trạng nam tính (biệt hóa tinh hoàn) nằm ở vùng không tương đồng trên cánh ngắn của NST giới tính Y.",
+       "n": 10
+      },
+      {
+       "t": "mc",
+       "s": "Ở một loài động vật có cơ chế xác định giới tính XX–XY, khi nghiên cứu một tính trạng, người ta nhận thấy:<br>- Con đực mang tính trạng này không truyền trực tiếp cho con đực ở đời con.<br>- Con cái có thể nhận allele tương ứng từ bố và truyền lại cho con đực ở đời con.<br>Gene quy định tính trạng trên có khả năng nằm ở vị trí nào sau đây?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Trên NST thường.",
+        "Trên NST X.",
+        "Trên NST Y.",
+        "Trong DNA ti thể."
+       ],
+       "a": 1,
+       "e": "Con đực (XY) chỉ truyền NST X cho con gái (XX) và sau đó con gái truyền tiếp NST X này cho cháu trai (XY), đặc trưng cho quy luật di truyền chéo của gene trên NST X.",
+       "n": 11
+      },
+      {
+       "t": "mc",
+       "s": "Ở một gia đình, người ông ngoại mắc 1 bệnh di truyền, người mẹ không bị bệnh nhưng sinh một con trai mắc bệnh. Người cha của đứa trẻ không bị bệnh. Biết bệnh do một gene có hai allele quy định và không có đột biến mới. Kiểu di truyền nào sau đây phù hợp nhất với thông tin trên?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Gene lặn nằm trên NST X.",
+        "Gene trội nằm trên NST X.",
+        "Gene lặn nằm trên NST Y.",
+        "Gene trội nằm trên NST thường."
+       ],
+       "a": 0,
+       "e": "Bệnh di truyền cách đời từ ông ngoại (X<sup>a</sup>Y) qua mẹ mang gene dị hợp (X<sup>A</sup>X<sup>a</sup>) rồi biểu hiện ở cháu trai (X<sup>a</sup>Y), phù hợp với gene lặn nằm trên NST X.",
+       "n": 12
+      },
+      {
+       "t": "mc",
+       "s": "Di truyền thẳng là hiện tượng tính trạng của “bố” truyền cho 100% “con trai” do:",
+       "k": "lt",
+       "o": [
+        "Gene lặn ở X, còn Y không allele tương ứng.",
+        "Gene trội ở X, còn Y không allele tương ứng.",
+        "Gene lặn hay trội ở Y, còn X không có allele.",
+        "Gene trội ở Y, còn X không allele tương ứng."
+       ],
+       "a": 2,
+       "e": "Vì NST X không có allele tương ứng nên bất kì gene trội hay lặn nào nằm ở vùng không tương đồng của NST Y đều biểu hiện và truyền thẳng từ bố cho 100% con trai.",
+       "n": 13
+      },
+      {
+       "t": "mc",
+       "s": "Tính trạng do gene nằm trên đoạn không tương đồng của NST Y có đặc điểm di truyền là:",
+       "k": "lt",
+       "o": [
+        "Chỉ biểu hiện ở giới đực.",
+        "Di truyền chéo khi gene là trội.",
+        "Chỉ biểu hiện ở giới mang NST Y.",
+        "Di truyền thẳng khi là gene lặn."
+       ],
+       "a": 2,
+       "e": "Gene nằm trên vùng không tương đồng của NST Y chỉ truyền cho các cá thể nhận NST Y nên chỉ biểu hiện kiểu hình ở giới mang NST Y.",
+       "n": 14
+      },
+      {
+       "t": "mc",
+       "s": "Ở một giống gà, gene quy định màu lông nằm trên NST giới tính. Người chăn nuôi có thể bố trí phép lai thích hợp để gà trống và gà mái con có màu lông khác nhau ngay sau khi nở. Ứng dụng trên cho thấy nghiên cứu di truyền liên kết với giới tính có ý nghĩa thực tiễn nào?",
+       "k": "lt",
+       "o": [
+        "Hỗ trợ phân biệt sớm giới tính vật nuôi dựa vào tính trạng liên kết với giới tính.",
+        "Làm thay đổi giới tính di truyền của vật nuôi sau khi sinh.",
+        "Tạo ra các allele mới quy định giới tính.",
+        "Làm cho mọi tính trạng của con chỉ phụ thuộc vào giới tính của bố mẹ."
+       ],
+       "a": 0,
+       "e": "Dựa vào dấu hiệu kiểu hình liên kết với giới tính (như màu lông ở gà con), người chăn nuôi có thể phân loại sớm giới tính trống – mái để tối ưu hiệu quả sản xuất.",
+       "n": 15
+      },
+      {
+       "t": "mc",
+       "s": "Một nhóm học sinh nghi ngờ gene quy định màu mắt ở một loài côn trùng nằm trên NST giới tính. Nhóm có hai dòng thuần chủng khác nhau về màu mắt và muốn kiểm tra giả thuyết này. Cách bố trí thí nghiệm nào cung cấp bằng chứng phù hợp nhất?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Thực hiện hai phép lai thuận nghịch và so sánh kết quả ở đời con.",
+        "Chỉ cho các cá thể có cùng màu mắt giao phối với nhau.",
+        "Chỉ lai cá thể F<sub>1</sub> với một cá thể có kiểu hình lặn.",
+        "Tăng số lượng cá thể bố mẹ nhưng chỉ thực hiện một chiều lai."
+       ],
+       "a": 0,
+       "e": "Nếu kết quả của hai phép lai thuận và nghịch khác nhau và tỉ lệ kiểu hình phân bố không đều giữa hai giới thì gene quy định tính trạng nằm trên NST giới tính.",
+       "n": 16
+      },
+      {
+       "t": "mc",
+       "s": "Ở một loài động vật, một tính trạng xuất hiện ở cả con đực và con cái nhưng chủ yếu được truyền từ mẹ cho con; con đực mang tính trạng này hầu như không truyền cho đời sau. Kết quả trên phù hợp nhất với kiểu di truyền nào?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Di truyền ngoài nhân do gene trong ti thể.",
+        "Di truyền liên kết với NST X.",
+        "Di truyền liên kết với NST Y.",
+        "Di truyền do gene trên NST thường."
+       ],
+       "a": 0,
+       "e": "Trong thụ tinh, hợp tử nhận tế bào chất (chứa ti thể) chủ yếu từ trứng của mẹ nên gene trong ti thể di truyền theo dòng mẹ cho cả con đực và con cái.",
+       "n": 17
+      },
+      {
+       "t": "mc",
+       "s": "Ở đại mạch, khi thực hiện hai phép lai thuận nghịch giữa cây lá xanh và cây có màu lá bất thường, người ta nhận thấy kiểu hình lá của đời con chủ yếu giống cây mẹ, trong khi kiểu gene trong nhân của bố mẹ không giải thích được kết quả này. Kết quả trên phù hợp nhất với giả thuyết gene quy định màu lá nằm ở đâu?",
+       "k": "lt",
+       "o": [
+        "Trong DNA của lục lạp.",
+        "Trên NST giới tính.",
+        "Trên NST thường.",
+        "Trong ribosome."
+       ],
+       "a": 0,
+       "e": "Hiện tượng màu sắc lá di truyền theo dòng mẹ ở thực vật (như đại mạch, hoa phấn) là do gene quy định tổng hợp diệp lục nằm trong DNA của lục lạp.",
+       "n": 18
+      },
+      {
+       "t": "mc",
+       "s": "Ở ruồi giấm, allele A quy định mắt đỏ trội hoàn toàn so với allele a quy định mắt trắng; gene nằm trên vùng không tương đồng của NST X. Một nhà nghiên cứu muốn bố trí phép lai sao cho tất cả con đực và con cái F<sub>1</sub> đều mắt đỏ. Phép lai nào đáp ứng chắc chắn yêu cầu trên?",
+       "lv": 1,
+       "k": "tt",
+       "o": [
+        "X<sup>A</sup>X<sup>a</sup> × X<sup>a</sup>Y.",
+        "X<sup>A</sup>X<sup>A</sup> × X<sup>a</sup>Y.",
+        "X<sup>a</sup>X<sup>a</sup> × X<sup>A</sup>Y.",
+        "X<sup>A</sup>X<sup>a</sup> × X<sup>A</sup>Y."
+       ],
+       "a": 1,
+       "e": "Khi con cái thuần chủng mắt đỏ (X<sup>A</sup>X<sup>A</sup>) lai với con đực mắt trắng (X<sup>a</sup>Y), cả con cái (X<sup>A</sup>X<sup>a</sup>) và con đực (X<sup>A</sup>Y) đều nhận allele X<sup>A</sup> từ mẹ nên 100% đều mắt đỏ.",
+       "n": 19
+      },
+      {
+       "t": "mc",
+       "s": "Ở một loài động vật có cơ chế xác định giới tính XX–XY, một cá thể đực có kiểu gene AaX<sup>B</sup>Y, trong đó gene A/a nằm trên NST thường và phân li độc lập với NST giới tính. Quá trình giảm phân diễn ra bình thường. Nhóm giao tử nào sau đây có thể được tạo ra từ cá thể trên?",
+       "lv": 1,
+       "k": "tt",
+       "o": [
+        "AX<sup>B</sup>, AY, aX<sup>B</sup>, aY.",
+        "AX<sup>B</sup>, aY.",
+        "AX<sup>B</sup>, aX<sup>B</sup>, AY.",
+        "AX<sup>B</sup>, AX<sup>b</sup>, aY, aY."
+       ],
+       "a": 0,
+       "e": "Cặp NST thường Aa tạo 2 loại giao tử (A, a) phân li độc lập với cặp NST giới tính X<sup>B</sup>Y (tạo X<sup>B</sup>, Y) nên cá thể đực tạo ra 4 loại giao tử là AX<sup>B</sup>, AY, aX<sup>B</sup>, aY.",
+       "n": 20
+      },
+      {
+       "t": "mc",
+       "s": "Ở một loài thú, một tính trạng hiếm chỉ gặp ở con đực. Khi con đực mang tính trạng này giao phối với con cái bình thường, tất cả con trai đều nhận tính trạng đó từ bố, còn các con gái không nhận tính trạng đó. Giả sử tính trạng biểu hiện hoàn toàn và không có đột biến mới. Gene quy định tính trạng có khả năng nằm ở đâu?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Vùng không tương đồng của NST X.",
+        "Vùng không tương đồng của NST Y.",
+        "NST thường.",
+        "DNA ti thể."
+       ],
+       "a": 1,
+       "e": "Tính trạng di truyền thẳng 100% từ bố sang tất cả con trai và không bao giờ xuất hiện ở con gái là dấu hiệu đặc trưng của gene nằm ở vùng không tương đồng của NST Y.",
+       "n": 21
+      },
+      {
+       "t": "mc",
+       "s": "Ở một loài động vật, con cái có bộ NST giới tính XX, con đực có XY. Khi giảm phân bình thường, con cái chỉ tạo một loại trứng về NST giới tính, còn con đực tạo hai loại tinh trùng với tỉ lệ gần bằng nhau. Nhận định nào sau đây giải thích đúng cơ chế xác định giới tính của đời con ở loài này?",
+       "k": "lt",
+       "o": [
+        "Trứng quyết định giới tính vì trứng luôn mang NST X.",
+        "Loại tinh trùng mang X hoặc Y tham gia thụ tinh góp phần quyết định giới tính của hợp tử.",
+        "Hợp tử XX và XY đều phát triển thành cùng một giới.",
+        "Giới tính của đời con được quyết định sau khi hợp tử đã nguyên phân nhiều lần."
+       ],
+       "a": 1,
+       "e": "Vì mọi trứng đều mang NST X nên giới tính của hợp tử (XX hay XY) phụ thuộc vào việc trứng kết hợp với tinh trùng mang NST X hay tinh trùng mang NST Y.",
+       "n": 22
+      },
+      {
+       "t": "sa",
+       "s": "Bệnh mù màu đỏ – lục do allele lặn a nằm trên vùng không tương đồng của NST X, không có allele tương ứng trên NST Y. Một phụ nữ không bị mù màu, có cha bị mù màu và mẹ có kiểu gene đồng hợp bình thường kết hôn với một người đàn ông không bị mù màu. Trong một lần mang thai, kết quả kiểm tra cho biết thai nhi là con trai. Biết không xảy ra đột biến mới. Theo lí thuyết, xác suất thai nhi này bị mù màu là bao nhiêu phần trăm?",
+       "lv": 2,
+       "k": "tt",
+       "a": "0050",
+       "e": "Người phụ nữ nhận giao tử X<sup>a</sup> từ cha bị mù màu và X<sup>A</sup> từ mẹ đồng hợp bình thường nên có kiểu gene X<sup>A</sup>X<sup>a</sup>; khi kết hôn với chồng X<sup>A</sup>Y và đã biết thai nhi là con trai (XY), xác suất nhận X<sup>a</sup> từ mẹ để bị mù màu là 1/2 = 50%.",
+       "n": 23
+      },
+      {
+       "t": "sa",
+       "s": "Ở người, bệnh mù màu đỏ và lục được quy định bởi một gene lặn nằm trên NST giới tính X, không có allele tương ứng trên NST Y. Người bị bệnh này không phân biệt được một số màu sắc như màu đỏ, xanh dương, xanh lục hoặc pha trộn giữa các màu này. Bố bị bệnh mù màu đỏ và lục; mẹ không biểu hiện bệnh. Họ có con trai đầu lòng bị bệnh mù màu đỏ và lục. Xác suất để họ sinh ra đứa con thứ hai là con gái bị bệnh mù màu đỏ và lục là bao nhiêu %?",
+       "lv": 2,
+       "k": "tt",
+       "a": "0025",
+       "e": "Con trai đầu lòng bị bệnh (X<sup>a</sup>Y) nhận X<sup>a</sup> từ mẹ nên mẹ không bị bệnh có kiểu gene X<sup>A</sup>X<sup>a</sup>, bố bị bệnh có kiểu gene X<sup>a</sup>Y; phép lai X<sup>A</sup>X<sup>a</sup> × X<sup>a</sup>Y cho xác suất sinh con gái bị bệnh (X<sup>a</sup>X<sup>a</sup>) là 1/2 × 1/2 = 1/4 = 25%.",
+       "n": 24
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
