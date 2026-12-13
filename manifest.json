@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": "20261210030231750",
+ "version": "20261213060120027",
  "collections": [
   {
    "path": "data/sinh12-tkn-2627.json",
@@ -169,6 +169,10 @@
   {
    "path": "data/tin-de-thi-thu.json",
    "v": "20261210030231750"
+  },
+  {
+   "path": "data/sinh-bai-2-gene-qua-trinh-truyen-dat-thong-ti.json",
+   "v": "20261213060120027"
   }
  ],
  "figures": {
