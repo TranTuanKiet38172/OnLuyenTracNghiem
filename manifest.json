@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": "20261215140734118",
+ "version": "20261215141116822",
  "collections": [
   {
    "path": "data/sinh12-tkn-2627.json",
@@ -205,6 +205,10 @@
   {
    "path": "data/sinh-bai-10-di-truyen-gioi-tinh-va-di-truyen.json",
    "v": "20261215140734118"
+  },
+  {
+   "path": "data/su-cac-cau-ngoai-le-2.json",
+   "v": "20261215141116822"
   }
  ],
  "figures": {
