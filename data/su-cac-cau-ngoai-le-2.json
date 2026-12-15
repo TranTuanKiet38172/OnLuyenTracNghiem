@@ -1,0 +1,626 @@
+{
+ "id": "su-cac-cau-ngoai-le-2",
+ "subject": "Lịch sử",
+ "name": "Các câu ngoài lề (2)",
+ "chapters": [
+  {
+   "name": "Chung",
+   "lessons": [
+    {
+     "id": "cac-cau-ngoai-le-2",
+     "name": "Các câu ngoài lề (2)",
+     "qs": [
+      {
+       "t": "mc",
+       "s": "Hội nghị toàn quốc của Đảng Cộng sản Đông Dương họp tại Tân Trào (14 đến 15-8-1945) đã thông qua quyết định quan trọng nào sau đây?",
+       "o": [
+        "Thành lập Đội Việt Nam Tuyên truyền Giải phóng quân.",
+        "Lãnh đạo toàn dân Tổng khởi nghĩa giành chính quyền trước khi quân Đồng minh vào Đông Dương.",
+        "Kí Hiệp định Sơ bộ với đại diện Chính phủ Pháp.",
+        "Phát động cao trào kháng Nhật cứu nước trên toàn quốc."
+       ],
+       "a": 1,
+       "e": "Hội nghị toàn quốc của Đảng ở Tân Trào (14 đến 15-8-1945) thông qua kế hoạch lãnh đạo toàn dân Tổng khởi nghĩa và quyết định các vấn đề đối nội, đối ngoại sau khi giành chính quyền.",
+       "n": 1
+      },
+      {
+       "t": "mc",
+       "s": "Trong Tổng khởi nghĩa tháng Tám năm 1945, hai địa phương nào sau đây giành được chính quyền muộn nhất trong cả nước?",
+       "o": [
+        "Huế và Sài Gòn.",
+        "Đồng Nai Thượng và Hà Tiên.",
+        "Bắc Giang và Hải Dương.",
+        "Hà Tĩnh và Quảng Nam."
+       ],
+       "a": 1,
+       "e": "Ngày 28-8-1945, Đồng Nai Thượng và Hà Tiên là hai địa phương cuối cùng giành được chính quyền trong Cách mạng tháng Tám năm 1945.",
+       "n": 2
+      },
+      {
+       "t": "mc",
+       "s": "Trước khi Cách mạng tháng Tám năm 1945 bùng nổ, lực lượng chính trị thân Nhật nào đang tồn tại ở Việt Nam?",
+       "o": [
+        "Chính phủ Trần Trọng Kim.",
+        "Chính quyền Ngô Đình Diệm.",
+        "Hội đồng Chấp chính Đông Dương.",
+        "Chính phủ Bảo Đại – Nguyễn Văn Xuân."
+       ],
+       "a": 0,
+       "e": "Sau cuộc đảo chính Pháp ngày 9-3-1945, phát xít Nhật dựng lên chính phủ bù nhìn Trần Trọng Kim ở Việt Nam.",
+       "n": 3
+      },
+      {
+       "t": "mc",
+       "s": "Người trực tiếp soạn thảo bản Tuyên ngôn Độc lập khai sinh ra nước Việt Nam Dân chủ Cộng hoà năm 1945 là",
+       "o": [
+        "Trường Chinh.",
+        "Phạm Văn Đồng.",
+        "Hồ Chí Minh.",
+        "Võ Nguyên Giáp."
+       ],
+       "a": 2,
+       "e": "Cuối tháng 8-1945, tại ngôi nhà số 48 phố Hàng Ngang (Hà Nội), Chủ tịch Hồ Chí Minh trực tiếp soạn thảo bản Tuyên ngôn Độc lập.",
+       "n": 4
+      },
+      {
+       "t": "mc",
+       "s": "Bản Tuyên ngôn Độc lập của nước Việt Nam Dân chủ Cộng hoà được Chủ tịch Hồ Chí Minh đọc tại đâu vào ngày 2-9-1945?",
+       "o": [
+        "Nhà hát Lớn Hà Nội.",
+        "Khu giải phóng Việt Bắc.",
+        "Dinh Độc Lập.",
+        "Quảng trường Ba Đình."
+       ],
+       "a": 3,
+       "e": "Ngày 2-9-1945, tại Quảng trường Ba Đình (Hà Nội), Chủ tịch Hồ Chí Minh thay mặt Chính phủ lâm thời đọc bản Tuyên ngôn Độc lập.",
+       "n": 5
+      },
+      {
+       "t": "mc",
+       "s": "Trong Cách mạng tháng Tám năm 1945 ở Việt Nam, nhân dân ta giành chính quyền từ tay kẻ thù nào?",
+       "o": [
+        "Thực dân Pháp và đế quốc Mỹ.",
+        "Thực dân Pháp và phát xít Nhật.",
+        "Phát xít Nhật và tay sai.",
+        "Quân Trung Hoa Dân quốc và thực dân Anh."
+       ],
+       "a": 2,
+       "e": "Từ ngày 9-3-1945, Nhật đã độc chiếm Đông Dương nên trong Cách mạng tháng Tám, nhân dân Việt Nam giành chính quyền từ tay phát xít Nhật và chính quyền tay sai.",
+       "n": 6
+      },
+      {
+       "t": "mc",
+       "s": "Thắng lợi nào của nhân dân Việt Nam trong thế kỉ XX đã góp phần trực tiếp vào cuộc chiến đấu chống chủ nghĩa phát xít trên thế giới?",
+       "o": [
+        "Chiến thắng Điện Biên Phủ năm 1954.",
+        "Hiệp định Giơ-ne-vơ được kí kết.",
+        "Cách mạng tháng Tám năm 1945.",
+        "Hiệp định Pa-ri được kí kết."
+       ],
+       "a": 2,
+       "e": "Cách mạng tháng Tám năm 1945 lật đổ ách thống trị của phát xít Nhật ở Việt Nam, góp phần vào thắng lợi chung của phe Đồng minh chống phát xít.",
+       "n": 7
+      },
+      {
+       "t": "mc",
+       "s": "Nội dung nào sau đây không phải là ý nghĩa lịch sử của Cách mạng tháng Tám năm 1945 ở Việt Nam?",
+       "lv": 1,
+       "o": [
+        "Mở ra một bước ngoặt vĩ đại trong lịch sử dân tộc Việt Nam.",
+        "Buộc thực dân Pháp công nhận các quyền dân tộc cơ bản của Việt Nam.",
+        "Cổ vũ tinh thần đấu tranh của các dân tộc thuộc địa trên thế giới.",
+        "Đưa Đảng Cộng sản Đông Dương trở thành đảng cầm quyền."
+       ],
+       "a": 1,
+       "e": "Việc buộc thực dân Pháp công nhận các quyền dân tộc cơ bản của Việt Nam là ý nghĩa của Hiệp định Giơ-ne-vơ năm 1954, không phải của Cách mạng tháng Tám năm 1945.",
+       "n": 8
+      },
+      {
+       "t": "mc",
+       "s": "Bài học kinh nghiệm nào từ Cách mạng tháng Tám năm 1945 vẫn còn nguyên giá trị đối với công cuộc xây dựng và bảo vệ Tổ quốc hiện nay?",
+       "lv": 1,
+       "o": [
+        "Luôn ưu tiên đấu tranh vũ trang giữ vai trò quyết định mọi thắng lợi.",
+        "Nắm bắt thời cơ, kết hợp sức mạnh dân tộc với sức mạnh thời đại.",
+        "Xây dựng liên minh quân sự chặt chẽ với các nước lớn trong khu vực.",
+        "Chỉ dựa vào sự giúp đỡ vật chất từ bên ngoài để phát triển đất nước."
+       ],
+       "a": 1,
+       "e": "Nghệ thuật dự đoán, tạo thời cơ, chớp đúng thời cơ và kết hợp sức mạnh dân tộc với sức mạnh thời đại là bài học lớn của Cách mạng tháng Tám.",
+       "n": 9
+      },
+      {
+       "t": "mc",
+       "s": "Theo thoả thuận của Hội nghị Pốt-xđam (7-1945), quân đội nước nào vào Việt Nam từ vĩ tuyến 16 trở ra Bắc để giải giáp quân Nhật?",
+       "o": [
+        "Quân đội Anh.",
+        "Quân đội Trung Hoa Dân quốc.",
+        "Quân đội Pháp.",
+        "Quân đội Liên Xô."
+       ],
+       "a": 1,
+       "e": "Theo quyết định của Hội nghị Pốt-xđam, quân đội Trung Hoa Dân quốc vào miền Bắc Việt Nam (từ vĩ tuyến 16 trở ra) làm nhiệm vụ giải giáp quân Nhật.",
+       "n": 10
+      },
+      {
+       "t": "mc",
+       "s": "Thực dân Pháp chính thức mở đầu cuộc chiến tranh xâm lược Việt Nam lần thứ hai vào thời gian nào?",
+       "o": [
+        "Ngày 2-9-1945.",
+        "Đêm 22 rạng sáng ngày 23-9-1945.",
+        "Ngày 6-3-1946.",
+        "Ngày 19-12-1946."
+       ],
+       "a": 1,
+       "e": "Đêm 22 rạng sáng ngày 23-9-1945, được quân Anh giúp sức, thực dân Pháp đánh úp trụ sở Uỷ ban nhân dân Nam Bộ, mở đầu cuộc xâm lược Việt Nam lần thứ hai.",
+       "n": 11
+      },
+      {
+       "t": "mc",
+       "s": "Trong những năm 1945–1946, để giải quyết nạn đói trước mắt, Chủ tịch Hồ Chí Minh đã phát động phong trào nào sau đây?",
+       "o": [
+        "Bình dân học vụ.",
+        "Tuần lễ vàng.",
+        "Nhường cơm sẻ áo và lập Hũ gạo cứu đói.",
+        "Thi đua ái quốc."
+       ],
+       "a": 2,
+       "e": "Chủ tịch Hồ Chí Minh kêu gọi nhân dân cả nước lập Hũ gạo cứu đói, tổ chức Ngày đồng tâm để giải quyết nạn đói cấp bách sau Cách mạng tháng Tám.",
+       "n": 12
+      },
+      {
+       "t": "mc",
+       "s": "Cuộc chiến đấu của quân và dân ta ở các đô thị phía Bắc vĩ tuyến 16 (từ 19-12-1946 đến 17-2-1947) có tác dụng chủ yếu nào sau đây?",
+       "o": [
+        "Buộc thực dân Pháp phải chuyển hẳn sang đánh lâu dài với ta.",
+        "Giam chân địch trong các đô thị, tạo điều kiện cho cả nước bước vào kháng chiến lâu dài.",
+        "Giải phóng hoàn toàn các thành phố lớn ở Bắc Bộ.",
+        "Làm phá sản hoàn toàn kế hoạch Na-va của thực dân Pháp."
+       ],
+       "a": 1,
+       "e": "Cuộc chiến đấu ở các đô thị phía Bắc vĩ tuyến 16 đã tiêu hao một phần sinh lực địch và giam chân chúng trong thành phố để cơ quan đầu não rút lên căn cứ an toàn.",
+       "n": 13
+      },
+      {
+       "t": "mc",
+       "s": "Đường lối kháng chiến chống thực dân Pháp của Đảng Cộng sản Đông Dương (1945–1954) được xác định là",
+       "o": [
+        "toàn dân, toàn diện, trường kì, tự lực cánh sinh và tranh thủ sự ủng hộ của quốc tế.",
+        "đánh nhanh thắng nhanh, tập trung toàn bộ lực lượng vào các đô thị lớn.",
+        "chỉ đấu tranh chính trị kết hợp với vận động ngoại giao quốc tế.",
+        "dựa hoàn toàn vào viện trợ quân sự của các nước xã hội chủ nghĩa."
+       ],
+       "a": 0,
+       "e": "Đường lối kháng chiến chống Pháp do Đảng đề ra là toàn dân, toàn diện, trường kì, tự lực cánh sinh và tranh thủ sự ủng hộ quốc tế.",
+       "n": 14
+      },
+      {
+       "t": "mc",
+       "s": "Đại hội đại biểu toàn quốc lần thứ II của Đảng (2-1951) đã quyết định đưa Đảng ra hoạt động công khai với tên gọi mới là",
+       "o": [
+        "Đảng Cộng sản Đông Dương.",
+        "Đảng Cộng sản Việt Nam.",
+        "Đảng Lao động Việt Nam.",
+        "Hội Nghiên cứu Chủ nghĩa Mác ở Đông Dương."
+       ],
+       "a": 2,
+       "e": "Tại Đại hội II (2-1951) họp ở Chiêm Hoá (Tuyên Quang), Đảng quyết định tách ra thành lập ở mỗi nước Đông Dương một đảng riêng; ở Việt Nam lấy tên là Đảng Lao động Việt Nam.",
+       "n": 15
+      },
+      {
+       "t": "mc",
+       "s": "So với các cuộc tiến công chiến lược trong Đông – Xuân 1953–1954, chiến dịch Điện Biên Phủ (1954) có điểm khác biệt nào sau đây?",
+       "lv": 1,
+       "o": [
+        "Buộc quân Pháp phải phân tán lực lượng ra nhiều địa bàn xung yếu.",
+        "Tiến công vào những hướng quan trọng về chiến lược mà địch tương đối yếu.",
+        "Sử dụng lối đánh du kích nhỏ lẻ để tiêu hao sinh lực địch.",
+        "Tập trung lực lượng tiến công vào tập đoàn cứ điểm mạnh nhất của Pháp ở Đông Dương."
+       ],
+       "a": 3,
+       "e": "Trong Đông – Xuân 1953–1954 ta đánh vào nơi địch tương đối yếu để phân tán lực lượng Pháp, còn ở Điện Biên Phủ ta tập trung lực lượng tiêu diệt tập đoàn cứ điểm mạnh nhất của địch.",
+       "n": 16
+      },
+      {
+       "t": "mc",
+       "s": "Hiệp định Giơ-ne-vơ năm 1954 về Đông Dương quy định vĩ tuyến 17 là",
+       "o": [
+        "biên giới quốc gia vĩnh viễn chia cắt Việt Nam thành hai nước.",
+        "giới tuyến quân sự tạm thời để hai bên tập kết, chuyển quân.",
+        "ranh giới phân chia vùng ảnh hưởng giữa Anh và Trung Hoa Dân quốc.",
+        "khu vực phi quân sự do Liên hợp quốc trực tiếp quản lí lâu dài."
+       ],
+       "a": 1,
+       "e": "Hiệp định Giơ-ne-vơ quy định lấy vĩ tuyến 17 (dọc sông Bến Hải, Quảng Trị) làm giới tuyến quân sự tạm thời và sẽ tổng tuyển cử thống nhất đất nước sau hai năm.",
+       "n": 17
+      },
+      {
+       "t": "mc",
+       "s": "Nguyên nhân cơ bản nhất quyết định thắng lợi của cuộc kháng chiến chống thực dân Pháp (1945–1954) của nhân dân Việt Nam là",
+       "lv": 1,
+       "o": [
+        "sự lãnh đạo sáng suốt của Đảng, đứng đầu là Chủ tịch Hồ Chí Minh.",
+        "sự ủng hộ và giúp đỡ to lớn của Liên Xô, Trung Quốc và các nước xã hội chủ nghĩa.",
+        "tinh thần đoàn kết chiến đấu của nhân dân ba nước Đông Dương.",
+        "sự ủng hộ của phong trào phản đối chiến tranh ở ngay tại nước Pháp."
+       ],
+       "a": 0,
+       "e": "Sự lãnh đạo sáng suốt của Đảng với đường lối kháng chiến đúng đắn, sáng tạo là nhân tố hàng đầu quyết định thắng lợi của cuộc kháng chiến chống Pháp.",
+       "n": 18
+      },
+      {
+       "t": "mc",
+       "s": "Đặc điểm bao trùm của tình hình Việt Nam ngay sau khi Hiệp định Giơ-ne-vơ năm 1954 về Đông Dương được kí kết là",
+       "o": [
+        "cả nước được hoàn toàn giải phóng và đi lên chủ nghĩa xã hội.",
+        "đất nước tạm thời bị chia cắt làm hai miền với hai chế độ chính trị khác nhau.",
+        "thực dân Pháp tiếp tục duy trì quyền cai trị trên toàn bộ lãnh thổ Việt Nam.",
+        "quân đội Mỹ trực tiếp đổ bộ vào cả hai miền Nam – Bắc Việt Nam."
+       ],
+       "a": 1,
+       "e": "Sau Hiệp định Giơ-ne-vơ (1954), miền Bắc được giải phóng tiến lên chủ nghĩa xã hội, còn miền Nam chịu ách thống trị của Mỹ và chính quyền tay sai.",
+       "n": 19
+      },
+      {
+       "t": "mc",
+       "s": "Nghị quyết Hội nghị lần thứ 15 Ban Chấp hành Trung ương Đảng Lao động Việt Nam (1-1959) đã xác định con đường cơ bản của cách mạng miền Nam là",
+       "o": [
+        "đấu tranh chính trị hoà bình đòi thi hành Hiệp định Giơ-ne-vơ.",
+        "sử dụng bạo lực cách mạng để đánh đổ chính quyền Mỹ – Diệm.",
+        "tập trung cải tạo quan hệ sản xuất và phát triển công nghiệp nặng.",
+        "thực hiện tổng công kích đồng loạt vào tất cả các đô thị miền Nam."
+       ],
+       "a": 1,
+       "e": "Trước sự đàn áp đẫm máu của Mỹ – Diệm, Hội nghị Trung ương 15 (1-1959) quyết định để nhân dân miền Nam sử dụng bạo lực cách mạng đánh đổ chính quyền tay sai.",
+       "n": 20
+      },
+      {
+       "t": "mc",
+       "s": "Từ thắng lợi của phong trào Đồng khởi (1959–1960), tổ chức chính trị nào sau đây đã ra đời vào ngày 20-12-1960?",
+       "o": [
+        "Mặt trận Liên Việt.",
+        "Liên minh Nhân dân Việt – Miên – Lào.",
+        "Mặt trận Dân tộc giải phóng miền Nam Việt Nam.",
+        "Chính phủ Cách mạng lâm thời Cộng hoà miền Nam Việt Nam."
+       ],
+       "a": 2,
+       "e": "Ngày 20-12-1960, Mặt trận Dân tộc giải phóng miền Nam Việt Nam ra đời tại Tây Ninh nhằm đoàn kết toàn dân chống Mỹ và tay sai.",
+       "n": 21
+      },
+      {
+       "t": "mc",
+       "s": "Chiến thắng nào của quân dân miền Nam đã mở đầu cao trào “Tìm Mỹ mà đánh, lùng ngụy mà diệt” trong cuộc chiến đấu chống chiến lược Chiến tranh cục bộ của Mỹ?",
+       "o": [
+        "Chiến thắng Vạn Tường (Quảng Ngãi, 8-1965).",
+        "Chiến thắng Ấp Bắc (Mỹ Tho, 1-1963).",
+        "Chiến thắng Bình Giã (Bà Rịa, 12-1964).",
+        "Chiến thắng Đường 14 – Phước Long (1-1975)."
+       ],
+       "a": 0,
+       "e": "Chiến thắng Vạn Tường (8-1965) chứng minh quân dân miền Nam hoàn toàn có khả năng đánh thắng quân viễn chinh Mỹ, mở đầu cao trào “Tìm Mỹ mà đánh, lùng ngụy mà diệt”.",
+       "n": 22
+      },
+      {
+       "t": "mc",
+       "s": "Thắng lợi nào của quân và dân miền Bắc được coi là trận “Điện Biên Phủ trên không”, buộc Mỹ phải kí Hiệp định Pa-ri năm 1973?",
+       "o": [
+        "Đánh bại cuộc chiến tranh phá hoại miền Bắc lần thứ nhất của Mỹ (1965–1968).",
+        "Đánh bại cuộc tập kích chiến lược đường không bằng máy bay B-52 của Mỹ cuối năm 1972.",
+        "Chiến thắng trong chiến dịch Đường 9 – Nam Lào năm 1971.",
+        "Chiến thắng của cuộc Tiến công chiến lược năm 1972 ở Quảng Trị."
+       ],
+       "a": 1,
+       "e": "Trong 12 ngày đêm cuối năm 1972 (18 đến 29-12-1972), quân dân miền Bắc đánh bại cuộc tập kích bằng máy bay B-52 của Mỹ, buộc Mỹ phải kí Hiệp định Pa-ri.",
+       "n": 23
+      },
+      {
+       "t": "mc",
+       "s": "Hiệp định Pa-ri về chấm dứt chiến tranh, lập lại hoà bình ở Việt Nam được kí kết vào ngày nào?",
+       "o": [
+        "Ngày 21-7-1954.",
+        "Ngày 30-4-1975.",
+        "Ngày 27-1-1973.",
+        "Ngày 2-9-1969."
+       ],
+       "a": 2,
+       "e": "Ngày 27-1-1973, Hiệp định Pa-ri về chấm dứt chiến tranh, lập lại hoà bình ở Việt Nam được chính thức kí kết giữa các bên tham gia hội nghị.",
+       "n": 24
+      },
+      {
+       "t": "mc",
+       "s": "Chiến thắng Đường 14 – Phước Long (từ 12-1974 đến 1-1975) của quân và dân miền Nam có ý nghĩa quan trọng nào sau đây?",
+       "lv": 1,
+       "o": [
+        "Mở đầu cuộc Tổng tiến công và nổi dậy Xuân 1975.",
+        "Cho thấy sự lớn mạnh của quân chủ lực ta và khả năng can thiệp trở lại của Mỹ rất hạn chế.",
+        "Giải phóng hoàn toàn vùng Tây Nguyên rộng lớn của miền Nam.",
+        "Đánh dấu sự sụp đổ hoàn toàn của chính quyền Sài Gòn."
+       ],
+       "a": 1,
+       "e": "Chiến thắng Phước Long (1-1975) là trận trinh sát chiến lược cho thấy quân đội Sài Gòn suy yếu và Mỹ khó có khả năng quay lại can thiệp bằng quân sự.",
+       "n": 25
+      },
+      {
+       "t": "mc",
+       "s": "Cuộc Tổng tiến công và nổi dậy Xuân 1975 của quân và dân Việt Nam lần lượt trải qua ba chiến dịch lớn theo trình tự nào sau đây?",
+       "o": [
+        "Chiến dịch Tây Nguyên → Chiến dịch Huế – Đà Nẵng → Chiến dịch Hồ Chí Minh.",
+        "Chiến dịch Huế – Đà Nẵng → Chiến dịch Tây Nguyên → Chiến dịch Hồ Chí Minh.",
+        "Chiến dịch Đường 14 – Phước Long → Chiến dịch Tây Nguyên → Chiến dịch Hồ Chí Minh.",
+        "Chiến dịch Tây Nguyên → Chiến dịch Đường 9 – Nam Lào → Chiến dịch Hồ Chí Minh."
+       ],
+       "a": 0,
+       "e": "Cuộc Tổng tiến công và nổi dậy Xuân 1975 diễn ra qua ba chiến dịch lớn liên tiếp: Tây Nguyên (tháng 3), Huế – Đà Nẵng (cuối tháng 3) và Hồ Chí Minh (cuối tháng 4).",
+       "n": 26
+      },
+      {
+       "t": "mc",
+       "s": "Trong cuộc kháng chiến chống Mỹ, cứu nước (1954–1975), hậu phương miền Bắc giữ vai trò như thế nào đối với sự nghiệp cách mạng cả nước?",
+       "lv": 1,
+       "o": [
+        "Giữ vai trò quyết định trực tiếp đối với sự nghiệp giải phóng miền Nam.",
+        "Giữ vai trò quyết định nhất đối với sự nghiệp cách mạng cả nước.",
+        "Chỉ làm nhiệm vụ bảo vệ biên giới phía Bắc và chi viện cho Lào.",
+        "Đóng vai trò là tiền tuyến lớn trực tiếp đánh bại các chiến lược chiến tranh của Mỹ."
+       ],
+       "a": 1,
+       "e": "Theo đường lối của Đảng, miền Bắc xã hội chủ nghĩa giữ vai trò quyết định nhất đối với sự phát triển của toàn bộ cách mạng Việt Nam, còn miền Nam giữ vai trò quyết định trực tiếp.",
+       "n": 27
+      },
+      {
+       "t": "mc",
+       "s": "Ngay sau khi miền Nam hoàn toàn giải phóng, đầu tháng 5-1975, tập đoàn Pôn Pốt đã có hành động xâm phạm lãnh thổ Việt Nam nào sau đây?",
+       "o": [
+        "Cho quân đánh chiếm đảo Phú Quốc và đảo Thổ Chu.",
+        "Huy động 19 sư đoàn tiến công trên toàn tuyến biên giới Tây Nam.",
+        "Cho quân tiến công đồng loạt vào sáu tỉnh biên giới phía Bắc.",
+        "Đánh chiếm các đảo thuộc quần đảo Trường Sa của Việt Nam."
+       ],
+       "a": 0,
+       "e": "Đầu tháng 5-1975, tập đoàn Pôn Pốt cho quân đánh chiếm đảo Phú Quốc (ngày 4-5) và đảo Thổ Chu (ngày 10-5), giết hại nhiều dân thường Việt Nam.",
+       "n": 28
+      },
+      {
+       "t": "mc",
+       "s": "Ngày 7-1-1979, với sự giúp đỡ của quân tình nguyện Việt Nam, lực lượng cách mạng và nhân dân Cam-pu-chia đã giành được thắng lợi nào sau đây?",
+       "o": [
+        "Kí hiệp ước hoà bình và hữu nghị với các nước ASEAN.",
+        "Giải phóng thủ đô Phnôm Pênh, đánh đổ chế độ diệt chủng Khơ-me Đỏ.",
+        "Hoàn thành việc phân giới cắm mốc trên toàn tuyến biên giới đất liền.",
+        "Đẩy lùi hoàn toàn quân xâm lược ra khỏi lãnh thổ Lào."
+       ],
+       "a": 1,
+       "e": "Ngày 7-1-1979, quân tình nguyện Việt Nam cùng lực lượng vũ trang cách mạng Cam-pu-chia giải phóng thủ đô Phnôm Pênh, xoá bỏ chế độ diệt chủng Pôn Pốt.",
+       "n": 29
+      },
+      {
+       "t": "mc",
+       "s": "Cuộc chiến đấu bảo vệ biên giới phía Bắc của quân và dân Việt Nam bùng nổ vào ngày 17-2-1979 khi quân đội Trung Quốc tiến công vào",
+       "o": [
+        "sáu tỉnh biên giới phía Bắc từ Quảng Ninh đến Lai Châu.",
+        "toàn bộ vùng đồng bằng sông Hồng và trung du Bắc Bộ.",
+        "các tỉnh biên giới Tây Nam từ Tây Ninh đến An Giang.",
+        "khu vực quần đảo Hoàng Sa và vùng biển miền Trung."
+       ],
+       "a": 0,
+       "e": "Ngày 17-2-1979, Trung Quốc huy động lực lượng lớn tiến công dọc tuyến biên giới phía Bắc Việt Nam từ Quảng Ninh đến Lai Châu.",
+       "n": 30
+      },
+      {
+       "t": "mc",
+       "s": "Từ năm 1979 đến năm 1989, mặt trận nào ở biên giới phía Bắc trở thành nơi diễn ra cuộc chiến đấu bảo vệ Tổ quốc ác liệt và kéo dài nhất của quân dân Việt Nam?",
+       "o": [
+        "Mặt trận Cao Bằng.",
+        "Mặt trận Lạng Sơn.",
+        "Mặt trận Vị Xuyên (Hà Tuyên).",
+        "Mặt trận Móng Cái (Quảng Ninh)."
+       ],
+       "a": 2,
+       "e": "Sau khi rút quân tháng 3-1979, phía Trung Quốc tiếp tục lấn chiếm biên giới, đặc biệt ác liệt tại mặt trận Vị Xuyên (Hà Tuyên, nay là Hà Giang) cho đến năm 1989.",
+       "n": 31
+      },
+      {
+       "t": "mc",
+       "s": "Văn kiện nào sau đây được kí kết giữa các nước ASEAN và Trung Quốc năm 2002 nhằm duy trì hoà bình, ổn định ở Biển Đông?",
+       "o": [
+        "Công ước của Liên hợp quốc về Luật Biển (UNCLOS).",
+        "Tuyên bố về ứng xử của các bên ở Biển Đông (DOC).",
+        "Luật Biển Việt Nam.",
+        "Hiệp ước Thân thiện và Hợp tác ở Đông Nam Á (TAC)."
+       ],
+       "a": 1,
+       "e": "Năm 2002, ASEAN và Trung Quốc kí Tuyên bố về ứng xử của các bên ở Biển Đông (DOC) nhằm giữ gìn hoà bình, ổn định khu vực.",
+       "n": 32
+      },
+      {
+       "t": "mc",
+       "s": "Văn bản pháp luật nào được Quốc hội nước Cộng hoà xã hội chủ nghĩa Việt Nam thông qua năm 2012, khẳng định chủ quyền đối với hai quần đảo Hoàng Sa và Trường Sa?",
+       "o": [
+        "Luật Biển Việt Nam.",
+        "Luật Biên giới quốc gia.",
+        "Tuyên bố về lãnh hải và thềm lục địa.",
+        "Công ước Liên hợp quốc về Luật Biển."
+       ],
+       "a": 0,
+       "e": "Ngày 21-6-2012, Quốc hội Việt Nam thông qua Luật Biển Việt Nam, khẳng định cơ sở pháp lí về chủ quyền của Việt Nam đối với quần đảo Hoàng Sa và Trường Sa.",
+       "n": 33
+      },
+      {
+       "t": "mc",
+       "s": "Bài học kinh nghiệm nào xuyên suốt các cuộc kháng chiến bảo vệ Tổ quốc từ năm 1945 đến nay được vận dụng để phát huy sức mạnh nội lực trong xây dựng đất nước hiện nay?",
+       "lv": 1,
+       "o": [
+        "Chỉ chú trọng phát triển lực lượng quân đội chính quy hiện đại.",
+        "Củng cố, tăng cường khối đại đoàn kết toàn dân tộc.",
+        "Duy trì cơ chế quản lí kinh tế tập trung bao cấp trong mọi lĩnh vực.",
+        "Đóng cửa nền kinh tế để giữ vững độc lập tự chủ tuyệt đối."
+       ],
+       "a": 1,
+       "e": "Củng cố và tăng cường khối đại đoàn kết toàn dân tộc là bài học lớn giúp huy động mọi nguồn lực trong nhân dân cho sự nghiệp xây dựng và bảo vệ Tổ quốc.",
+       "n": 34
+      },
+      {
+       "t": "mc",
+       "s": "Việc kết hợp sức mạnh dân tộc với sức mạnh thời đại trong các cuộc kháng chiến bảo vệ Tổ quốc (1945–1975) để lại bài học gì cho Việt Nam trong hội nhập quốc tế hiện nay?",
+       "lv": 1,
+       "o": [
+        "Phụ thuộc hoàn toàn vào nguồn vốn và công nghệ của nước ngoài.",
+        "Tham gia tất cả các liên minh quân sự để đảm bảo an ninh quốc gia.",
+        "Tranh thủ tối đa nguồn lực bên ngoài trên cơ sở giữ vững độc lập, tự chủ.",
+        "Chỉ hợp tác kinh tế với các quốc gia có cùng chế độ chính trị."
+       ],
+       "a": 2,
+       "e": "Bài học kết hợp sức mạnh dân tộc với sức mạnh thời đại được vận dụng hiện nay là chủ động hội nhập quốc tế, tranh thủ nguồn lực bên ngoài nhưng luôn giữ vững độc lập, tự chủ.",
+       "n": 35
+      },
+      {
+       "t": "tf",
+       "s": "Đọc đoạn tư liệu sau đây về Cách mạng tháng Tám năm 1945:<br>“Hỡi đồng bào toàn quốc! Giờ quyết định cho vận mệnh dân tộc ta đã đến. Toàn quốc đồng bào hãy đứng dậy đem sức ta mà tự giải phóng cho ta. Nhiều dân tộc bị áp bức trên thế giới đang ganh nhau tiến bước giành quyền độc lập. Chúng ta không thể chậm trễ.”<br>(Hồ Chí Minh, Thư kêu gọi Tổng khởi nghĩa, trích trong: Hồ Chí Minh, Toàn tập, Tập 3, NXB Chính trị quốc gia Sự thật, Hà Nội, 2011, tr.596)",
+       "ins": "Đọc đoạn tư liệu dưới đây, chọn đúng hoặc sai ở mỗi ý a, b, c, d.",
+       "lv": 1,
+       "st": [
+        [
+         "Đoạn tư liệu được Chủ tịch Hồ Chí Minh viết ngay khi thời cơ Tổng khởi nghĩa tháng Tám năm 1945 đã chín muồi.",
+         1,
+         "Thư kêu gọi Tổng khởi nghĩa được viết tháng 8-1945 khi phát xít Nhật đầu hàng Đồng minh, thời cơ cách mạng chín muồi."
+        ],
+        [
+         "Tư liệu thể hiện tinh thần chủ động, tự lực tự cường của dân tộc Việt Nam trong cuộc đấu tranh giành độc lập.",
+         1,
+         "Câu “đem sức ta mà tự giải phóng cho ta” khẳng định tinh thần tự lực tự cường của dân tộc."
+        ],
+        [
+         "Đoạn tư liệu chứng tỏ nhân dân Việt Nam giành được độc lập chủ yếu nhờ sự giúp đỡ quân sự trực tiếp của quân Đồng minh.",
+         0,
+         "Tư liệu nhấn mạnh toàn quốc đồng bào tự đứng dậy giải phóng, không dựa vào quân đội Đồng minh."
+        ],
+        [
+         "Lời kêu gọi của Chủ tịch Hồ Chí Minh có tác dụng cổ vũ mạnh mẽ toàn dân nhất tề đứng lên Tổng khởi nghĩa giành chính quyền.",
+         1,
+         "Thư kêu gọi Tổng khởi nghĩa đã thôi thúc nhân dân cả nước đồng loạt nổi dậy giành chính quyền thắng lợi."
+        ]
+       ],
+       "n": 36
+      },
+      {
+       "t": "tf",
+       "s": "Đọc đoạn tư liệu sau đây về cuộc kháng chiến chống thực dân Pháp (1945–1954):<br>“Cuộc kháng chiến của ta là cuộc kháng chiến toàn dân, toàn diện, trường kì và tự lực cánh sinh. Bất kì đàn ông, đàn bà, bất kì người già, người trẻ, không chia tôn giáo, đảng phái, dân tộc. Hễ là người Việt Nam thì phải đứng lên đánh thực dân Pháp để cứu Tổ quốc.”<br>(Tổng hợp từ Chỉ thị Toàn dân kháng chiến của Ban Thường vụ Trung ương Đảng và Lời kêu gọi toàn quốc kháng chiến của Chủ tịch Hồ Chí Minh, tháng 12-1946)",
+       "ins": "Đọc đoạn tư liệu dưới đây, chọn đúng hoặc sai ở mỗi ý a, b, c, d.",
+       "lv": 1,
+       "st": [
+        [
+         "Tính chất “toàn dân” trong đường lối kháng chiến được thể hiện ở việc huy động mọi tầng lớp nhân dân không phân biệt tuổi tác, giới tính, tôn giáo tham gia đánh giặc.",
+         1,
+         "Đường lối kháng chiến xác định hễ là người Việt Nam đều đứng lên chống Pháp cứu nước."
+        ],
+        [
+         "Kháng chiến “toàn diện” có nghĩa là đánh địch trên tất cả các mặt trận quân sự, chính trị, kinh tế, văn hoá và ngoại giao.",
+         1,
+         "Cuộc kháng chiến chống Pháp diễn ra đồng bộ trên mọi lĩnh vực của đời sống xã hội để tạo sức mạnh tổng hợp."
+        ],
+        [
+         "Chủ trương “trường kì” xuất phát từ việc lực lượng quân sự của Việt Nam ngay từ đầu cuộc kháng chiến đã mạnh hơn thực dân Pháp.",
+         0,
+         "Việt Nam chủ trương đánh lâu dài vì lúc đầu tương quan lực lượng ta còn yếu hơn địch nên cần thời gian chuyển hoá lực lượng."
+        ],
+        [
+         "Tinh thần “tự lực cánh sinh” giúp Việt Nam đứng vững và giành thắng lợi ngay cả trong giai đoạn đầu kháng chiến chưa nhận được viện trợ từ bên ngoài.",
+         1,
+         "Từ năm 1945 đến trước năm 1950, Việt Nam chiến đấu trong vòng vây của chủ nghĩa đế quốc bằng sức mạnh tự lực là chính."
+        ]
+       ],
+       "n": 37
+      },
+      {
+       "t": "tf",
+       "s": "Đọc đoạn tư liệu sau đây về chiến thắng Điện Biên Phủ năm 1954:<br>“Chín năm làm một Điện Biên / Nên vành hoa đỏ, nên thiên sử vàng.”<br>(Tố Hữu, Hoan hô chiến sĩ Điện Biên, trích trong: Việt Bắc, NXB Văn học, Hà Nội, 1954)",
+       "ins": "Đọc đoạn tư liệu dưới đây, chọn đúng hoặc sai ở mỗi ý a, b, c, d.",
+       "lv": 1,
+       "st": [
+        [
+         "Chiến thắng Điện Biên Phủ năm 1954 là đỉnh cao của cuộc kháng chiến chống thực dân Pháp (1945–1954) của nhân dân Việt Nam.",
+         1,
+         "Chiến dịch Điện Biên Phủ đập tan nỗ lực chiến tranh cao nhất của Pháp – Mỹ, kết thúc thắng lợi 9 năm kháng chiến."
+        ],
+        [
+         "Thắng lợi ở Điện Biên Phủ đã giải phóng hoàn toàn cả hai miền Nam – Bắc Việt Nam khỏi ách thống trị của chủ nghĩa đế quốc.",
+         0,
+         "Sau chiến thắng Điện Biên Phủ và Hiệp định Giơ-ne-vơ, miền Bắc được giải phóng nhưng miền Nam còn tạm thời dưới ách thống trị của Mỹ và tay sai."
+        ],
+        [
+         "Chiến thắng Điện Biên Phủ giáng đòn quyết định làm sụp đổ hoàn toàn kế hoạch Na-va của thực dân Pháp có Mỹ can thiệp.",
+         1,
+         "Điện Biên Phủ được chọn làm khâu chính của kế hoạch Na-va nhưng đã bị quân dân Việt Nam tiêu diệt hoàn toàn."
+        ],
+        [
+         "Thắng lợi này cổ vũ mạnh mẽ phong trào giải phóng dân tộc của nhân dân các nước thuộc địa trên thế giới.",
+         1,
+         "Điện Biên Phủ chứng minh một dân tộc thuộc địa nhỏ bé có thể đánh bại quân đội của một cường quốc đế quốc."
+        ]
+       ],
+       "n": 38
+      },
+      {
+       "t": "tf",
+       "s": "Đọc đoạn tư liệu sau đây về cuộc kháng chiến chống Mỹ, cứu nước (1954–1975):<br>“Hiệp định Pa-ri về Việt Nam được kí kết là thắng lợi của sự kết hợp giữa đấu tranh quân sự, chính trị, ngoại giao, là kết quả của cuộc đấu tranh kiên cường, bất khuất của quân và dân ta ở cả hai miền đất nước, mở ra bước ngoặt mới cho cuộc kháng chiến chống Mỹ, cứu nước.”<br>(Sách giáo khoa Lịch sử 12, Bộ Giáo dục và Đào tạo)",
+       "ins": "Đọc đoạn tư liệu dưới đây, chọn đúng hoặc sai ở mỗi ý a, b, c, d.",
+       "lv": 1,
+       "st": [
+        [
+         "Hiệp định Pa-ri năm 1973 được kí kết là kết quả tổng hợp của ba mặt trận đấu tranh quân sự, chính trị và ngoại giao.",
+         1,
+         "Thắng lợi trên bàn đàm phán Pa-ri bắt nguồn từ thắng lợi trên chiến trường và phong trào đấu tranh chính trị của nhân dân."
+        ],
+        [
+         "Việc kí kết Hiệp định Pa-ri đã tạo ra so sánh lực lượng mới có lợi cho cách mạng miền Nam để tiến lên giải phóng hoàn toàn miền Nam.",
+         1,
+         "Theo Hiệp định Pa-ri, Mỹ phải rút hết quân viễn chinh về nước, làm thay đổi căn bản tương quan lực lượng có lợi cho ta."
+        ],
+        [
+         "Hiệp định Pa-ri năm 1973 đã đánh dấu sự sụp đổ hoàn toàn của chính quyền Sài Gòn và kết thúc cuộc kháng chiến chống Mỹ, cứu nước.",
+         0,
+         "Sau Hiệp định Pa-ri, chính quyền Sài Gòn vẫn tồn tại và tiếp tục phá hoại hiệp định cho đến Đại thắng mùa Xuân năm 1975."
+        ],
+        [
+         "Thành công của cuộc đấu tranh ngoại giao tại Hội nghị Pa-ri để lại bài học về việc giữ vững nguyên tắc độc lập, chủ quyền trong đàm phán quốc tế.",
+         1,
+         "Phái đoàn Việt Nam kiên quyết bảo vệ các quyền dân tộc cơ bản và sự thống nhất đất nước suốt quá trình đàm phán."
+        ]
+       ],
+       "n": 39
+      },
+      {
+       "t": "tf",
+       "s": "Đọc đoạn tư liệu sau đây về công cuộc bảo vệ chủ quyền biển, đảo của Việt Nam:<br>“Nhà nước Cộng hoà xã hội chủ nghĩa Việt Nam khẳng định chủ quyền của Việt Nam đối với hai quần đảo Hoàng Sa và Trường Sa; thực hiện quản lí, bảo vệ các vùng biển, đảo thuộc chủ quyền, quyền chủ quyền và quyền tài phán quốc gia phù hợp với Công ước của Liên hợp quốc về Luật Biển năm 1982.”<br>(Tổng hợp từ Luật Biển Việt Nam năm 2012)",
+       "ins": "Đọc đoạn tư liệu dưới đây, chọn đúng hoặc sai ở mỗi ý a, b, c, d.",
+       "lv": 1,
+       "st": [
+        [
+         "Việt Nam có đầy đủ cơ sở lịch sử và pháp lí để khẳng định chủ quyền đối với hai quần đảo Hoàng Sa và Trường Sa.",
+         1,
+         "Nhà nước Việt Nam nhiều lần khẳng định chủ quyền lịch sử và pháp lí đối với Hoàng Sa và Trường Sa."
+        ],
+        [
+         "Công ước của Liên hợp quốc về Luật Biển năm 1982 (UNCLOS) là cơ sở pháp lí quốc tế quan trọng để Việt Nam bảo vệ các quyền và lợi ích hợp pháp trên biển.",
+         1,
+         "Việt Nam phê chuẩn UNCLOS 1982 từ năm 1994 và vận dụng công ước này trong quản lí, bảo vệ biển đảo."
+        ],
+        [
+         "Việt Nam chủ trương sử dụng biện pháp quân sự là chủ yếu để giải quyết mọi tranh chấp chủ quyền trên Biển Đông hiện nay.",
+         0,
+         "Chủ trương nhất quán của Việt Nam là giải quyết các tranh chấp ở Biển Đông bằng biện pháp hoà bình trên cơ sở luật pháp quốc tế."
+        ],
+        [
+         "Việc ban hành Luật Biển Việt Nam năm 2012 góp phần hoàn thiện khuôn khổ pháp lí trong nước phục vụ quản lí và bảo vệ chủ quyền biển, đảo.",
+         1,
+         "Luật Biển Việt Nam năm 2012 là văn bản pháp luật quan trọng xác định rõ phạm vi các vùng biển và chủ quyền biển đảo của Việt Nam."
+        ]
+       ],
+       "n": 40
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
