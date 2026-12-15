@@ -1,0 +1,572 @@
+{
+ "id": "sinh-bai-10-di-truyen-gioi-tinh-va-di-truyen",
+ "subject": "Sinh học",
+ "name": "Bài 10: Di truyền giới tính và di truyền liên kết với giới tính",
+ "chapters": [
+  {
+   "name": "Chung",
+   "lessons": [
+    {
+     "id": "bai-10-di-truyen-gioi-tinh-va-di-truyen",
+     "name": "Bài 10: Di truyền giới tính và di truyền liên kết với giới tính",
+     "qs": [
+      {
+       "t": "mc",
+       "s": "Ở người, NST X và Y tham gia xác định giới tính. Trên NST X còn có nhiều gene quy định các tính trạng khác như gene liên quan đến khả năng phân biệt màu sắc hoặc đông máu. Từ thông tin trên, nhận định nào sau đây về NST giới tính là đúng?",
+       "k": "lt",
+       "o": [
+        "NST giới tính chỉ mang các gene quy định giới tính.",
+        "NST giới tính mang gene tham gia xác định giới tính và có thể mang gene quy định các tính trạng khác.",
+        "Mọi gene nằm trên NST giới tính đều chỉ biểu hiện ở một giới.",
+        "Chỉ NST Y mới được coi là NST giới tính."
+       ],
+       "a": 1,
+       "e": "NST giới tính vừa mang gene xác định giới tính vừa có thể mang gene quy định các tính trạng thường khác (như phân biệt màu sắc, đông máu trên NST X).",
+       "n": 1
+      },
+      {
+       "t": "mc",
+       "s": "Ở một loài động vật, con cái có cặp NST giới tính XX, con đực có XY. Con cái chỉ tạo giao tử mang X, còn con đực tạo hai loại giao tử mang X hoặc Y với tỉ lệ xấp xỉ bằng nhau. Cơ chế nào giải thích phù hợp nhất việc đời con thường có tỉ lệ đực : cái xấp xỉ 1 : 1?",
+       "k": "lt",
+       "o": [
+        "NST giới tính tự biến đổi sau khi hợp tử được hình thành.",
+        "Hai loại tinh trùng mang X và Y kết hợp ngẫu nhiên với trứng mang X.",
+        "Cơ thể mẹ điều chỉnh giới tính của phôi sau thụ tinh.",
+        "Môi trường sống quyết định hoàn toàn giới tính của hợp tử."
+       ],
+       "a": 1,
+       "e": "Trứng mang X kết hợp ngẫu nhiên với hai loại tinh trùng X và Y có tỉ lệ ngang nhau tạo ra 1 XX (cái) : 1 XY (đực).",
+       "n": 2
+      },
+      {
+       "t": "mc",
+       "s": "Một nhóm học sinh nghiên cứu sự di truyền chiều cao ở một loài cây có hoa. Ở phép lai thứ nhất, nhóm cho cây đực thân cao × cây cái thân thấp. Để thực hiện phép lai nghịch nhằm so sánh ảnh hưởng của giới tính bố mẹ đến sự di truyền tính trạng, nhóm cần bố trí phép lai nào?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Cây đực thân cao × cây cái thân cao.",
+        "Cây đực thân thấp × cây cái thân thấp.",
+        "Cây đực thân thấp × cây cái thân cao.",
+        "Cây đực thân cao × cây cái thân thấp."
+       ],
+       "a": 2,
+       "e": "Phép lai nghịch hoán đổi vai trò giới tính của bố và mẹ so với phép lai thuận (đực thân cao × cái thân thấp), nên cần lai cây đực thân thấp × cây cái thân cao.",
+       "n": 3
+      },
+      {
+       "t": "mc",
+       "s": "Ở ruồi giấm, allele M quy định mắt đỏ trội hoàn toàn so với allele m quy định mắt trắng; gene nằm trên NST X và không có allele tương ứng trên NST Y. Cho ruồi cái mắt đỏ thuần chủng lai với ruồi đực mắt trắng: X<sup>M</sup>X<sup>M</sup> × X<sup>m</sup>Y. Kết quả nào sau đây được dự đoán đúng cho F<sub>1</sub>?",
+       "lv": 1,
+       "k": "tt",
+       "o": [
+        "Con cái đều X<sup>M</sup>X<sup>m</sup>, con đực đều X<sup>M</sup>Y; tất cả đều mắt đỏ.",
+        "Con cái đều X<sup>M</sup>X<sup>M</sup>, con đực đều X<sup>m</sup>Y; con cái đỏ, con đực trắng.",
+        "Cả con đực và con cái đều phân li mắt đỏ : mắt trắng theo tỉ lệ 1 : 1.",
+        "F<sub>1</sub> có bốn kiểu gene với tỉ lệ bằng nhau."
+       ],
+       "a": 0,
+       "e": "P: X<sup>M</sup>X<sup>M</sup> × X<sup>m</sup>Y tạo ra F<sub>1</sub> gồm 1/2 X<sup>M</sup>X<sup>m</sup> (cái mắt đỏ) và 1/2 X<sup>M</sup>Y (đực mắt đỏ), nên tất cả F<sub>1</sub> đều mắt đỏ.",
+       "n": 4
+      },
+      {
+       "t": "mc",
+       "s": "Khi nói về NST giới tính các loài thú, phát biểu nào sau đây đúng?",
+       "k": "lt",
+       "o": [
+        "NST giới tính chỉ có ở tế bào sinh dục mà không có ở tế bào soma.",
+        "NST giới tính chỉ mang các gene quy định tính trạng giới tính.",
+        "Gene nằm ở vùng không tương đồng trên NST Y được di truyền 100% cho giới XY.",
+        "Các gene nằm trên NST giới tính X chỉ truyền cho giới XX."
+       ],
+       "a": 2,
+       "e": "Giới đực (XY) luôn truyền NST Y cho 100% con đực (XY), nên gene ở vùng không tương đồng trên NST Y di truyền thẳng cho giới XY.",
+       "n": 5
+      },
+      {
+       "t": "mc",
+       "s": "Các vùng trên mỗi NST của cặp NST giới tính XY ở người được kí hiệu bằng các chữ số từ I đến VI trong hình 3. Trong cặp NST giới tính này, vùng tương đồng giữa NST giới tính X và NST Y gồm các vùng nào sau đây?<br>[svg: &lt;svg viewBox=\"0 0 340 220\" width=\"340\" height=\"220\"&gt;&lt;rect x=\"0\" y=\"0\" width=\"340\" height=\"220\" fill=\"#ffffff\"/&gt;&lt;rect x=\"95\" y=\"18\" width=\"26\" height=\"24\" rx=\"8\" fill=\"#dcdcdc\" stroke=\"#222222\" stroke-width=\"1.5\"/&gt;&lt;rect x=\"95\" y=\"42\" width=\"26\" height=\"32\" fill=\"#ffffff\" stroke=\"#222222\" stroke-width=\"1.5\"/&gt;&lt;line x1=\"95\" y1=\"74\" x2=\"121\" y2=\"74\" stroke=\"#222222\" stroke-width=\"2.5\"/&gt;&lt;rect x=\"95\" y=\"74\" width=\"26\" height=\"86\" fill=\"#ffffff\" stroke=\"#222222\" stroke-width=\"1.5\"/&gt;&lt;rect x=\"95\" y=\"160\" width=\"26\" height=\"24\" rx=\"8\" fill=\"#dcdcdc\" stroke=\"#222222\" stroke-width=\"1.5\"/&gt;&lt;line x1=\"95\" y1=\"42\" x2=\"121\" y2=\"42\" stroke=\"#222222\" stroke-width=\"1.5\"/&gt;&lt;line x1=\"95\" y1=\"160\" x2=\"121\" y2=\"160\" stroke=\"#222222\" stroke-width=\"1.5\"/&gt;&lt;line x1=\"72\" y1=\"30\" x2=\"92\" y2=\"30\" stroke=\"#222222\" stroke-width=\"1.2\"/&gt;&lt;text x=\"66\" y=\"35\" text-anchor=\"end\" font-size=\"14\" fill=\"#111111\"&gt;I&lt;/text&gt;&lt;line x1=\"72\" y1=\"108\" x2=\"92\" y2=\"108\" stroke=\"#222222\" stroke-width=\"1.2\"/&gt;&lt;text x=\"66\" y=\"113\" text-anchor=\"end\" font-size=\"14\" fill=\"#111111\"&gt;II&lt;/text&gt;&lt;line x1=\"72\" y1=\"172\" x2=\"92\" y2=\"172\" stroke=\"#222222\" stroke-width=\"1.2\"/&gt;&lt;text x=\"66\" y=\"177\" text-anchor=\"end\" font-size=\"14\" fill=\"#111111\"&gt;III&lt;/text&gt;&lt;text x=\"108\" y=\"203\" text-anchor=\"middle\" font-size=\"14\" fill=\"#111111\"&gt;X&lt;/text&gt;&lt;rect x=\"205\" y=\"18\" width=\"26\" height=\"24\" rx=\"8\" fill=\"#dcdcdc\" stroke=\"#222222\" stroke-width=\"1.5\"/&gt;&lt;rect x=\"205\" y=\"42\" width=\"26\" height=\"16\" fill=\"#ffffff\" stroke=\"#222222\" stroke-width=\"1.5\"/&gt;&lt;line x1=\"205\" y1=\"58\" x2=\"231\" y2=\"58\" stroke=\"#222222\" stroke-width=\"2.5\"/&gt;&lt;rect x=\"205\" y=\"58\" width=\"26\" height=\"54\" fill=\"#ffffff\" stroke=\"#222222\" stroke-width=\"1.5\"/&gt;&lt;rect x=\"205\" y=\"112\" width=\"26\" height=\"24\" rx=\"8\" fill=\"#dcdcdc\" stroke=\"#222222\" stroke-width=\"1.5\"/&gt;&lt;line x1=\"205\" y1=\"42\" x2=\"231\" y2=\"42\" stroke=\"#222222\" stroke-width=\"1.5\"/&gt;&lt;line x1=\"205\" y1=\"112\" x2=\"231\" y2=\"112\" stroke=\"#222222\" stroke-width=\"1.5\"/&gt;&lt;line x1=\"234\" y1=\"30\" x2=\"254\" y2=\"30\" stroke=\"#222222\" stroke-width=\"1.2\"/&gt;&lt;text x=\"260\" y=\"35\" text-anchor=\"start\" font-size=\"14\" fill=\"#111111\"&gt;IV&lt;/text&gt;&lt;line x1=\"234\" y1=\"82\" x2=\"254\" y2=\"82\" stroke=\"#222222\" stroke-width=\"1.2\"/&gt;&lt;text x=\"260\" y=\"87\" text-anchor=\"start\" font-size=\"14\" fill=\"#111111\"&gt;V&lt;/text&gt;&lt;line x1=\"234\" y1=\"124\" x2=\"254\" y2=\"124\" stroke=\"#222222\" stroke-width=\"1.2\"/&gt;&lt;text x=\"260\" y=\"129\" text-anchor=\"start\" font-size=\"14\" fill=\"#111111\"&gt;VI&lt;/text&gt;&lt;text x=\"218\" y=\"155\" text-anchor=\"middle\" font-size=\"14\" fill=\"#111111\"&gt;Y&lt;/text&gt;&lt;text x=\"165\" y=\"214\" text-anchor=\"middle\" font-size=\"14\" fill=\"#111111\"&gt;Hình 3&lt;/text&gt;&lt;/svg&gt;]",
+       "k": "lt",
+       "o": [
+        "I và IV; II và V.",
+        "II và IV; III và V.",
+        "I và V; II và VI.",
+        "I và IV; III và VI."
+       ],
+       "a": 3,
+       "e": "Dựa vào hình 3, hai vùng tương đồng nằm ở hai đầu mút của cặp NST giới tính XY là vùng I với IV và vùng III với VI.",
+       "n": 6
+      },
+      {
+       "t": "mc",
+       "s": "Loài nào sau đây có cặp NST giới tính ở giới cái là XX, giới đực là XY?",
+       "k": "lt",
+       "o": [
+        "Châu chấu.",
+        "Bướm.",
+        "Ruồi giấm.",
+        "Chim."
+       ],
+       "a": 2,
+       "e": "Ruồi giấm (cùng với người và thú) có giới cái XX, giới đực XY; châu chấu là XX–XO; bướm và chim là ZZ–ZW.",
+       "n": 7
+      },
+      {
+       "t": "mc",
+       "s": "Theo lí thuyết, khi nói về sự di truyền các gene ở thú, phát biểu nào sau đây sai?",
+       "k": "lt",
+       "o": [
+        "Các gene trong tế bào chất thường di truyền theo dòng mẹ.",
+        "Các gene trên cùng 1 NST thường di truyền cùng nhau tạo thành nhóm gene liên kết.",
+        "Các gene ở vùng không tương đồng trên NST Y chỉ biểu hiện kiểu hình ở giới đực.",
+        "Các gene ở vùng không tương đồng trên NST X chỉ biểu hiện kiểu hình ở giới cái."
+       ],
+       "a": 3,
+       "e": "Ở thú, giới đực có bộ NST giới tính XY nên vẫn mang một NST X, do đó gene trên vùng không tương đồng của NST X biểu hiện kiểu hình ở cả giới đực và giới cái.",
+       "n": 8
+      },
+      {
+       "t": "mc",
+       "s": "Ở người, bệnh mù màu đỏ-xanh lục do allele lặn nằm ở vùng không tương đồng trên NST giới tính X quy định, allele trội tương ứng quy định không bị bệnh này. Một người phụ nữ nhìn màu bình thường lấy chồng bị mù màu đỏ-xanh lục, họ sinh một con trai bị mù màu. Biết rằng không xảy ra đột biến mới xảy ra. Người con trai nhận allele gây bệnh này từ ai?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Bà nội.",
+        "Bố.",
+        "Ông nội.",
+        "Mẹ."
+       ],
+       "a": 3,
+       "e": "Người con trai có cặp NST giới tính XY, nhận NST Y từ bố và nhận NST X mang allele lặn gây bệnh mù màu từ mẹ.",
+       "n": 9
+      },
+      {
+       "t": "mc",
+       "s": "Ở người, gene SRY có vai trò khởi phát quá trình biệt hóa tuyến sinh dục theo hướng tạo tinh hoàn. Gene này nằm trên",
+       "k": "lt",
+       "o": [
+        "Vùng không tương đồng của NST X.",
+        "Vùng tương đồng giữa NST X và NST Y.",
+        "Vùng không tương đồng của NST Y.",
+        "Một NST thường."
+       ],
+       "a": 2,
+       "e": "Gene SRY quy định giới tính nam nằm trên vùng không tương đồng của NST giới tính Y.",
+       "n": 10
+      },
+      {
+       "t": "mc",
+       "s": "Ở một loài động vật có cơ chế xác định giới tính XX–XY, khi nghiên cứu một tính trạng, người ta nhận thấy:<br>- Con đực mang tính trạng này không truyền trực tiếp cho con đực ở đời con.<br>- Con cái có thể nhận allele tương ứng từ bố và truyền lại cho con đực ở đời con.<br>Gene quy định tính trạng trên có khả năng nằm ở vị trí nào sau đây?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Trên NST thường.",
+        "Trên NST X.",
+        "Trên NST Y.",
+        "Trong DNA ti thể."
+       ],
+       "a": 1,
+       "e": "Tính trạng truyền chéo từ bố (XY) sang con gái (XX) rồi từ con gái sang cháu trai (XY) là đặc trưng của gene nằm trên vùng không tương đồng của NST X.",
+       "n": 11
+      },
+      {
+       "t": "mc",
+       "s": "Ở một gia đình, người ông ngoại mắc 1 bệnh di truyền, người mẹ không bị bệnh nhưng sinh một con trai mắc bệnh. Người cha của đứa trẻ không bị bệnh. Biết bệnh do một gene có hai allele quy định và không có đột biến mới. Kiểu di truyền nào sau đây phù hợp nhất với thông tin trên?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Gene lặn nằm trên NST X.",
+        "Gene trội nằm trên NST X.",
+        "Gene lặn nằm trên NST Y.",
+        "Gene trội nằm trên NST thường."
+       ],
+       "a": 0,
+       "e": "Bố mẹ bình thường sinh con trai bị bệnh nên bệnh do gene lặn quy định; ông ngoại bị bệnh truyền allele lặn trên X cho mẹ dị hợp rồi mẹ truyền cho con trai.",
+       "n": 12
+      },
+      {
+       "t": "mc",
+       "s": "Di truyền thẳng là hiện tượng tính trạng của “bố” truyền cho 100% “con trai” do:",
+       "k": "lt",
+       "o": [
+        "Gene lặn ở X, còn Y không allele tương ứng.",
+        "Gene trội ở X, còn Y không allele tương ứng.",
+        "Gene lặn hay trội ở Y, còn X không có allele.",
+        "Gene trội ở Y, còn X không allele tương ứng."
+       ],
+       "a": 2,
+       "e": "Do giới đực XY chỉ có một NST Y và X không có allele tương ứng, nên mọi gene trội hay lặn nằm ở vùng không tương đồng của Y đều biểu hiện và truyền thẳng cho 100% con trai.",
+       "n": 13
+      },
+      {
+       "t": "mc",
+       "s": "Tính trạng do gene nằm trên đoạn không tương đồng của NST Y có đặc điểm di truyền là:",
+       "k": "lt",
+       "o": [
+        "Chỉ biểu hiện ở giới đực.",
+        "Di truyền chéo khi gene là trội.",
+        "Chỉ biểu hiện ở giới mang NST Y.",
+        "Di truyền thẳng khi là gene lặn."
+       ],
+       "a": 2,
+       "e": "Gene nằm trên đoạn không tương đồng của NST Y được truyền trực tiếp cùng NST Y nên chỉ biểu hiện ở giới mang NST Y.",
+       "n": 14
+      },
+      {
+       "t": "mc",
+       "s": "Ở một giống gà, gene quy định màu lông nằm trên NST giới tính. Người chăn nuôi có thể bố trí phép lai thích hợp để gà trống và gà mái con có màu lông khác nhau ngay sau khi nở. Ứng dụng trên cho thấy nghiên cứu di truyền liên kết với giới tính có ý nghĩa thực tiễn nào?",
+       "k": "lt",
+       "o": [
+        "Hỗ trợ phân biệt sớm giới tính vật nuôi dựa vào tính trạng liên kết với giới tính.",
+        "Làm thay đổi giới tính di truyền của vật nuôi sau khi sinh.",
+        "Tạo ra các allele mới quy định giới tính.",
+        "Làm cho mọi tính trạng của con chỉ phụ thuộc vào giới tính của bố mẹ."
+       ],
+       "a": 0,
+       "e": "Dựa vào tính trạng liên kết với giới tính biểu hiện sớm, người chăn nuôi phân biệt được trống – mái ngay khi mới nở để điều chỉnh mục đích nuôi.",
+       "n": 15
+      },
+      {
+       "t": "mc",
+       "s": "Một nhóm học sinh nghi ngờ gene quy định màu mắt ở một loài côn trùng nằm trên NST giới tính. Nhóm có hai dòng thuần chủng khác nhau về màu mắt và muốn kiểm tra giả thuyết này. Cách bố trí thí nghiệm nào cung cấp bằng chứng phù hợp nhất?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Thực hiện hai phép lai thuận nghịch và so sánh kết quả ở đời con.",
+        "Chỉ cho các cá thể có cùng màu mắt giao phối với nhau.",
+        "Chỉ lai cá thể F<sub>1</sub> với một cá thể có kiểu hình lặn.",
+        "Tăng số lượng cá thể bố mẹ nhưng chỉ thực hiện một chiều lai."
+       ],
+       "a": 0,
+       "e": "Tiến hành hai phép lai thuận và nghịch giữa hai dòng thuần chủng tương phản rồi so sánh sự phân li kiểu hình ở hai giới là cách kiểm tra gene nằm trên NST giới tính hay NST thường.",
+       "n": 16
+      },
+      {
+       "t": "mc",
+       "s": "Ở một loài động vật, một tính trạng xuất hiện ở cả con đực và con cái nhưng chủ yếu được truyền từ mẹ cho con; con đực mang tính trạng này hầu như không truyền cho đời sau. Kết quả trên phù hợp nhất với kiểu di truyền nào?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Di truyền ngoài nhân do gene trong ti thể.",
+        "Di truyền liên kết với NST X.",
+        "Di truyền liên kết với NST Y.",
+        "Di truyền do gene trên NST thường."
+       ],
+       "a": 0,
+       "e": "Tính trạng biểu hiện ở cả hai giới nhưng truyền theo dòng mẹ (bố hầu như không truyền cho đời sau) là đặc điểm của di truyền ngoài nhân do gene trong ti thể.",
+       "n": 17
+      },
+      {
+       "t": "mc",
+       "s": "Ở đại mạch, khi thực hiện hai phép lai thuận nghịch giữa cây lá xanh và cây có màu lá bất thường, người ta nhận thấy kiểu hình lá của đời con chủ yếu giống cây mẹ, trong khi kiểu gene trong nhân của bố mẹ không giải thích được kết quả này.<br>Kết quả trên phù hợp nhất với giả thuyết gene quy định màu lá nằm ở đâu?",
+       "lv": 1,
+       "k": "lt",
+       "o": [
+        "Trong DNA của lục lạp.",
+        "Trên NST giới tính.",
+        "Trên NST thường.",
+        "Trong ribosome."
+       ],
+       "a": 0,
+       "e": "Đời con luôn có kiểu hình màu lá giống cây mẹ ở cả phép lai thuận và nghịch là di truyền theo dòng mẹ do gene nằm trong DNA của lục lạp.",
+       "n": 18
+      },
+      {
+       "t": "mc",
+       "s": "Ở ruồi giấm, allele A quy định mắt đỏ trội hoàn toàn so với allele a quy định mắt trắng; gene nằm trên vùng không tương đồng của NST X. Một nhà nghiên cứu muốn bố trí phép lai sao cho tất cả con đực và con cái F<sub>1</sub> đều mắt đỏ. Phép lai nào đáp ứng chắc chắn yêu cầu trên?",
+       "lv": 1,
+       "k": "tt",
+       "o": [
+        "X<sup>A</sup>X<sup>a</sup> × X<sup>a</sup>Y.",
+        "X<sup>A</sup>X<sup>A</sup> × X<sup>a</sup>Y.",
+        "X<sup>a</sup>X<sup>a</sup> × X<sup>A</sup>Y.",
+        "X<sup>A</sup>X<sup>a</sup> × X<sup>A</sup>Y."
+       ],
+       "a": 1,
+       "e": "Phép lai X<sup>A</sup>X<sup>A</sup> × X<sup>a</sup>Y cho F<sub>1</sub> gồm 1/2 X<sup>A</sup>X<sup>a</sup> (cái mắt đỏ) và 1/2 X<sup>A</sup>Y (đực mắt đỏ), đảm bảo 100% con đực và cái đều mắt đỏ.",
+       "n": 19
+      },
+      {
+       "t": "mc",
+       "s": "Ở một loài động vật có cơ chế xác định giới tính XX–XY, một cá thể đực có kiểu gene AaX<sup>B</sup>Y, trong đó gene A/a nằm trên NST thường và phân li độc lập với NST giới tính. Quá trình giảm phân diễn ra bình thường. Nhóm giao tử nào sau đây có thể được tạo ra từ cá thể trên?",
+       "lv": 1,
+       "k": "tt",
+       "o": [
+        "AX<sup>B</sup>, AY, aX<sup>B</sup>, aY.",
+        "AX<sup>B</sup>, aY.",
+        "AX<sup>B</sup>, aX<sup>B</sup>, AY.",
+        "AX<sup>B</sup>, AX<sup>B</sup>, aY, aY."
+       ],
+       "a": 0,
+       "e": "Cá thể AaX<sup>B</sup>Y giảm phân bình thường tạo 2 loại giao tử (A, a) tổ hợp độc lập với 2 loại giao tử (X<sup>B</sup>, Y) cho 4 loại giao tử AX<sup>B</sup>, AY, aX<sup>B</sup>, aY.",
+       "n": 20
+      },
+      {
+       "t": "mc",
+       "s": "Ở một loài thú, một tính trạng hiếm chỉ gặp ở con đực. Khi con đực mang tính trạng này giao phối với con cái bình thường, tất cả con trai đều nhận tính trạng từ bố, còn các con gái không nhận tính trạng đó. Giả sử tính trạng biểu hiện hoàn toàn và không có đột biến mới. Gene quy định tính trạng có khả năng nằm ở đâu?",
+       "k": "lt",
+       "o": [
+        "Vùng không tương đồng của NST X.",
+        "Vùng không tương đồng của NST Y.",
+        "NST thường.",
+        "DNA ti thể."
+       ],
+       "a": 1,
+       "e": "Tính trạng chỉ xuất hiện ở con đực và bố truyền thẳng cho 100% con trai, không truyền cho con gái là do gene nằm ở vùng không tương đồng của NST Y.",
+       "n": 21
+      },
+      {
+       "t": "mc",
+       "s": "Ở một loài động vật, con cái có bộ NST giới tính XX, còn con đực có XY. Khi giảm phân bình thường, con cái chỉ tạo một loại trứng về NST giới tính, còn con đực tạo hai loại tinh trùng với tỉ lệ gần bằng nhau. Nhận định nào sau đây giải thích đúng cơ chế xác định giới tính của đời con ở loài này?",
+       "k": "lt",
+       "o": [
+        "Trứng quyết định giới tính vì trứng luôn mang NST X.",
+        "Loại tinh trùng mang X hoặc Y tham gia thụ tinh góp phần quyết định giới tính của hợp tử.",
+        "Hợp tử XX và XY đều phát triển thành cùng một giới.",
+        "Giới tính của đời con được quyết định sau khi hợp tử đã nguyên phân nhiều lần."
+       ],
+       "a": 1,
+       "e": "Trứng luôn mang NST X nên tinh trùng mang X thụ tinh tạo hợp tử XX (cái), còn tinh trùng mang Y thụ tinh tạo hợp tử XY (đực).",
+       "n": 22
+      },
+      {
+       "t": "mc",
+       "s": "Ở một loài chim, con đực có cặp NST giới tính ZZ, còn con cái có ZW. Một nhóm học sinh phân tích giao tử tạo ra trong giảm phân bình thường. Kết quả nào sau đây phù hợp với cơ chế xác định giới tính của loài này?",
+       "k": "lt",
+       "o": [
+        "Con đực tạo giao tử mang Z hoặc W, con cái chỉ tạo giao tử mang Z.",
+        "Con đực chỉ tạo tinh trùng mang Z, con cái tạo trứng mang Z hoặc W.",
+        "Cả con đực và con cái đều tạo giao tử mang Z hoặc W.",
+        "Con đực tạo tinh trùng mang X hoặc Y, con cái chỉ tạo trứng mang X."
+       ],
+       "a": 1,
+       "e": "Ở chim, con đực đồng giao tử ZZ chỉ tạo tinh trùng mang Z, còn con cái dị giao tử ZW tạo hai loại trứng mang Z hoặc W.",
+       "n": 23
+      },
+      {
+       "t": "mc",
+       "s": "Ở một loài vật nuôi, allele quy định một đặc điểm màu sắc nằm trên NST giới tính và có thể nhận biết ngay sau khi nở. Trong sản xuất, đặc điểm này có thể được sử dụng hữu ích nhất để",
+       "k": "lt",
+       "o": [
+        "phân biệt sớm giới tính phục vụ chăn nuôi.",
+        "làm tăng số lượng NST của vật nuôi.",
+        "tạo đột biến gene mới.",
+        "làm thay đổi giới tính của mọi cá thể."
+       ],
+       "a": 0,
+       "e": "Tính trạng liên kết với giới tính biểu hiện sớm ngay khi mới nở giúp phân biệt nhanh đực – cái để tổ chức chăn nuôi hiệu quả.",
+       "n": 24
+      },
+      {
+       "t": "tf",
+       "s": "Bệnh mù màu đỏ – lục do allele lặn a nằm trên vùng không tương đồng của NST X quy định; allele A quy định khả năng nhìn màu bình thường. Trong một gia đình, ông ngoại bị mù màu, bà ngoại bình thường và không mang allele bệnh. Con gái của họ có thị giác bình thường, kết hôn với một người đàn ông bình thường và sinh được một con trai bị mù màu. Mỗi nhận định sau đây là Đúng hay Sai?",
+       "lv": 1,
+       "k": "lt",
+       "st": [
+        [
+         "Người ông ngoại có kiểu gene X<sup>a</sup>Y.",
+         1,
+         "Ông ngoại là nam giới bị mù màu nên mang một NST X chứa allele lặn a và một NST Y."
+        ],
+        [
+         "Người mẹ có thị giác bình thường nhưng mang allele gây mù màu.",
+         1,
+         "Người mẹ nhận X<sup>a</sup> từ ông ngoại và X<sup>A</sup> từ bà ngoại nên có kiểu gene dị hợp X<sup>A</sup>X<sup>a</sup>."
+        ],
+        [
+         "Người con trai bị mù màu nhận allele aa từ người cha.",
+         0,
+         "Người cha bình thường có kiểu gene X<sup>A</sup>Y chỉ truyền NST Y cho con trai, còn allele lặn a nhận từ mẹ."
+        ],
+        [
+         "Một người con gái có thị giác bình thường của cặp vợ chồng này vẫn có thể mang allele aa.",
+         1,
+         "Phép lai X<sup>A</sup>X<sup>a</sup> × X<sup>A</sup>Y tạo con gái gồm X<sup>A</sup>X<sup>A</sup> và X<sup>A</sup>X<sup>a</sup>, đều nhìn màu bình thường nhưng kiểu gene X<sup>A</sup>X<sup>a</sup> vẫn mang allele lặn."
+        ]
+       ],
+       "n": 25
+      },
+      {
+       "t": "tf",
+       "s": "Một cặp vợ chồng đều không mắc bệnh teo cơ Duchenne (DMD) nhưng có một con trai mắc bệnh. Kết quả xét nghiệm gene cho thấy người con trai mang allele gây bệnh trên NST X; người mẹ dị hợp về allele này, còn người cha không mang allele bệnh. Biết bệnh do allele lặn liên kết với NST X và không phát sinh thêm đột biến mới.<br>Mỗi nhận định sau đây là Đúng hay Sai?",
+       "lv": 1,
+       "k": "tt",
+       "st": [
+        [
+         "Kết quả trên phù hợp với cơ chế di truyền lặn liên kết với NST X.",
+         1,
+         "Mẹ dị hợp X<sup>A</sup>X<sup>a</sup> và bố bình thường X<sup>A</sup>Y có thể sinh con trai X<sup>a</sup>Y mắc bệnh."
+        ],
+        [
+         "Trong mỗi lần sinh, nếu đứa trẻ là con trai thì xác suất mắc bệnh là 1/2.",
+         1,
+         "Mẹ X<sup>A</sup>X<sup>a</sup> tạo 1/2 giao tử X<sup>a</sup>, nên khi kết hợp với giao tử Y của bố thì xác suất con trai mắc bệnh là 1/2."
+        ],
+        [
+         "Con gái của cặp vợ chồng này có thể nhận allele bệnh từ mẹ nhưng không mắc bệnh nếu nhận NST X bình thường từ cha.",
+         1,
+         "Con gái nhận X<sup>A</sup> từ cha và X<sup>a</sup> từ mẹ sẽ có kiểu gene dị hợp X<sup>A</sup>X<sup>a</sup> nên không biểu hiện bệnh."
+        ],
+        [
+         "Việc không có người mắc bệnh ở các thế hệ trước đủ để khẳng định người mẹ không thể mang allele bệnh.",
+         0,
+         "Allele lặn liên kết NST X có thể truyền âm thầm qua các nữ giới dị hợp X<sup>A</sup>X<sup>a</sup> ở các thế hệ trước mà không biểu hiện bệnh."
+        ]
+       ],
+       "n": 26
+      },
+      {
+       "t": "tf",
+       "s": "Một phụ nữ không mắc bệnh máu khó đông có cha mắc bệnh này và mẹ hoàn toàn bình thường, không mang allele bệnh. Người phụ nữ kết hôn với một người đàn ông bình thường. Biết bệnh máu khó đông do allele hh lặn nằm trên NST X quy định. Mỗi nhận định sau đây là Đúng hay Sai?",
+       "lv": 1,
+       "k": "tt",
+       "st": [
+        [
+         "Người phụ nữ chắc chắn có kiểu gene X<sup>H</sup>X<sup>h</sup>.",
+         1,
+         "Người phụ nữ nhận X<sup>h</sup> từ cha bị bệnh (X<sup>h</sup>Y) và nhận X<sup>H</sup> từ mẹ bình thường (X<sup>H</sup>X<sup>H</sup>)."
+        ],
+        [
+         "Trong số các con trai của họ, theo lí thuyết có 1/2 số con mắc bệnh.",
+         1,
+         "Phép lai X<sup>H</sup>X<sup>h</sup> × X<sup>H</sup>Y cho con trai gồm 1/2 X<sup>H</sup>Y và 1/2 X<sup>h</sup>Y mắc bệnh."
+        ],
+        [
+         "Các con gái đều không mắc bệnh nhưng một nửa số con gái có thể mang allele hh.",
+         1,
+         "Con gái của cặp vợ chồng gồm 1/2 X<sup>H</sup>X<sup>H</sup> và 1/2 X<sup>H</sup>X<sup>h</sup>, đều không biểu hiện bệnh."
+        ],
+        [
+         "Nếu tỉ lệ con trai : con gái là 1 : 1 thì xác suất một đứa con bất kì mắc bệnh là 1/4.",
+         1,
+         "Trong bốn tổ hợp đời con có tỉ lệ ngang nhau, chỉ có tổ hợp X<sup>h</sup>Y mắc bệnh chiếm tỉ lệ 1/4."
+        ]
+       ],
+       "n": 27
+      },
+      {
+       "t": "tf",
+       "s": "Morgan thực hiện hai phép lai thuận nghịch ở ruồi giấm. Kết quả được tóm tắt như sau:<br>[table: Kết quả phép lai thuận nghịch của Morgan ở ruồi giấm ;; Phép lai | P | Kết quả F_{1} ;; I | ♀ mắt đỏ thuần chủng × ♂ mắt trắng | Tất cả mắt đỏ ;; II | ♀ mắt trắng × ♂ mắt đỏ | Con cái mắt đỏ, con đực mắt trắng]<br>Biết màu mắt do một gene có hai allele quy định và không xảy ra đột biến.<br>Mỗi nhận định sau đây là Đúng hay Sai?",
+       "lv": 1,
+       "k": "lt",
+       "st": [
+        [
+         "Allele quy định mắt đỏ trội so với allele quy định mắt trắng.",
+         1,
+         "Ở phép lai I giữa hai dòng thuần chủng mắt đỏ và mắt trắng, đời F<sub>1</sub> đồng loạt biểu hiện tính trạng trội là mắt đỏ."
+        ],
+        [
+         "Sự khác nhau giữa hai phép lai thuận nghịch là bằng chứng phù hợp với giả thuyết gene nằm trên NST X.",
+         1,
+         "Kết quả hai phép lai thuận nghịch khác nhau và phân li kiểu hình không đều ở hai giới chứng tỏ gene nằm trên vùng không tương đồng của NST X."
+        ],
+        [
+         "Ở phép lai II, con đực F<sub>1</sub> nhận allele quy định màu mắt trên NST X từ mẹ.",
+         1,
+         "Ở phép lai X<sup>a</sup>X<sup>a</sup> × X<sup>A</sup>Y, con đực F<sub>1</sub> (X<sup>a</sup>Y) nhận NST Y từ bố và NST X mang allele mắt trắng từ mẹ."
+        ],
+        [
+         "Nếu gene quy định màu mắt nằm trên NST thường thì hai phép lai thuận nghịch trên vẫn nhất thiết cho kết quả khác nhau giữa hai giới.",
+         0,
+         "Nếu gene nằm trên NST thường, cả hai phép lai thuận nghịch đều cho F<sub>1</sub> đồng tính mắt đỏ ở cả hai giới."
+        ]
+       ],
+       "n": 28
+      },
+      {
+       "t": "tf",
+       "s": "Ở người, bệnh mù màu đỏ – lục do allele lặn aa nằm trên vùng không tương đồng của NST X quy định; allele AA quy định khả năng nhìn màu bình thường. Một người phụ nữ nhìn màu bình thường có cha bị mù màu kết hôn với một người đàn ông nhìn màu bình thường. Hai người đang tư vấn về nguy cơ di truyền bệnh cho con. Mỗi nhận định sau đây là Đúng hay Sai?",
+       "lv": 1,
+       "k": "tt",
+       "st": [
+        [
+         "Người phụ nữ chắc chắn mang allele gây mù màu mặc dù không biểu hiện bệnh.",
+         1,
+         "Người phụ nữ nhận NST X mang allele lặn từ cha bị mù màu nên có kiểu gene dị hợp X<sup>A</sup>X<sup>a</sup>."
+        ],
+        [
+         "Nếu họ sinh con trai thì người con trai có xác suất 1/2 bị mù màu.",
+         1,
+         "Mẹ X<sup>A</sup>X<sup>a</sup> tạo 1/2 giao tử mang allele lặn, nên xác suất con trai nhận allele lặn từ mẹ và bị bệnh là 1/2."
+        ],
+        [
+         "Nếu họ sinh con gái thì con gái không bị mù màu nhưng có thể mang allele gây bệnh.",
+         1,
+         "Con gái luôn nhận X<sup>A</sup> từ bố và nhận X<sup>A</sup> hoặc X<sup>a</sup> từ mẹ nên không bị bệnh nhưng có 1/2 khả năng mang allele lặn."
+        ],
+        [
+         "Nếu cặp vợ chồng sinh một con trai bình thường thì nguy cơ người con trai tiếp theo bị mù màu sẽ giảm xuống dưới 1/2.",
+         0,
+         "Mỗi lần sinh là một sự kiện độc lập nhau nên xác suất người con trai tiếp theo bị mù màu vẫn là 1/2."
+        ]
+       ],
+       "n": 29
+      },
+      {
+       "t": "tf",
+       "s": "Bệnh máu khó đông A do allele lặn hh nằm trên vùng không tương đồng của NST X quy định; allele HH quy định đông máu bình thường. Một phụ nữ không mắc bệnh nhưng có cha mắc bệnh kết hôn với một người đàn ông bình thường. Xét nghiệm gene xác định người phụ nữ mang allele hh. Trong quá trình tư vấn di truyền, bốn kiểu hợp tử có thể được hình thành được mô tả như sau:<br>[table: Bốn kiểu hợp tử có thể hình thành ;; Hợp tử | Kiểu gene ;; I | X^{H}X^{H} ;; II | X^{H}X^{h} ;; III | X^{H}Y ;; IV | X^{h}Y]<br>Biết không xảy ra đột biến mới. Mỗi nhận định sau đây là Đúng hay Sai?",
+       "lv": 1,
+       "k": "tt",
+       "st": [
+        [
+         "Hợp tử II phát triển thành con gái không mắc bệnh nhưng có thể truyền allele h cho đời sau.",
+         1,
+         "Hợp tử II có kiểu gene dị hợp X<sup>H</sup>X<sup>h</sup> nên kiểu hình bình thường và tạo 1/2 giao tử mang allele h."
+        ],
+        [
+         "Hợp tử IV phát triển thành con trai mắc bệnh vì ở nam giới allele hh trên NST X không có allele tương ứng trên NST Y để át chế.",
+         1,
+         "Nam giới XY chỉ có một NST X nên allele lặn trên X được biểu hiện ra kiểu hình bệnh do Y không có allele tương ứng."
+        ],
+        [
+         "Trong số các con trai của cặp vợ chồng này, theo lí thuyết có 1/2 khả năng mắc bệnh.",
+         1,
+         "Con trai gồm hợp tử III (X<sup>H</sup>Y) và hợp tử IV (X<sup>h</sup>Y) với tỉ lệ 1 : 1 nên khả năng mắc bệnh là 1/2."
+        ],
+        [
+         "Người cha bình thường có thể truyền NST X mang allele HH cho con trai và nhờ đó làm giảm nguy cơ mắc bệnh ở con trai.",
+         0,
+         "Người cha X<sup>H</sup>Y chỉ truyền NST Y cho con trai và truyền NST X cho con gái."
+        ]
+       ],
+       "n": 30
+      },
+      {
+       "t": "sa",
+       "s": "Ở ruồi giấm, gene quy định màu mắt có hai allele (D và d) nằm trên NST giới tính X không có allele tương ứng trên Y. Theo lí thuyết, có tối đa bao nhiêu kiểu gene về màu mắt trong quần thể ruồi bình thường?",
+       "k": "tt",
+       "a": "0005",
+       "e": "Giới cái XX có 3 kiểu gene (X<sup>D</sup>X<sup>D</sup>, X<sup>D</sup>X<sup>d</sup>, X<sup>d</sup>X<sup>d</sup>) và giới đực XY có 2 kiểu gene (X<sup>D</sup>Y, X<sup>d</sup>Y), tổng cộng 3 + 2 = 5 kiểu gene.",
+       "n": 31
+      },
+      {
+       "t": "sa",
+       "s": "Một người mẹ mang allele bệnh lặn trên NST X kết hôn với người bố không mang allele bệnh. Xét bốn khả năng con: con trai bình thường, con trai mắc bệnh, con gái bình thường không mang allele, con gái mang allele nhưng không biểu hiện bệnh. Có bao nhiêu nhóm biểu hiện bệnh?",
+       "k": "lt",
+       "a": "0001",
+       "e": "Trong bốn khả năng đời con của phép lai X<sup>A</sup>X<sup>a</sup> × X<sup>A</sup>Y, chỉ có 1 nhóm là con trai mắc bệnh (X<sup>a</sup>Y) biểu hiện bệnh.",
+       "n": 32
+      },
+      {
+       "t": "sa",
+       "s": "Bệnh mù màu đỏ – lục do allele lặn aa nằm trên vùng không tương đồng của NST X quy định. Một phụ nữ không bị mù màu, có cha bị mù màu và mẹ có kiểu gene đồng hợp bình thường, kết hôn với một người đàn ông không bị mù màu. Trong một lần mang thai, kết quả kiểm tra cho biết thai nhi là con trai. Biết không xảy ra đột biến mới. Theo lí thuyết, xác suất thai nhi này bị mù màu là bao nhiêu phần trăm?",
+       "lv": 1,
+       "k": "tt",
+       "a": "0050",
+       "e": "Người mẹ có kiểu gene X<sup>A</sup>X<sup>a</sup> và người cha có kiểu gene X<sup>A</sup>Y; khi đã biết thai nhi là con trai, xác suất nhận allele lặn từ mẹ để bị mù màu là 1/2 = 50%.",
+       "n": 33
+      },
+      {
+       "t": "sa",
+       "s": "Ở người, bệnh mù màu đỏ và lục được quy định bởi một gene lặn nằm trên NST giới tính X, không có allele tương ứng trên NST Y. Người bị bệnh này không phân biệt được một số màu sắc như màu đỏ, xanh dương, xanh lục hoặc pha trộn giữa các màu này. Bố bị bệnh mù màu đỏ và lục; mẹ không biểu hiện bệnh. Họ có con trai đầu lòng bị bệnh mù màu đỏ và lục. Xác suất để họ sinh ra đứa con thứ hai là con gái bị bệnh mù màu đỏ và lục là bao nhiêu %?",
+       "lv": 2,
+       "k": "tt",
+       "a": "0025",
+       "e": "Bố bị bệnh (X<sup>a</sup>Y) và mẹ bình thường sinh con trai bị bệnh (X<sup>a</sup>Y) nên mẹ có kiểu gene X<sup>A</sup>X<sup>a</sup>; xác suất sinh con thứ hai là con gái bị bệnh (X<sup>a</sup>X<sup>a</sup>) là 1/2 × 1/2 = 1/4 = 25%.",
+       "n": 34
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
