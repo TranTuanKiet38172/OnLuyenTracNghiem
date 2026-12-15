@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": "20261215140603683",
+ "version": "20261215140734118",
  "collections": [
   {
    "path": "data/sinh12-tkn-2627.json",
@@ -201,6 +201,10 @@
   {
    "path": "data/sinh-on-tap-thi-hk1.json",
    "v": "20261215134440518"
+  },
+  {
+   "path": "data/sinh-bai-10-di-truyen-gioi-tinh-va-di-truyen.json",
+   "v": "20261215140734118"
   }
  ],
  "figures": {
