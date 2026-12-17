@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": "20261215141145691",
+ "version": "20261217023747004",
  "collections": [
   {
    "path": "data/sinh12-tkn-2627.json",
@@ -209,6 +209,10 @@
   {
    "path": "data/su-cac-cau-ngoai-le-2.json",
    "v": "20261215141145691"
+  },
+  {
+   "path": "data/theory-tin.json",
+   "v": "20261217023747004"
   }
  ],
  "figures": {
