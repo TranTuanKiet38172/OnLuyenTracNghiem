@@ -1,0 +1,29 @@
+{
+ "id": "theory-tin",
+ "kind": "theory",
+ "sid": "tin",
+ "subject": "Tin học",
+ "name": "Lý thuyết · Tin học",
+ "chapters": [
+  {
+   "name": "Lý thuyết",
+   "lessons": [
+    {
+     "id": "theory",
+     "name": "Lý thuyết",
+     "qs": []
+    }
+   ]
+  }
+ ],
+ "theory": [
+  {
+   "id": "tmxqy8r9jawy",
+   "name": "PHẦN THỰC HÀNH",
+   "fmt": "md",
+   "text": "<!DOCTYPE html>\n<html lang=\"vi\">\n<head>\n  <meta charset=\"UTF-8\">\n  <title>NGUYỄN VĂN A</title>\n  <style>\n    body {\n      max-width: 800px;\n      margin: 40px auto;\n      line-height: 1.6;\n      font-size: 18px;\n    }\n    h1 {\n      color: red;\n      text-align: center;\n    }\n    p {\n      text-align: justify;\n    }\n    .doan-3 {\n      font-family: Arial, sans-serif;\n    }\n  </style>\n</head>\n<body>\n  <h1>Sam Altman: Giới toán học chuyển từ tuyệt vọng sang chấp nhận AI</h1>\n  <hr>\n\n  <p>\n    Sam Altman, CEO OpenAI, tin rằng các nhà toán học đang đón nhận AI với thái độ tích cực hơn dù công nghệ này gây nhiều tranh cãi. Theo Altman, giới toán học trải qua nhiều giai đoạn cảm xúc sau khi OpenAI \"dồn dập tấn công\" lĩnh vực. Ban đầu là sự hoài nghi, đau đớn, tiếp theo là tức giận, sau đó đến <b><i>chấp nhận và thích ứng</i></b>.\n  </p>\n\n  <p>\n    \"Phản ứng trước tiên sẽ kiểu như 'Chuyện này là giả'. Ngày tiếp theo chuyển sang 'Chúng ta tiêu rồi, lĩnh vực của chúng ta đã hết thời, nên khuyên nghiên cứu sinh chuyển ngành'. Đến ngày thứ ba, có lẽ họ sẽ thấy điều <del>OpenAI làm thật khủng khiếp<sup>1</sup></del>\", Altman nói trong buổi thuyết trình tại Đại học Standford tuần này.\n  </p>\n\n  <p class=\"doan-3\">\n    Tuy nhiên, theo ông, sang ngày thứ năm, mọi chuyện bắt đầu thay đổi. Các nhà toán học thừa nhận có một số công việc lỗi thời, nhưng phần lớn thời gian, họ cũng không giải những bài toán thiên niên kỷ. Thay vào đó, họ <mark>tìm cách hiểu kiến thức</mark>, truyền đạt và trình bày nó sao cho con người hiểu được.\n  </p>\n\n  <p>\n    Trích từ báo <span style=\"color: blue;\">https://vnexpress.net/</span>\n  </p>\n</body>\n</html>",
+   "imgs": {},
+   "chap": "ÔN THI HK1"
+  }
+ ]
+}
